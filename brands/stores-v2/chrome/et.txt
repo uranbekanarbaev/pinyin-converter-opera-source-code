@@ -1,6 +1,7 @@
 Pinyini teisendaja - Pinyin Converter
 Lihtne — Pinyini teisendaja külgpaneelis: toonid märkide kohal ja hanzi leidmine heli järgi.
 ---
+🔍 Hääldus iga märgi kohal
 Pinyin Converter paneb hääldus iga märgi kohale. Ava külgpaneel brauseris Chrome, kleebi lause või vali mõni sõna.
 
 🚀 Kuidas alustada
@@ -25,7 +26,7 @@ Hääldus sõltub kontekstist: 银行 loetakse yín háng ja 行长 loetakse há
 Alusta lühikese tekstiga. Loe valjusti nähtavate toonidega, lülita märkimine välja ja loe uuesti. Ava paneelis pilt, skaneering, PDF või Wordi dokument: tekstituvastus töötab sinu seadmes. Nupp Kuula loeb teksti ette ja mikrofon dikteerib mandariini keeles.
 
 🔒 Privaatsus
-Kontot pole vaja. Tekst, pildid ja PDF-id töödeldakse sinu seadmes. Väikesed tõlke-, tuvastus- ja Xiao Ya häälemudelid laaditakse alla vaid üks kord. Laiendus loeb ainult anonüümseid kasutussündmusi ega loe sinu sisu.
+Kontot pole vaja. Pinyini teisendus ja piltidelt teksti tuvastamine töötavad sinu seadmes. Tõlge ja Xiao Ya hääl töötavad samuti kohapeal, kui nende mudelid on olemas; muidu vastab meie server pinyinconvert.com, mis kirjutab üles ka mikrofoni dikteeringu. Server ei salvesta midagi ja laiendus loeb ainult anonüümseid kasutussündmusi, mitte kunagi sinu teksti.
 
 ❓ Mis on pinyin?
 💡 Hanzi häälduse kirjutamine ladina tähtede ja tooni märkidega.

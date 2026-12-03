@@ -1,36 +1,29 @@
 Convertor pinyin - Pinyin Converter
-Simplu — Convertor pinyin în panoul lateral: tonurile deasupra caracterelor și hanzi găsit după sunet.
+Pinyin în Edge: panoul lateral pune tonurile peste fiecare hanzi și sensul în engleză dedesubt.
 ---
-Pinyin Converter pune pronunția deasupra fiecărui caracter. Deschideți panoul lateral în Edge, lipiți o propoziție sau selectați câteva cuvinte.
+🔍 Citirea peste fiecare caracter
+Pinyin Converter pune citirea peste fiecare caracter chinezesc. Panoul lateral din Edge rămâne deschis lângă pagină, așa că textul e la vedere, iar tonurile deasupra lui.
 
-🚀 Cum începeți
-1️⃣ Instalați extensia și fixați-o în bara de instrumente
-2️⃣ Deschideți panoul lateral, lipiți text chinezesc sau vizitați o pagină în chineză
-3️⃣ Porniți adnotarea paginii ca să vedeți pronunția deasupra fiecărui rând, apoi copiați rezultatul
+🚀 În trei pași
+1️⃣ Adăugați extensia și fixați-o din meniu
+2️⃣ Deschideți panoul lateral și lipiți sau selectați text chinezesc
+3️⃣ Citiți tonurile sau porniți adnotarea pe pagină
 
-🎯 Ce face
-➤ Semne de ton, numere de ton sau litere simple
-➤ Cuvinte singure, propoziții întregi și paragrafe lungi
-➤ Caractere simplificate și tradiționale pe același ecran
-➤ Scrieți un sunet și alegeți hanzi din listă; scrieți un cuvânt în engleză și primiți hanzi cu citire
+🎯 Funcții
+➤ Semne de ton, cifre sau litere simple, cum preferați
+➤ Cuvinte singure, propoziții și paragrafe lungi deodată
+➤ Scrieți un sunet și alegeți hanzi-ul căutat
+➤ Scrieți un cuvânt englezesc și primiți hanzi cu citire
 
-Pronunția depinde de context: 银行 se citește yín háng, iar 行长 se citește háng zhǎng.
+📷 Imagini, fișiere și voce
+Imaginile, scanările, PDF-urile și documentele Word sunt recunoscute pe dispozitivul dvs. Un buton citește cu voce tare, iar microfonul dictează în mandarină.
 
-📖 Când ajută
-• Citirea știrilor și a postărilor în chineză
-• Verificarea tonului înainte de a vorbi: mā, má, mǎ și mà sunt patru cuvinte diferite
-• Descifrarea indicatoarelor și a meniurilor fără dicționar
-
-🎓 Pentru cei care învață
-Începeți cu un text scurt. Citiți cu voce tare cu tonurile vizibile, opriți adnotarea și încercați din nou. Deschideți în panou o imagine, o scanare, un PDF sau un document Word: recunoașterea textului rulează pe dispozitivul dvs. Butonul Ascultă citește textul, iar microfonul dictează în mandarină.
+Site-ul oficial: pinyinconvert.com
 
 🔒 Confidențialitate
-Fără cont. Textul, imaginile și PDF-urile sunt procesate pe dispozitivul dvs. Modelele mici pentru traducere, recunoaștere și vocea Xiao Ya se descarcă o singură dată. Extensia numără doar evenimente anonime de utilizare și nu vă citește textul.
+Fără cont. Pinyinul și recunoașterea din imagini rămân pe computer. Dacă dispozitivul nu poate traduce sau citi cu voce tare, propoziția e procesată de serverul pinyinconvert.com, care transformă și înregistrarea dictată în text și o uită imediat. Se numără doar ce butoane sunt apăsate, fără nume.
 
 ❓ Ce este pinyin?
-💡 Scrierea pronunției hanzi cu litere latine și semne de ton.
-
-Site oficial: pinyinconvert.com
-
-❓ Funcționează pe toate site-urile?
-💡 Pe orice pagină cu text chinezesc. Paginile interne ale browserului nu pot fi adnotate.
+💡 Scrierea pronunției chinezești cu litere latine și semne de ton.
+❓ Merge pe orice pagină?
+💡 Pe orice pagină cu chineză, în afară de paginile interne ale browserului.

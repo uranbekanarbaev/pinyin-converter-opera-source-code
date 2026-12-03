@@ -1,6 +1,7 @@
 Convertidor de pinyin - Pinyin Converter
 Fàcil — Convertidor de pinyin al panell lateral: els tons sobre cada caràcter i el hanzi trobat pel so.
 ---
+🔍 Lectura sobre cada caràcter
 Pinyin Converter posa la lectura sobre cada caràcter. Obre el panell lateral a Chrome, enganxa una frase o selecciona unes paraules.
 
 🚀 Com començar
@@ -25,7 +26,7 @@ La lectura depèn del context: 银行 es llegeix yín háng i 行长 es llegeix 
 Comença amb un text curt. Llegeix en veu alta amb els tons visibles, apaga l'anotació i torna a llegir. Obre imatges, escanejos, PDF o documents Word al panell: el reconeixement del text funciona al teu dispositiu. El botó Escolta llegeix el text i el micròfon dicta en mandarí.
 
 🔒 Privadesa
-Sense compte. Text, imatges i PDF es processen al teu dispositiu. Els models petits de traducció, reconeixement i veu Xiao Ya es baixen una sola vegada. L'extensió només compta esdeveniments d'ús anònims i no llegeix el teu text.
+Sense compte. La conversió a pinyin i el reconeixement del text de les imatges funcionen al teu dispositiu. La traducció i la veu Xiao Ya també hi funcionen quan en tens els models; si no, respon el nostre servidor pinyinconvert.com, que és qui transcriu el dictat del micròfon. El servidor no guarda res, i l'extensió només compta esdeveniments d'ús anònims, mai el teu text.
 
 ❓ Què és el pinyin?
 💡 L'escriptura de la pronúncia dels hanzi amb lletres llatines i marques de to.

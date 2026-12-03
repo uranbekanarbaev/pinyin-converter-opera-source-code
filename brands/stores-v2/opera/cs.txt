@@ -1,36 +1,34 @@
 Převodník pinyin - Pinyin Converter
-Snadno — Převodník pinyin v bočním panelu: tóny nad znaky a hanzi nalezené podle zvuku.
+Pinyin v Opeře: tóny nad hanzi přímo na stránce, zvuk na jedno kliknutí v panelu.
 ---
-Pinyin Converter staví čtení nad každý znak. Otevřete vyskakovací okno v prohlížeči Opera, vložte větu nebo označte několik slov.
+🗣️ Pinyin přímo na stránce
+V Opeře rozšíření otevře panel přímo na stránce, bez kliknutí na liště nástrojů. Staví čtení nad hanzi a nechá text tam, kde byl.
 
-🚀 Jak začít
-1️⃣ Nainstalujte rozšíření a připněte ho na lištu
-2️⃣ Otevřete vyskakovací okno, vložte čínský text nebo navštivte čínskou stránku
-3️⃣ Zapněte anotaci stránky, aby se čtení zobrazilo nad každým řádkem, a výsledek zkopírujte
+📌 Kdy se hodí
+- Čtení čínských zpráv
+- Luštění cedulí, jídelních lístků a chatů
+- Kontrola tónů před mluvením
 
-🎯 Co umí
-➤ Značky tónů, čísla tónů nebo obyčejná písmena
-➤ Jednotlivá slova, celé věty i dlouhé odstavce
-➤ Zjednodušené i tradiční znaky na jedné obrazovce
-➤ Napište zvuk a vyberte hanzi ze seznamu; napište anglické slovo a dostanete hanzi se čtením
+🔴 Jak na to
+① Nainstalujte rozšíření a připněte ho v nabídce
+② Označte nebo vložte čínský text
+③ Čtěte výslovnost nebo zapněte anotaci stránky
 
-Čtení závisí na kontextu: 银行 se čte yín háng a 行长 se čte háng zhǎng.
+✨ Funkce
+• Značky tónů, čísla, písmena nebo bopomofo
+• Vlastní barva pro každý tón
+• Věty a dlouhé odstavce
 
-📖 Kdy pomůže
-• Čtení čínských zpráv a příspěvků
-• Kontrola tónu před promluvou: mā, má, mǎ a mà jsou čtyři různá slova
-• Čtení cedulí a jídelních lístků bez slovníku
+🖼️ Soubory a hlas
+Obrázky, skeny, PDF a dokumenty Wordu se rozpoznávají v zařízení. Tlačítko Poslech čte nahlas a mikrofon diktuje v mandarínštině.
 
-🎓 Pro studenty
-Začněte krátkou ukázkou. Čtěte nahlas s viditelnými tóny, vypněte anotaci a čtěte znovu. V panelu otevřete obrázek, sken, PDF nebo dokument Word: rozpoznání textu běží ve vašem zařízení. Tlačítko Poslech přečte nahlas a mikrofon diktuje v mandarínštině.
-
-🔒 Soukromí
-Bez účtu. Text, obrázky a PDF se zpracovávají ve vašem zařízení. Malé modely pro překlad, rozpoznání a hlas Xiao Ya se stahují jen jednou. Rozšíření počítá jen anonymní události použití a váš text nečte.
-
-❓ Co je pinyin?
-💡 Zápis výslovnosti hanzi latinkou se značkami tónů.
+⚠️ Stránky vyhledávání
+Opera drží rozšíření mimo výsledky vyhledávání, dokud to nepovolíte: otevřete opera://extensions, najděte Pinyin Converter a zapněte přístup k těmto stránkám.
 
 Oficiální web: pinyinconvert.com
 
-❓ Funguje na každém webu?
-💡 Na každé stránce s čínským textem. Interní stránky prohlížeče anotovat nelze.
+🔐 Vaše data
+Žádný účet. Pinyin a text z fotek neopouští vaše zařízení. Když zařízení nezvládne překlad nebo výslovnost, a u diktátu vždy, pomůže pinyinconvert.com: zpracuje to v paměti a nic nezapíše. Počítají se jen anonymní události.
+
+❓ Co je pinyin?
+👉 Zápis čínské výslovnosti latinkou.

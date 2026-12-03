@@ -1,6 +1,7 @@
 Kinesiska till pinyin-konverterare - Pinyin Converter
 Enkelt — Kinesiska till pinyin i sidopanelen: toner över tecknen och hanzi hittas utifrån ljudet.
 ---
+🔍 Uttalet ovanför varje tecken
 Pinyin Converter sätter uttalet över varje tecken. Öppna sidopanelen bredvid sidan, klistra in en mening eller markera några ord.
 
 🚀 Så kommer du igång
@@ -37,7 +38,7 @@ Börja med en kort text. Ett stycke från en nyhetssida räcker för första pas
 - Textstorlek i panelen och i uttalen på sidor
 
 🔒 Integritet
-Inget konto. Text, bilder och PDF-filer behandlas på din enhet. Översättning, textigenkänning och rösten Xiao Ya använder små modeller som hämtas en gång vid första användningen och sparas i webbläsaren. Tillägget räknar bara anonyma användningshändelser och läser inte din text.
+Inget konto. Pinyin och textigenkänning i bilder körs på din enhet; översättning och rösten Xiao Ya också, när deras små modeller har hämtats, annars svarar vår server. Diktering med mikrofonen skrivs alltid ner av servern, som bara hanterar den i minnet och inte sparar något. Tillägget räknar bara anonyma användningshändelser, aldrig din text.
 
 ❓ Vad är pinyin?
 💡 Det är uttalet av hanzi skrivet med latinska bokstäver och tontecken. Det fungerar i panelen och på webbsidor.

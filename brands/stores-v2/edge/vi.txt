@@ -1,52 +1,31 @@
 Pinyin tiếng Trung - Pinyin Converter
-Dễ dàng — Pinyin tiếng Trung trên Edge: phiên âm có dấu thanh nằm phía trên chữ Hán, nghĩa tiếng Anh hiện bên dưới.
+Dành cho Edge: mở bảng cạnh màn hình là thấy thanh điệu trên từng chữ Hán, nghĩa tiếng Anh nằm bên dưới.
 ---
-Pinyin Converter thêm cách đọc cho tiếng Trung bạn đọc trên Edge. Trang web, phụ đề video, văn bản dán vào và tệp đều dùng được như nhau.
+👀 Vừa xem web vừa thấy âm đọc
+Bạn đang mở một bài viết tiếng Trung. Bảng cạnh màn hình của Edge nằm yên bên phải, bài viết vẫn ở chỗ cũ, còn mỗi chữ Hán có pinyin ghi phía trên. Chẳng hạn 谢谢 sẽ hiện xiè xie.
 
-🚀 Bắt đầu
-1️⃣ Cài tiện ích và ghim lên thanh công cụ
-2️⃣ Mở bảng bên, dán tiếng Trung hoặc vào một trang tiếng Trung
-3️⃣ Đọc kết quả, hoặc bật chú thích trang để mỗi dòng có cách đọc phía trên
-4️⃣ Sao chép kết quả theo định dạng ghi chú của bạn cần
+🧰 Dùng thử như sau
+1️⃣ Thêm tiện ích này rồi ghim lại qua menu
+2️⃣ Mở bảng cạnh màn hình, dán hoặc bôi đen câu tiếng Trung
+3️⃣ Xem thanh điệu trong bảng, hoặc cho chú thích cả trang
 
-🎯 Làm được gì
-➤ Dấu thanh, số thanh hoặc chữ cái không thanh, tùy bạn chọn
-➤ Từ đơn, cả câu và đoạn dài
-➤ Chữ giản thể và phồn thể trong cùng một màn hình
-➤ Gõ âm, chọn chữ Hán trong danh sách, kiểu bàn phím pinyin để tìm chữ
-➤ Gõ một từ tiếng Anh, nhận lại chữ Hán kèm cách đọc
+🧩 Những gì chỉnh được
+➤ Thanh điệu hiện bằng dấu trên nguyên âm, bằng số 1 đến 4, hoặc bỏ trống
+➤ Một từ hay cả đoạn đều xử lý một lượt
+➤ Chỉ nhớ âm thì gõ âm đó rồi chọn đúng chữ
+➤ Gõ từ tiếng Anh như thank you sẽ ra chữ Hán kèm cách đọc
 
-Cách đọc phụ thuộc ngữ cảnh: 银行 đọc là yín háng, còn 行长 đọc là háng zhǎng.
-
-📖 Khi nào hữu ích
-• Đọc tin tức và bài đăng mạng xã hội bằng tiếng Trung
-• Kiểm tra thanh điệu trước khi nói: mā, má, mǎ và mà là bốn từ khác nhau
-• Đọc biển hiệu, thực đơn mà không phải mở từ điển, rồi dịch pinyin từng từ ngay bên dưới
-• Dịch phiên âm pinyin của cả câu chỉ bằng một lần dán
-• Xem phiên âm pinyin và nghe phát âm pinyin cùng lúc
-• Tìm chữ Hán khi bạn chỉ biết âm, để học pinyin nhanh hơn
-
-🎓 Dành cho người học
-Bắt đầu bằng một đoạn ngắn. Một đoạn tin tức là đủ cho buổi đầu. Đọc to khi dấu thanh đang hiện, rồi tắt chú thích và đọc lại. Những từ bạn không nhớ là những từ nên đưa vào danh sách học. Muốn nghe thì dùng luyện đọc pinyin với nút Nghe.
-
-📷 Ảnh, tệp và giọng nói
-Mở ảnh, bản quét, PDF hoặc tài liệu Word trong bảng. Nhận dạng chữ chạy ngay trên thiết bị, tìm thấy chữ là cách đọc hiện ra. Nút Nghe đọc to văn bản, nút micro cho phép nhập bằng giọng nói tiếng Trung phổ thông.
-
-⚙️ Cài đặt
-- Dấu thanh (pīnyīn), tách âm tiết, số thanh hoặc chú âm
-- Màu riêng cho từng thanh
-- Biến điệu của 一 và 不: yí gè, bú shì đọc như người ta nói
-- Cỡ chữ của bảng và của cách đọc trên trang
-
-🔒 Quyền riêng tư
-Không cần tài khoản. Văn bản, ảnh và PDF được xử lý trên thiết bị. Bản dịch, nhận dạng chữ và giọng Xiao Ya dùng các mô hình nhỏ, tải một lần khi dùng lần đầu và lưu trong trình duyệt. Tiện ích chỉ đếm sự kiện sử dụng ẩn danh và không đọc văn bản của bạn.
-
-❓ Pinyin là gì?
-💡 Là cách viết phát âm chữ Hán bằng chữ cái Latin và dấu thanh. Có thể dùng trong bảng và trên trang web.
-❓ Dùng ngược lại được không?
-💡 Được. Gõ âm rồi chọn chữ trong danh sách.
+🎤 Ảnh, tài liệu và micro
+Có ảnh thực đơn hay giấy tờ đã quét, PDF hay Word, cứ mở cho nó đọc. Việc nhận chữ trong ảnh làm ngay trên máy bạn. Bấm loa để nghe câu, hoặc nói tiếng Quan Thoại vào micro để nó gõ hộ. Dưới mỗi từ có nghĩa tiếng Anh ngắn gọn.
 
 Trang web chính thức: pinyinconvert.com
 
-❓ Có chạy trên mọi trang không?
-💡 Trang nào có tiếng Trung đều chạy. Trang nội bộ của trình duyệt thì không chú thích được.
+🔒 Chuyện dữ liệu
+Không cần tạo tài khoản. Việc chuyển sang pinyin và đọc ảnh diễn ra ngay trong trình duyệt. Nếu bộ dịch hay giọng đọc trên máy chưa sẵn sàng, câu đó và bản ghi âm khi đọc chính tả sẽ do máy chủ của chúng tôi xử lý, xong là bỏ, không giữ lại. Hệ thống chỉ ghi số lượt bấm ẩn danh, không có nội dung.
+
+❓ Pinyin nghĩa là gì?
+💡 Hệ thống ghi âm tiếng Quan Thoại bằng chữ La Mã, có dấu cho cao độ.
+❓ Có cần bộ gõ pinyin riêng không?
+💡 Không, dán văn bản vào bảng là được.
+❓ Học bằng cách nào?
+💡 Đọc to khi thanh điệu đang hiện, tắt chú thích rồi đọc lại. Bấm Nghe để nghe từng câu.

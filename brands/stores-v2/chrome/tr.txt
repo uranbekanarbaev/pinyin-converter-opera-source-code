@@ -1,6 +1,7 @@
 Çinceden Pinyine Çevirici - Pinyin Converter
 Yan panelde pinyin çevirici: karakterlerin üstüne tonları koyar, sesten hanzi bulur.
 ---
+🔍 Her karakterin üstünde okunuş
 Pinyin Converter okunuşu her karakterin üstüne koyar. Sayfanın yanında yan paneli açın, bir cümle yapıştırın ya da birkaç kelime seçin.
 
 🚀 Nasıl başlanır
@@ -37,7 +38,7 @@ Panelde bir görsel, tarama, PDF ya da Word belgesi açın. Metin tanıma cihaz�
 - Paneldeki ve sayfalardaki okunuşların yazı boyutu
 
 🔒 Gizlilik
-Hesap gerekmez. Metin, görseller ve PDF’ler cihazınızda işlenir. Çeviri, metin tanıma ve Xiao Ya sesi, ilk kullanımda bir kez indirilen ve tarayıcıda saklanan küçük modeller kullanır. Uzantı yalnızca anonim kullanım olaylarını sayar ve metninizi okumaz.
+Hesap gerekmez. Pinyin dönüştürme ve görsellerde metin tanıma yerelde, bilgisayarınızda yapılır; çeviri ve Xiao Ya sesi de küçük modelleri inmişse cihazda çalışır, yoksa sunucumuz yanıt verir. Mikrofonla dikteyi her zaman sunucu yazıya döker; bunu yalnızca bellekte işler ve hiçbir şey saklamaz. Uzantı yalnızca anonim kullanım olaylarını sayar, metninizi asla.
 
 ❓ Pinyin ne demek?
 💡 Hanzilerin söylenişinin Latin harfleri ve ton işaretleriyle yazılmasıdır. Panelde ve web sayfalarında çalışır.

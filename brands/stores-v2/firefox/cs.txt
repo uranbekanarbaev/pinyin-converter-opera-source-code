@@ -1,36 +1,34 @@
 Převodník pinyin - Pinyin Converter
-Snadno — Převodník pinyin v bočním panelu: tóny nad znaky a hanzi nalezené podle zvuku.
+Pinyin ve Firefoxu: postranní panel otevíraný tlačítkem na liště dává tóny nad každý hanzi.
 ---
-Pinyin Converter staví čtení nad každý znak. Otevřete vyskakovací okno v prohlížeči Firefox, vložte větu nebo označte několik slov.
+🔊 Čínština se čtením v postranním panelu
+Rozšíření ukazuje výslovnost v pinyinu nad čínskými znaky. Žije v postranním panelu Firefoxu, který otevírá a zavírá tlačítko na liště, a zůstává při přepnutí karty.
 
-🚀 Jak začít
-1️⃣ Nainstalujte rozšíření a připněte ho na lištu
-2️⃣ Otevřete vyskakovací okno, vložte čínský text nebo navštivte čínskou stránku
-3️⃣ Zapněte anotaci stránky, aby se čtení zobrazilo nad každým řádkem, a výsledek zkopírujte
+⚙️ Co umí
+▸ Převádí slova, věty i celé odstavce
+▸ Tóny podává jako značky, čísla nebo bopomofo
+▸ Ukazuje zjednodušené i tradiční znaky vedle sebe
+▸ Od napsaného zvuku k hanzi, i z anglických slov
 
-🎯 Co umí
-➤ Značky tónů, čísla tónů nebo obyčejná písmena
-➤ Jednotlivá slova, celé věty i dlouhé odstavce
-➤ Zjednodušené i tradiční znaky na jedné obrazovce
-➤ Napište zvuk a vyberte hanzi ze seznamu; napište anglické slovo a dostanete hanzi se čtením
+💬 K čemu
+• Číst čínské zprávy a příspěvky
+• Luštit cedule a jídelní lístky
+• Zkontrolovat tón před mluvením
 
-Čtení závisí na kontextu: 银行 se čte yín háng a 行长 se čte háng zhǎng.
+📚 Pro studující
+Na začátek stačí odstavec ze zpravodajského webu. Nejdřív čtěte nahlas se zobrazenými tóny, pak anotaci vypněte a čtěte znovu. Co zapomenete, přijde na váš seznam. Tlačítko Poslech přečte větu.
 
-📖 Kdy pomůže
-• Čtení čínských zpráv a příspěvků
-• Kontrola tónu před promluvou: mā, má, mǎ a mà jsou čtyři různá slova
-• Čtení cedulí a jídelních lístků bez slovníku
-
-🎓 Pro studenty
-Začněte krátkou ukázkou. Čtěte nahlas s viditelnými tóny, vypněte anotaci a čtěte znovu. V panelu otevřete obrázek, sken, PDF nebo dokument Word: rozpoznání textu běží ve vašem zařízení. Tlačítko Poslech přečte nahlas a mikrofon diktuje v mandarínštině.
-
-🔒 Soukromí
-Bez účtu. Text, obrázky a PDF se zpracovávají ve vašem zařízení. Malé modely pro překlad, rozpoznání a hlas Xiao Ya se stahují jen jednou. Rozšíření počítá jen anonymní události použití a váš text nečte.
-
-❓ Co je pinyin?
-💡 Zápis výslovnosti hanzi latinkou se značkami tónů.
+✅ Instalace
+1️⃣ Nainstalujte rozšíření a připněte ikonu
+2️⃣ Otevřete postranní panel a vložte text
+3️⃣ Zkopírujte výsledek ve formátu, který vaše poznámky potřebují
 
 Oficiální web: pinyinconvert.com
 
-❓ Funguje na každém webu?
-💡 Na každé stránce s čínským textem. Interní stránky prohlížeče anotovat nelze.
+🛡️ Soukromí
+Nežádá účet. Pinyin a čtení textu z obrázků probíhá v zařízení. Překlad a poslech dostanou odpověď od našeho serveru pinyinconvert.com, když chybí místní model, a diktát se tam přepisuje vždy, aniž by se cokoli ukládalo. Anonymní počítání používání je volitelné a Firefox se nejdřív zeptá; váš text v něm nikdy není.
+
+❔ Co je pinyin?
+💡 Čínská výslovnost zapsaná písmeny s tóny.
+❔ A opačným směrem?
+💡 Ano: napište zvuk a vezměte hanzi ze seznamu.

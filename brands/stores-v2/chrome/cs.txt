@@ -1,6 +1,7 @@
 Převodník pinyin - Pinyin Converter
 Snadno — Převodník pinyin v bočním panelu: tóny nad znaky a hanzi nalezené podle zvuku.
 ---
+🔍 Výslovnost nad každým znakem
 Pinyin Converter staví čtení nad každý znak. Otevřete boční panel v prohlížeči Chrome, vložte větu nebo označte několik slov.
 
 🚀 Jak začít
@@ -25,7 +26,7 @@ Pinyin Converter staví čtení nad každý znak. Otevřete boční panel v proh
 Začněte krátkou ukázkou. Čtěte nahlas s viditelnými tóny, vypněte anotaci a čtěte znovu. V panelu otevřete obrázek, sken, PDF nebo dokument Word: rozpoznání textu běží ve vašem zařízení. Tlačítko Poslech přečte nahlas a mikrofon diktuje v mandarínštině.
 
 🔒 Soukromí
-Bez účtu. Text, obrázky a PDF se zpracovávají ve vašem zařízení. Malé modely pro překlad, rozpoznání a hlas Xiao Ya se stahují jen jednou. Rozšíření počítá jen anonymní události použití a váš text nečte.
+Bez účtu. Převod na pinyin a rozpoznání textu v obrázcích běží ve vašem zařízení. Překlad a hlas Xiao Ya fungují také lokálně, pokud máte stažené jejich modely; jinak odpoví náš server pinyinconvert.com, který přepisuje i diktát z mikrofonu. Server nic neukládá a rozšíření počítá jen anonymní události použití, nikdy váš text.
 
 ❓ Co je pinyin?
 💡 Zápis výslovnosti hanzi latinkou se značkami tónů.

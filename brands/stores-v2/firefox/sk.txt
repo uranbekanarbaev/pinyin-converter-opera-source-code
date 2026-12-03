@@ -1,36 +1,34 @@
 Prevodník pinyin - Pinyin Converter
-Jednoducho — Prevodník pinyin v bočnom paneli: tóny nad znakmi a hanzi nájdené podľa zvuku.
+Pinyin vo Firefoxe: bočný panel z tlačidla na lište dáva tóny nad hanzi, bez účtu a bez registrácie.
 ---
-Pinyin Converter stavia výslovnosť nad každý znak. Otvorte vyskakovacie okno v prehliadači Firefox, vložte vetu alebo označte pár slov.
+🔊 Čínština s čítaním v bočnom paneli
+Rozšírenie ukazuje výslovnosť v pinyine nad čínskymi znakmi. Žije v bočnom paneli Firefoxu, ktorý otvára a zatvára tlačidlo na lište, a ostáva pri prepnutí karty.
 
-🚀 Ako začať
-1️⃣ Nainštalujte rozšírenie a pripnite ho na lištu
-2️⃣ Otvorte vyskakovacie okno, vložte čínsku vetu alebo navštívte čínsku stránku
-3️⃣ Zapnite anotáciu stránky, aby sa výslovnosť zobrazila nad každým riadkom, a výsledok skopírujte
+⚙️ Čo vie
+▸ Prevádza slová, vety aj celé odseky
+▸ Tóny podáva ako značky, čísla alebo bopomofo
+▸ Ukazuje zjednodušené aj tradičné znaky vedľa seba
+▸ Od napísaného zvuku k hanzi, aj z anglických slov
 
-🎯 Čo vie
-➤ Značky tónov, čísla tónov alebo obyčajné písmená
-➤ Jednotlivé slová, celé vety aj dlhé odseky
-➤ Zjednodušené aj tradičné znaky na jednej obrazovke
-➤ Napíšte zvuk a vyberte hanzi zo zoznamu; napíšte anglické slovo a dostanete hanzi s čítaním
+💬 Na čo
+• Čítať čínske správy a príspevky
+• Lúštiť tabule a jedálne lístky
+• Skontrolovať tón pred hovorením
 
-Výslovnosť závisí od kontextu: 银行 sa číta yín háng a 行长 sa číta háng zhǎng.
+📚 Pre študujúcich
+Na začiatok stačí odsek zo spravodajského webu. Najprv čítajte nahlas so zobrazenými tónmi, potom anotáciu vypnite a čítajte znova. Čo zabudnete, pôjde na váš zoznam. Tlačidlo Počúvať prečíta vetu.
 
-📖 Kedy pomôže
-• Čítanie čínskych správ a príspevkov
-• Kontrola tónu pred hovorením: mā, má, mǎ a mà sú štyri rôzne slová
-• Rozumenie tabuliam a jedálnym lístkom bez slovníka
-
-🎓 Pre študentov
-Začnite krátkym textom. Čítajte nahlas s viditeľnými tónmi, vypnite anotáciu a skúste znova. V paneli otvorte obrázok, sken, PDF alebo dokument Word: rozpoznanie textu beží vo vašom zariadení. Tlačidlo Počúvať text prečíta a mikrofón diktuje v mandarínčine.
-
-🔒 Súkromie
-Bez účtu. Text, obrázky a PDF sa spracúvajú vo vašom zariadení. Malé modely na preklad, rozpoznanie a hlas Xiao Ya sa sťahujú len raz. Rozšírenie počíta len anonymné udalosti použitia a nečíta ani to, čo píšete.
-
-❓ Čo je pinyin?
-💡 Zápis výslovnosti hanzi latinkou so značkami tónov.
+✅ Inštalácia
+1️⃣ Nainštalujte rozšírenie a pripnite ikonu
+2️⃣ Otvorte bočný panel a vložte text
+3️⃣ Skopírujte výsledok vo formáte, ktorý vaše poznámky potrebujú
 
 Oficiálna stránka: pinyinconvert.com
 
-❓ Funguje na každej stránke?
-💡 Na každej stránke s čínskym textom. Interné stránky prehliadača anotovať nemožno.
+🛡️ Súkromie
+Nežiada účet. Pinyin a text z obrázkov vznikajú v zariadení. Preklad a čítanie nahlas idú na náš server len vtedy, keď to zariadenie nezvládne, diktát vždy; server dáta drží iba v pamäti a neukladá ich. Anonymné štatistiky sú voliteľné, rozšírenie sa najprv opýta a váš text v nich nikdy nie je.
+
+❔ Čo je pinyin?
+💡 Čínska výslovnosť zapísaná písmenami s tónmi.
+❔ A opačným smerom?
+💡 Áno: napíšte zvuk a vezmite hanzi zo zoznamu.

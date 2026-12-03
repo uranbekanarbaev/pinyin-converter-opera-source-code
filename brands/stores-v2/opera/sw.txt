@@ -1,36 +1,34 @@
 Kigeuzi cha Pinyin - Pinyin Converter
-Rahisi — Kigeuzi cha pinyin katika paneli ya pembeni: toni juu ya herufi na hanzi hupatikana kwa sauti.
+Pinyin kwenye Opera: toni juu ya hanzi moja kwa moja kwenye ukurasa na sauti kwa mbofyo mmoja.
 ---
-Pinyin Converter huweka matamshi juu ya kila herufi ya Kichina. Fungua dirisha ibukizi katika Opera, bandika sentensi au chagua maneno machache.
+🗣️ Matamshi moja kwa moja kwenye ukurasa
+Kwenye Opera kiendelezi hufungua paneli kwenye ukurasa wenyewe, bila kubofya upau wa zana. Huweka matamshi juu ya hanzi na kuacha maandishi mahali yalipo.
 
-🚀 Jinsi ya kuanza
-1️⃣ Sakinisha kiendelezi na ukibandike kwenye upau wa zana
-2️⃣ Fungua dirisha ibukizi, bandika maandishi ya Kichina au tembelea ukurasa wa Kichina
-3️⃣ Washa maelezo ya ukurasa ili matamshi yaonekane juu ya kila mstari, kisha nakili matokeo
+📌 Wakati unapofaa
+- Kusoma habari za Kichina
+- Kuelewa vibao, menyu na mazungumzo
+- Kuangalia toni kabla ya kuongea
 
-🎯 Kinachofanya
-➤ Alama za toni, nambari za toni au herufi za kawaida
-➤ Maneno moja, sentensi kamili na aya ndefu
-➤ Herufi zilizorahisishwa na za jadi kwenye skrini moja
-➤ Andika sauti na uchague hanzi kutoka orodha; andika neno la Kiingereza upate hanzi pamoja na matamshi
+🔴 Jinsi ya kufanya
+① Sakinisha kiendelezi na ukiache kimebandikwa kwenye menyu
+② Chagua au bandika maandishi ya Kichina
+③ Soma matamshi au washa maelezo ya ukurasa
 
-Matamshi hutegemea muktadha: 银行 husomwa yín háng, na 行长 husomwa háng zhǎng.
+✨ Uwezo
+• Toni kama alama, kama namba, kama herufi rahisi au kama bopomofo
+• Rangi yake kwa kila toni
+• Sentensi na aya ndefu
 
-📖 Inasaidia lini
-• Kusoma habari na machapisho ya Kichina
-• Kukagua toni kabla ya kuzungumza: mā, má, mǎ na mà ni maneno manne tofauti
-• Kusoma ishara na menyu bila kamusi
+🖼️ Faili na sauti
+Picha za kamera, kurasa zilizoskaniwa, PDF na faili za Word hupitishwa kwenye utambuzi wa maandishi ndani ya kifaa chenyewe. Bonyeza Sikiliza usikie ikisomwa, au sema kwenye kipaza sauti kiandike kwa Kimandarini.
 
-🎓 Kwa wanaojifunza
-Anza na maandishi mafupi. Soma kwa sauti huku toni zikionekana, zima maelezo na usome tena. Fungua kwenye paneli picha, skani, PDF au hati ya Word: utambuzi wa maandishi hufanya kazi kwenye kifaa chako. Kitufe cha Sikiliza husoma maandishi, na kipaza sauti huandika ulichosema kwa Kimandarini.
-
-🔒 Faragha
-Hakuna akaunti. Maandishi, picha na PDF huchakatwa kwenye kifaa chako. Mifumo midogo ya tafsiri, utambuzi na sauti ya Xiao Ya hupakuliwa mara moja tu. Kiendelezi huhesabu matukio ya matumizi yasiyo na jina pekee na hakisomi maandishi yako.
-
-❓ Pinyin ni nini?
-💡 Uandishi wa matamshi ya hanzi kwa herufi za Kilatini na alama za toni.
+⚠️ Kurasa za utafutaji
+Opera huweka viendelezi mbali na matokeo ya utafutaji hadi uruhusu: fungua opera://extensions, tafuta Pinyin Converter na uwashe ufikiaji wa kurasa hizo.
 
 Tovuti rasmi: pinyinconvert.com
 
-❓ Je, inafanya kazi kwenye tovuti zote?
-💡 Kwenye kila ukurasa wenye maandishi ya Kichina. Kurasa za ndani za kivinjari haziwezi kuwekewa maelezo.
+🔐 Data yako
+Hakuna akaunti. Pinyin na utambuzi wa picha hubaki kwenye kompyuta. Imla, pamoja na tafsiri au sauti kompyuta isipoweza, hushughulikiwa na seva yetu bila kuhifadhiwa; ni hesabu za matumizi zisizojulikana tu zinazokusanywa.
+
+❓ Pinyin ni nini?
+👉 Njia ya kuandika jinsi kila neno la Kichina linavyotamkwa, kwa alfabeti ya Kilatini.

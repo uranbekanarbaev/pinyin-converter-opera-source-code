@@ -1,50 +1,39 @@
 Convertitore Pinyin Cinese - Pinyin Converter
-Facile — Convertitore pinyin per Opera: toni sugli hanzi della pagina e ricerca degli hanzi dal suono nel popup.
+Pinyin cinese per Opera: i toni sugli hanzi nella pagina stessa, il suono a un clic nel pannello.
 ---
-Pinyin Converter si apre dalla barra di Opera e aggiunge la lettura al cinese di forum e notizie. Puoi anche incollare il testo nel popup.
+🗣️ Pinyin nella pagina stessa
+In Opera l’estensione apre un pannello sulla pagina stessa, senza fare clic sulla barra degli strumenti. Pone la lettura sopra gli hanzi e lascia il testo dov’è.
 
-🚀 Come iniziare
-1️⃣ Installa l'estensione e fissala alla barra degli strumenti
-2️⃣ Apri il finestra popup, incolla testo cinese o visita una pagina in cinese
-3️⃣ Leggi il risultato, oppure attiva l'annotazione della pagina per avere la lettura sopra ogni riga
-4️⃣ Copia il risultato nel formato che servono ai tuoi appunti
+📌 Momenti giusti
+- Leggere notizie cinesi
+- Decifrare insegne, menu e chat
+- Non dover cercare un pin yin in una tabella
+- Controllare i toni prima di parlare e fare un convert pinyin al volo
 
-🎯 Cosa fa
-➤ Segni dei toni, numeri dei toni o semplici lettere, a tua scelta
-➤ Parole singole, frasi intere e paragrafi lunghi
-➤ Caratteri semplificati e tradizionali nella stessa schermata
-➤ Scrivi un suono e scegli l'hanzi dall'elenco, come in un pinyin cinese a ritroso
-➤ Scrivi una parola inglese e ottieni gli hanzi con la lettura
+🔴 Come si fa
+① Installa l’estensione e lasciala fissata nel menu
+② Seleziona o incolla testo cinese
+③ Leggi la pronuncia o attiva l’annotazione di pagina
 
-La lettura dipende dal contesto: 银行 si legge yín háng, mentre 行长 si legge háng zhǎng.
+✨ Funzioni
+• Toni come segni, come numeri, come lettere semplici o come bopomofo
+• Un colore per ogni tono
+• Frasi e lunghi paragrafi
+• Scrivere un suono e scegliere l’hanzi, anche da una parola inglese
+• Un pinyin generator pronto per ogni sito
 
-📖 Quando è utile
-• Leggere notizie e post sui social in cinese
-• Controllare il tono prima di parlare: mā, má, mǎ e mà sono quattro parole diverse
-• Leggere insegne e menu senza aprire un dizionario
-• Trovare l'hanzi quando conosci solo il suono, utile anche per un pin yin da incollare negli appunti
+🖼️ File e voce
+Foto, pagine scansionate, PDF e file Word passano per il riconoscimento del testo, direttamente sul dispositivo. Premi Ascolta per la lettura a voce alta, oppure parla al microfono: scrive in mandarino.
 
-🎓 Per chi studia
-Comincia con un testo breve. Un paragrafo di un sito di notizie basta per la prima sessione. Leggi ad alta voce con i toni visibili, poi disattiva l'annotazione e rileggi. Le parole che non ricordi sono quelle da mettere nella lista di studio. Per sentire il suono usa anche il pulsante Ascolta. Per convert pinyin di un intero paragrafo basta incollarlo.
-
-📷 Immagini, file e voce
-Apri nel pannello un'immagine, una scansione, un PDF o un documento Word. Il riconoscimento del testo funziona sul tuo dispositivo e la lettura compare appena il testo è trovato. Il pulsante Ascolta legge il testo e il pulsante del microfono detta in mandarino.
-
-⚙️ Impostazioni
-- Segni dei toni (pīnyīn), sillabe separate, numeri dei toni o bopomofo
-- Un colore diverso per ogni tono
-- Cambio di tono di 一 e 不: yí gè e bú shì si leggono come si dicono
-- Dimensione del testo nel pannello e nelle letture sulle pagine
-
-🔒 Privacy
-Nessun account. Testo, immagini e PDF sono elaborati sul tuo dispositivo. Traduzione, riconoscimento del testo e voce Xiao Ya usano piccoli modelli scaricati una volta al primo uso e conservati nel browser. L'estensione conta solo eventi d'uso anonimi e non legge il tuo testo.
-
-❓ Che cos'è il pinyin?
-💡 È la scrittura della pronuncia degli hanzi con lettere latine e segni dei toni. Funziona nel pannello e sulle pagine web.
-❓ Si può usare al contrario?
-💡 Sì. Scrivi un suono e scegli l'hanzi dall'elenco, come con un pinyin generator.
+⚠️ Pagine di ricerca
+Opera tiene le estensioni fuori dai risultati di ricerca finché non lo consenti: apri opera://extensions, trova Pinyin Converter e attiva l’accesso a queste pagine.
 
 Sito ufficiale: pinyinconvert.com
 
-❓ Funziona su ogni sito?
-💡 Su ogni pagina con testo cinese. Le pagine interne del browser non si possono annotare.
+🔐 I tuoi dati
+Nessuna registrazione. Conversione e lettura delle foto sono locali. Quando traduzione o voce locale non sono disponibili, se ne occupa pinyinconvert.com, che trasforma in testo anche la dettatura; non resta alcuna copia. I conteggi sono anonimi e senza il tuo testo.
+
+❓ Che cos’è il pinyin?
+👉 È il modo di scrivere come si dice ogni parola cinese, con l’alfabeto latino.
+❓ Devo scaricare qualcosa?
+👉 Una sola volta, piccoli modelli di traduzione, riconoscimento del testo e voce.

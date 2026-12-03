@@ -1,36 +1,29 @@
 Pinyin pārveidotājs - Pinyin Converter
-Viegli — Pinyin pārveidotājs sānu panelī: toņi virs rakstzīmēm, un hanzi atrodami pēc skaņas.
+Microsoft Edge sānu panelis: virs hanzi parādās izruna, zem tā angliskā nozīme.
 ---
-Pinyin Converter liek izrunu virs katras rakstzīmes. Atveriet sānu paneli pārlūkā Edge, ielīmējiet teikumu vai atlasiet dažus vārdus.
+🧭 Ko rāda Edge sānu panelis
+Sānu panelis atveras raksta labajā pusē, un pati lapa paliek redzama. Katrai ķīniešu rakstzīmei iekopētajā teikumā virspusē uzrodas tās lasījums.
 
-🚀 Kā sākt
-1️⃣ Instalējiet paplašinājumu un piespraudiet to rīkjoslai
-2️⃣ Atveriet sānu paneli, ielīmējiet ķīniešu tekstu vai apmeklējiet ķīniešu lapu
-3️⃣ Ieslēdziet lapas anotēšanu, lai izruna būtu virs katras rindas, un nokopējiet rezultātu
+🧩 Kas tajā ir
+➤ Tonis pēc jūsu izvēles: ar zīmi, ar ciparu vai bez toņa
+➤ No viena vārda līdz garam rakstam
+➤ Ja zināt tikai skanējumu, piemēram "xie xie", uzrakstiet to un paņemiet 谢谢
+➤ Angliski ierakstot "water", saņemsiet 水 un shuǐ
 
-🎯 Ko tas dara
-➤ Toņu zīmes, toņu numuri vai parasti burti
-➤ Atsevišķi vārdi, veseli teikumi un garas rindkopas
-➤ Vienkāršotās un tradicionālās rakstzīmes vienā ekrānā
-➤ Ievadiet skaņu un izvēlieties hanzi no saraksta; ievadiet angļu vārdu un saņemiet hanzi ar izrunu
+🪜 Lietošanas secība
+1️⃣ Pievienojiet no Edge Add-ons un izvēlnē piespraudiet ikonu
+2️⃣ Atveriet paneli. Iezīmējiet rindu lapā vai iekopējiet to
+3️⃣ Lasiet turpat panelī vai uzlieciet lasījumu visai lapai
 
-Izruna ir atkarīga no konteksta: 银行 lasa yín háng, bet 行长 lasa háng zhǎng.
+🎤 Foto un runa
+Ekrānuzņēmumā, skenējumā, PDF vai Word failā burtus atrod jūsu dators pats. Skaļruņa poga nolasa teikumu. Ja mikrofonā runājat ķīniski, runātais kļūst par tekstu.
 
-📖 Kad palīdz
-• Lasīt ķīniešu ziņas un ierakstus
-• Pārbaudīt toni pirms runāšanas: mā, má, mǎ un mà ir četri dažādi vārdi
-• Lasīt izkārtnes un ēdienkartes bez vārdnīcas
-
-🎓 Mācoties
-Sāciet ar īsu fragmentu. Lasiet skaļi ar redzamiem toņiem, izslēdziet anotēšanu un lasiet vēlreiz. Panelī atveriet attēlu, skenējumu, PDF vai Word dokumentu: teksta atpazīšana darbojas jūsu ierīcē. Poga Klausīties nolasa skaļi, un mikrofons diktē mandarīnu valodā.
-
-🔒 Privātums
-Bez konta. Teksts, attēli un PDF tiek apstrādāti jūsu ierīcē. Mazie tulkošanas, atpazīšanas un Xiao Ya balss modeļi tiek lejupielādēti tikai vienreiz. Paplašinājums skaita tikai anonīmus lietošanas notikumus un nelasa jūsu rakstīto.
-
-❓ Kas ir pinyin?
-💡 Hanzi izrunas pieraksts ar latīņu burtiem un toņu zīmēm.
+🔒 Kur nonāk jūsu teksts?
+Pinyin un attēlu atpazīšana paliek datorā. Ja ierīce nespēj iztulkot vai nolasīt balsī, teikumu apstrādā pinyinconvert.com serveris, un diktēto ierakstu tas pārvērš tekstā un uzreiz aizmirst. Reģistrēties nevajag, un tiek fiksēts tikai bezvārda klikšķu skaits.
 
 Oficiālā vietne: pinyinconvert.com
 
-❓ Vai darbojas visās vietnēs?
-💡 Katrā lapā ar ķīniešu tekstu. Pārlūka iekšējās lapas nevar anotēt.
+❓ Ko nozīmē pinyin?
+💡 Ķīniešu skanējuma pierakstu romiešu alfabētā kopā ar toņa atzīmēm.
+❓ Kur tas nedarbojas?
+💡 Tikai pārlūka iekšējās lapās, kas sākas ar edge://. Citās lapās ar ķīniešu tekstu darbojas.

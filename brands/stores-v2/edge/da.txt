@@ -1,36 +1,29 @@
 Pinyin-konverter - Pinyin Converter
-Nemt — Pinyin-konverter i sidepanelet: toner over tegnene, og hanzi findes ud fra lyden.
+Pinyin i Edge: sidepanelet lægger tonerne over hvert hanzi og den engelske betydning nedenunder.
 ---
-Pinyin Converter sætter udtalen over hvert tegn. Åbn sidepanelet i Edge, indsæt en sætning eller markér nogle ord.
+🔍 Udtalen ovenpå skrifttegnene
+Pinyin Converter lægger udtalen over hvert kinesisk tegn. Edges sidepanel står åbent ved siden af siden, så teksten er stadig i øjenhøjde, og tonerne ligger ovenover.
 
-🚀 Sådan kommer du i gang
-1️⃣ Installér udvidelsen og fastgør den på værktøjslinjen
-2️⃣ Åbn sidepanelet, indsæt kinesisk tekst, eller besøg et kinesisk websted
-3️⃣ Slå sideannotering til, så udtalen står over hver linje, og kopiér resultatet
+🚀 I tre trin
+1️⃣ Tilføj udvidelsen og fastgør den i menuen
+2️⃣ Åbn sidepanelet og indsæt eller markér kinesisk tekst
+3️⃣ Læs tonerne, eller slå annotering på siden til
 
-🎯 Hvad den kan
-➤ Tonetegn, tonenumre eller almindelige bogstaver
-➤ Enkelte ord, hele sætninger og lange afsnit
-➤ Forenklede og traditionelle tegn på samme skærm
-➤ Skriv en lyd og vælg hanzi på listen; skriv et engelsk ord og få hanzi med udtale
+🎯 Funktioner
+➤ Tonetegn, tal eller helt almindelige bogstaver, som du vil
+➤ Enkelte ord, sætninger og lange afsnit på én gang
+➤ Skriv en lyd og vælg det hanzi, du ledte efter
+➤ Skriv et engelsk ord og få hanzi med udtale
 
-Udtalen afhænger af sammenhængen: 银行 læses yín háng, og 行长 læses háng zhǎng.
-
-📖 Hvornår den hjælper
-• Læse kinesiske nyheder og opslag
-• Tjekke tonen, før du siger noget: mā, má, mǎ og mà er fire forskellige ord
-• Læse skilte og menuer uden en ordbog
-
-🎓 Til dig, der lærer
-Start med en kort tekst. Læs højt med tonetegn, slå annoteringen fra og læs igen. Åbn et billede, en scanning, en PDF eller et Word-dokument i panelet: genkendelsen kører på din enhed. Knappen Lyt læser teksten, og mikrofonen dikterer på mandarin.
-
-🔒 Privatliv
-Ingen konto. Tekst, billeder og PDF-filer behandles på din enhed. Små modeller til oversættelse, genkendelse og stemmen Xiao Ya hentes kun én gang. Udvidelsen tæller kun anonyme brugshændelser og læser ikke din tekst.
-
-❓ Hvad er pinyin?
-💡 Udtalen af hanzi skrevet med latinske bogstaver og tonetegn.
+📷 Billeder, filer og stemme
+Billeder, scanninger, PDF-filer og Word-dokumenter genkendes på din enhed. En knap læser højt, og mikrofonen dikterer på mandarin.
 
 Officiel hjemmeside: pinyinconvert.com
 
-❓ Virker det overalt?
-💡 På alle websteder med kinesisk tekst. Browserens interne sider kan ikke annoteres.
+🔒 Privatliv
+Ingen tilmelding. Pinyin og tekst fra billeder laves inde på computeren. Er den lokale model til oversættelse eller oplæsning ikke klar endnu, sendes teksten til pinyinconvert.com, og dér skrives dit diktat også ned. Det behandles i hukommelsen og gemmes ikke; kun anonyme hændelser tælles.
+
+❓ Hvad er pinyin?
+💡 Kinesisk udtale skrevet med latinske bogstaver og tonetegn.
+❓ Virker det på alle sider?
+💡 På alle sider med kinesisk, undtagen browserens egne sider.

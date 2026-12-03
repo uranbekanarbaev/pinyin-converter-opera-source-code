@@ -1,36 +1,34 @@
 Pinyin konverter - Pinyin Converter
-Egyszerűen — Pinyin konverter az oldalpanelben: hangsúlyjelek a karakterek felett, hanzi keresése hang alapján.
+Pinyin az Operában: hangsúlyok a hanzi fölött az oldalon, a hang egy kattintásra a panelben.
 ---
-A Pinyin Converter minden karakter fölé teszi a kiejtést. Nyissa meg a(z) felugró ablak a(z) Opera böngészőben, illesszen be egy mondatot, vagy jelöljön ki néhány szót.
+🗣️ Kiejtés közvetlenül az oldalon
+Az Operában a bővítmény magán az oldalon nyit panelt, az eszköztárra kattintás nélkül. Az olvasatot a hanzi fölé teszi, a szöveget pedig hagyja a helyén.
 
-🚀 Hogyan kezdje
-1️⃣ Telepítse a bővítményt, és tűzze az eszköztárra
-2️⃣ Nyissa meg a(z) felugró ablak, illesszen be kínai szöveget, vagy látogasson el egy kínai weboldalra
-3️⃣ Kapcsolja be a jelölést, hogy a kiejtés minden sor fölött megjelenjen, majd másolja ki az eredményt
+📌 Mikor hasznos
+- Kínai hírek olvasása
+- Feliratok, étlapok és csevegések megfejtése
+- Hangsúlyok ellenőrzése beszéd előtt
 
-🎯 Mit tud
-➤ Ékezetjelek, tónusszámok vagy sima betűk
-➤ Egyes szavak, teljes mondatok és hosszú bekezdések
-➤ Egyszerűsített és hagyományos karakterek ugyanazon a képernyőn
-➤ Írjon be egy hangot, és válasszon hanzit a listából; írjon be angol szót, és megkapja a hanzit kiejtéssel
+🔴 Hogyan
+① Telepítse a bővítményt, és rögzítse a menüben
+② Jelöljön ki vagy illesszen be kínai szöveget
+③ Olvassa a kiejtést, vagy kapcsolja be az oldal jelölését
 
-A kiejtés a környező szavaktól függ: a 银行 yín háng, a 行长 háng zhǎng.
+✨ Funkciók
+• Hangsúlyjelek, számok, betűk vagy bopomofo
+• Minden hangsúlynak saját színe
+• Mondatok és hosszú bekezdések
 
-📖 Mikor segít
-• Kínai hírek és bejegyzések olvasása
-• A tónus ellenőrzése beszéd előtt: a mā, má, mǎ és mà négy különböző szó
-• Táblák és étlapok olvasása szótár nélkül
+🖼️ Fájlok és hang
+A képeket, szkenneléseket, PDF-eket és Word-dokumentumokat az eszközön ismeri fel. A Hallgatás gomb felolvas, a mikrofon mandarinul diktál.
 
-🎓 Tanulóknak
-Kezdjen rövid szöveggel. Olvasson hangosan a látható jelekkel, kapcsolja ki a jelölést, és olvassa újra. A panelben megnyithat képet, szkennelt oldalt, PDF-et vagy Word-dokumentumot: a szövegfelismerés az eszközén fut. A Hallgatás gomb hangosan felolvassa, a mikrofon pedig mandarinul diktál.
-
-🔒 Adatvédelem
-Nincs fiók. A szöveget, a képeket és a PDF-eket az eszköz dolgozza fel. A fordítás, a felismerés és a Xiao Ya felolvasó kis modelljei csak egyszer töltődnek le. A bővítmény csak névtelen használati eseményeket számol, nem olvassa el, amit ír.
-
-❓ Mi a pinyin?
-💡 A hanzi kiejtésének leírása latin betűkkel és hangjelekkel.
+⚠️ Keresőoldalak
+Az Opera a bővítményeket kizárja a keresési találatokból, amíg nem engedélyezi: nyissa meg az opera://extensions oldalt, keresse meg a Pinyin Convertert, és kapcsolja be a hozzáférést ezekhez az oldalakhoz.
 
 Hivatalos weboldal: pinyinconvert.com
 
-❓ Minden oldalon működik?
-💡 Minden kínai szöveget tartalmazó oldalon. A böngésző belső oldalait nem lehet jelölni.
+🔐 Az Ön adatai
+Fiók nincs. Az átírás és a fotók olvasása helyben történik. Ha a helyi fordítás vagy hang nem elérhető, a pinyinconvert.com végzi el, és a kimondott mondatot is ott alakítja szöveggé; másolat nem marad. A számlálás névtelen, az Ön szövege nélkül.
+
+❓ Mi a pinyin?
+👉 A kínai kiejtés latin betűkkel leírva.

@@ -1,6 +1,7 @@
 Pinyin-konverterer - Pinyin Converter
 Enkelt — Pinyin-konverterer i sidepanelet: toner over tegnene, og hanzi finnes ut fra lyden.
 ---
+🔍 Uttale over hvert tegn
 Pinyin Converter setter uttalen over hvert tegn. Åpne panelet i Chrome, lim inn en setning eller merk noen ord.
 
 🚀 Slik kommer du i gang
@@ -25,7 +26,7 @@ Uttalen avhenger av sammenhengen: 银行 leses yín háng, og 行长 leses háng
 Start med en kort tekst. Les høyt med tonetegn, slå av merkingen og les igjen. Åpne et bilde, en skanning, en PDF eller et Word-dokument i panelet: gjenkjenningen kjører på enheten din. Knappen Lytt leser teksten, og mikrofonen dikterer på mandarin.
 
 🔒 Personvern
-Ingen konto. Tekst, bilder og PDF-er behandles på enheten din. Små modeller for oversettelse, gjenkjenning og stemmen Xiao Ya lastes ned bare én gang. Utvidelsen teller bare anonyme bruksfunn og leser ikke teksten din.
+Ingen konto. Pinyin-konvertering og tekstgjenkjenning i bilder skjer på enheten din. Oversettelse og stemme bruker enheten når modellene er der, ellers svarer serveren vår pinyinconvert.com, og diktering med mikrofonen skrives alltid ned av serveren. Serveren lagrer ingenting, og utvidelsen teller bare anonyme brukshendelser, aldri teksten din.
 
 ❓ Hva er pinyin?
 💡 Uttalen av hanzi skrevet med latinske bokstaver og tonetegn.

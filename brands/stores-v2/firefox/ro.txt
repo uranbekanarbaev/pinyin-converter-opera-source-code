@@ -1,36 +1,34 @@
 Convertor pinyin - Pinyin Converter
-Simplu — Convertor pinyin în panoul lateral: tonurile deasupra caracterelor și hanzi găsit după sunet.
+Pinyin în Firefox: bara laterală pune tonurile peste hanzi și citește și textul din imagini.
 ---
-Pinyin Converter pune pronunția deasupra fiecărui caracter. Deschideți fereastra pop-up în Firefox, lipiți o propoziție sau selectați câteva cuvinte.
+🔊 Chineză cu citire în bara laterală
+Extensia arată pronunția în pinyin peste caracterele chinezești. Trăiește în bara laterală a Firefox, pe care butonul din bara de instrumente o deschide și o închide, și rămâne la schimbarea filei.
 
-🚀 Cum începeți
-1️⃣ Instalați extensia și fixați-o în bara de instrumente
-2️⃣ Deschideți fereastra pop-up, lipiți text chinezesc sau vizitați o pagină în chineză
-3️⃣ Porniți adnotarea paginii ca să vedeți pronunția deasupra fiecărui rând, apoi copiați rezultatul
+⚙️ Ce face
+▸ Convertește cuvinte, propoziții sau paragrafe întregi
+▸ Dă tonurile ca semne, cifre sau bopomofo
+▸ Arată caractere simplificate și tradiționale unul lângă altul
+▸ De la sunetul scris la hanzi, și din cuvinte englezești
 
-🎯 Ce face
-➤ Semne de ton, numere de ton sau litere simple
-➤ Cuvinte singure, propoziții întregi și paragrafe lungi
-➤ Caractere simplificate și tradiționale pe același ecran
-➤ Scrieți un sunet și alegeți hanzi din listă; scrieți un cuvânt în engleză și primiți hanzi cu citire
+💬 Pentru ce
+• Citirea știrilor și a postărilor chinezești
+• Descifrarea indicatoarelor și a meniurilor
+• Verificarea unui ton înainte de a vorbi
 
-Pronunția depinde de context: 银行 se citește yín háng, iar 行长 se citește háng zhǎng.
+📚 Pentru cei care studiază
+Un paragraf dintr-un site de știri ajunge pentru început. Citiți mai întâi cu voce tare, cu tonurile la vedere, apoi opriți adnotarea și citiți din nou. Ce uitați merge pe lista dvs. Butonul Ascultă citește propoziția.
 
-📖 Când ajută
-• Citirea știrilor și a postărilor în chineză
-• Verificarea tonului înainte de a vorbi: mā, má, mǎ și mà sunt patru cuvinte diferite
-• Descifrarea indicatoarelor și a meniurilor fără dicționar
+✅ Instalare
+1️⃣ Instalați extensia și fixați pictograma
+2️⃣ Deschideți bara laterală și lipiți textul
+3️⃣ Copiați rezultatul în formatul pe care îl cer notițele dvs.
 
-🎓 Pentru cei care învață
-Începeți cu un text scurt. Citiți cu voce tare cu tonurile vizibile, opriți adnotarea și încercați din nou. Deschideți în panou o imagine, o scanare, un PDF sau un document Word: recunoașterea textului rulează pe dispozitivul dvs. Butonul Ascultă citește textul, iar microfonul dictează în mandarină.
+Site-ul oficial: pinyinconvert.com
 
-🔒 Confidențialitate
-Fără cont. Textul, imaginile și PDF-urile sunt procesate pe dispozitivul dvs. Modelele mici pentru traducere, recunoaștere și vocea Xiao Ya se descarcă o singură dată. Extensia numără doar evenimente anonime de utilizare și nu vă citește textul.
+🛡️ Confidențialitate
+Nu cere cont. Pinyinul și citirea textului din fotografii se fac pe dispozitiv. Pentru traducere și ascultare fără model local, precum și pentru dictare, se folosește serverul pinyinconvert.com, care prelucrează totul în memorie și nu stochează nimic. Statisticile anonime de utilizare sunt opționale și vi se cere mai întâi acordul; textul dvs. nu intră niciodată în ele.
 
-❓ Ce este pinyin?
-💡 Scrierea pronunției hanzi cu litere latine și semne de ton.
-
-Site oficial: pinyinconvert.com
-
-❓ Funcționează pe toate site-urile?
-💡 Pe orice pagină cu text chinezesc. Paginile interne ale browserului nu pot fi adnotate.
+❔ Ce este pinyin?
+💡 Pronunția chinezei scrisă cu litere și tonuri.
+❔ Și invers?
+💡 Da: scrieți sunetul și luați hanzi din listă.

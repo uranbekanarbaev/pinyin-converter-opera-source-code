@@ -1,6 +1,7 @@
 Pinyin-muunnin - Pinyin Converter
 Helposti — Pinyin-muunnin sivupaneelissa: äänteet merkkien päällä ja hanzit löytyvät äänen perusteella.
 ---
+🔍 Ääntäminen jokaisen merkin yllä
 Pinyin Converter asettaa ääntämyksen jokaisen merkin päälle. Avaa sivupaneeli selaimessa Chrome, liitä lause tai valitse muutama sana.
 
 🚀 Näin pääset alkuun
@@ -25,7 +26,7 @@ Lukutapa riippuu asiayhteydestä: 银行 luetaan yín háng ja 行长 luetaan h�
 Aloita lyhyellä pätkällä. Lue ääneen sävymerkkien kanssa, kytke se pois ja lue uudelleen. Avaa paneelissa kuva, skannaus, PDF tai Word-asiakirja: tekstintunnistus toimii laitteellasi. Kuuntele-painike lukee sen ääneen, ja mikrofoni sanelee mandariinia.
 
 🔒 Yksityisyys
-Ei tiliä. Teksti, kuvat ja PDF-tiedostot käsitellään laitteellasi. Pienet käännös-, tunnistus- ja Xiao Ya -äänimallit ladataan vain kerran. Laajennus laskee vain nimettömiä käyttötapahtumia eikä lue tekstiäsi.
+Ei tiliä. Pinyin-muunnos ja kuvien tekstintunnistus tehdään laitteellasi. Käännös ja Xiao Ya -ääni toimivat myös laitteella, kun niiden pienet mallit on ladattu; muuten vastaa palvelimemme pinyinconvert.com, ja mikrofonisanelun kirjoittaa aina palvelin. Palvelin ei tallenna mitään, ja laajennus laskee vain nimettömiä käyttötapahtumia, ei tekstiäsi.
 
 ❓ Mikä pinyin on?
 💡 Hanzien ääntämys kirjoitettuna latinalaisin kirjaimin ja sävymerkein.

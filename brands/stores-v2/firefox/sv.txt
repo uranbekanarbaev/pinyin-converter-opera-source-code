@@ -1,50 +1,34 @@
 Kinesiska till pinyin-konverterare - Pinyin Converter
-Enkelt — Kinesiska till pinyin i Firefox: popup-fönstret sätter toner över hanzi, allt stannar på din enhet.
+Pinyin i Firefox: sidofältet, som öppnas med knappen i verktygsfältet, lägger toner över hanzi, utan konto.
 ---
-Pinyin Converter skriver uttalet över hanzi i popup-fönstret i verktygsfältet och på sidan du läser. Omvandlingen sker i webbläsaren.
+🔊 Kinesiska med uttal i sidofältet
+Tillägget visar uttalet över de kinesiska tecknen. Det bor i Firefox sidofält, som knappen i verktygsfältet öppnar och stänger, och det blir kvar när du byter flik.
 
-🚀 Så kommer du igång
-1️⃣ Installera tillägget och fäst det i verktygsfältet
-2️⃣ Öppna popup-fönstret, klistra in kinesisk text eller besök en kinesisk sida
-3️⃣ Läs resultatet, eller slå på sidannotering så att uttalet står över varje rad
-4️⃣ Kopiera resultatet i det format dina anteckningar behöver
+⚙️ Vad det gör
+▸ Omvandlar ord, meningar eller hela stycken
+▸ Ger tonerna som tecken, siffror eller bopomofo
+▸ Visar förenklade och traditionella tecken sida vid sida
+▸ Från inskrivet ljud till hanzi, och från engelska ord till chinese pinyin
+▸ Fungerar som pinyin-konverterare i panelen bredvid texten
 
-🎯 Vad det gör
-➤ Tontecken, tonnummer eller vanliga bokstäver, som du vill
-➤ Enskilda ord, hela meningar och långa stycken
-➤ Förenklade och traditionella tecken på samma skärm
-➤ Skriv ett ljud och välj hanzi i listan, den omvända vägen
-➤ Skriv ett engelskt ord och få hanzi med uttal, som chinese pinyin i ett steg
+💬 Vad det passar till
+• Följa kinesiska tidningar och sociala medier
+• Tolka skyltar och menyer
+• Kontrollera en ton innan du talar
+• Hanzi to pinyin converter i panelen bredvid texten
 
-Uttalet beror på sammanhanget: 银行 läses yín háng och 行长 läses háng zhǎng.
+📚 För dig som lär dig
+Ett stycke från en nyhetssida räcker för att börja. Läs först högt med tonerna synliga, stäng sedan av markeringen och läs igen. Det du glömmer hamnar på din lista. Knappen Lyssna läser upp meningen, och du kan jämföra med chinese pinyin to english i samma panel.
 
-📖 När det hjälper
-• Läsa kinesiska nyheter och inlägg
-• Kontrollera tonen innan du talar: mā, má, mǎ och mà är fyra olika ord
-• Läsa skyltar och menyer utan att öppna en ordbok
-• Hitta hanzi när du bara kan ljudet, och se chinese pinyin to english på samma skärm
-
-🎓 För dig som lär dig
-Börja med en kort text. Ett stycke från en nyhetssida räcker för första passet. Läs högt medan tontecknen syns, stäng sedan av annoteringen och läs igen. Orden du inte mindes är de som ska in på studielistan. För att höra dem finns också knappen Lyssna. Som hanzi to pinyin converter fungerar panelen även för långa stycken.
-
-📷 Bilder, filer och röst
-Öppna en bild, en skanning, en PDF eller ett Word-dokument i panelen. Textigenkänningen körs på din enhet och uttalet visas så fort texten hittats. Knappen Lyssna läser upp texten och mikrofonknappen dikterar på mandarin.
-
-⚙️ Inställningar
-- Tontecken (pīnyīn), åtskilda stavelser, tonnummer eller bopomofo
-- En egen färg för varje ton
-- Tonväxling hos 一 och 不: yí gè och bú shì läses som man säger dem
-- Textstorlek i panelen och i uttalen på sidor
-
-🔒 Integritet
-Inget konto. Text, bilder och PDF-filer behandlas på din enhet. Översättning, textigenkänning och rösten Xiao Ya använder små modeller som hämtas en gång vid första användningen och sparas i webbläsaren. Tillägget räknar bara anonyma användningshändelser och läser inte din text.
-
-❓ Vad är pinyin?
-💡 Det är uttalet av hanzi skrivet med latinska bokstäver och tontecken. Det fungerar i panelen och på webbsidor.
-❓ Går det att använda åt andra hållet?
-💡 Ja. Skriv ett ljud och välj hanzi i listan.
+✅ Installation
+1️⃣ Installera tillägget och fäst ikonen
+2️⃣ Öppna sidofältet och klistra in texten
+3️⃣ Kopiera resultatet i det format dina anteckningar vill ha
 
 Officiell webbplats: pinyinconvert.com
 
-❓ Fungerar det på alla sidor?
-💡 På varje sida med kinesisk text. Webbläsarens interna sidor går inte att annotera.
+🛡️ Integritet
+Ber inte om konto. Pinyin och text ur bilder tas fram på enheten. Översättning och uppläsning går till vår server bara när enheten inte klarar det, diktering alltid; servern håller datan i minnet och lagrar den inte. Anonym statistik är frivillig, tillägget frågar först, och din text ingår aldrig.
+
+❔ Går det åt andra hållet?
+💡 Ja: skriv ljudet och ta hanzi från listan.

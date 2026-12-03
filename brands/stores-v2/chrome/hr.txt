@@ -1,6 +1,7 @@
 Pinyin pretvarač - Pinyin Converter
 Jednostavno — Pinyin pretvarač u bočnoj ploči: tonovi iznad znakova i hanzi pronađeni po zvuku.
 ---
+🔍 Izgovor iznad svakog znaka
 Pinyin Converter stavlja izgovor iznad svakog znaka. Otvorite bočnu ploču u pregledniku Chrome, zalijepite rečenicu ili označite nekoliko riječi.
 
 🚀 Kako početi
@@ -25,7 +26,7 @@ Izgovor ovisi o kontekstu: 银行 se čita yín háng, a 行长 se čita háng z
 Počnite kratkim tekstom. Čitajte naglas s vidljivim tonovima, isključite bilješke i ponovite. U ploči otvorite sliku, skenirani dokument, PDF ili Word: prepoznavanje teksta radi na vašem uređaju. Gumb Slušaj čita naglas, a mikrofon diktira na mandarinskom.
 
 🔒 Privatnost
-Bez računa. Tekst, slike i PDF obrađuju se na vašem uređaju. Mali modeli za prijevod, prepoznavanje i glas Xiao Ya preuzimaju se samo jednom. Proširenje broji samo anonimne događaje korištenja i ne čita vaš tekst.
+Bez računa. Pretvorba u pinyin i prepoznavanje teksta na slikama odvijaju se na vašem uređaju. Prijevod i glas Xiao Ya također rade na uređaju kad se njihovi mali modeli preuzmu; inače odgovara naš poslužitelj pinyinconvert.com, a diktat s mikrofona uvijek zapisuje poslužitelj. Poslužitelj ništa ne sprema, a proširenje broji samo anonimne događaje korištenja, nikad vaš tekst.
 
 ❓ Što je pinyin?
 💡 Izgovor hanzija zapisan latiničnim slovima i oznakama tonova.

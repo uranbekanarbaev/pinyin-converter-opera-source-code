@@ -1,36 +1,29 @@
 Převodník pinyin - Pinyin Converter
-Snadno — Převodník pinyin v bočním panelu: tóny nad znaky a hanzi nalezené podle zvuku.
+Pinyin v Edge: boční panel dává tóny nad každý hanzi a anglický význam pod něj.
 ---
-Pinyin Converter staví čtení nad každý znak. Otevřete boční panel v prohlížeči Edge, vložte větu nebo označte několik slov.
+🔍 Jak se který znak vyslovuje
+Rozšíření píše výslovnost v pinyinu nad čínské znaky. Postranní panel v Edge zůstává vedle článku, takže text vidíte celý a tóny máte hned nad ním.
 
-🚀 Jak začít
-1️⃣ Nainstalujte rozšíření a připněte ho na lištu
-2️⃣ Otevřete boční panel, vložte čínský text nebo navštivte čínskou stránku
-3️⃣ Zapněte anotaci stránky, aby se čtení zobrazilo nad každým řádkem, a výsledek zkopírujte
+🚀 Tři kroky
+1️⃣ Přidejte doplněk z obchodu Edge a ikonu si připněte
+2️⃣ Rozbalte panel a čínštinu do něj zkopírujte, nebo ji na webu označte myší
+3️⃣ Tóny si přečtěte v panelu, případně je nechte vypsat rovnou nad řádky webu
 
-🎯 Co umí
-➤ Značky tónů, čísla tónů nebo obyčejná písmena
-➤ Jednotlivá slova, celé věty i dlouhé odstavce
-➤ Zjednodušené i tradiční znaky na jedné obrazovce
-➤ Napište zvuk a vyberte hanzi ze seznamu; napište anglické slovo a dostanete hanzi se čtením
+🎯 Možnosti
+➤ Tón jako čárka nad samohláskou, jako číslice, nebo vůbec
+➤ Od jednoho slova po celý článek v jednom kroku
+➤ Znáte jen zvuk? Vyťukejte ho a zvolte správný znak
+➤ Z anglického slova dostanete čínské znaky i s výslovností
 
-Čtení závisí na kontextu: 银行 se čte yín háng a 行长 se čte háng zhǎng.
-
-📖 Kdy pomůže
-• Čtení čínských zpráv a příspěvků
-• Kontrola tónu před promluvou: mā, má, mǎ a mà jsou čtyři různá slova
-• Čtení cedulí a jídelních lístků bez slovníku
-
-🎓 Pro studenty
-Začněte krátkou ukázkou. Čtěte nahlas s viditelnými tóny, vypněte anotaci a čtěte znovu. V panelu otevřete obrázek, sken, PDF nebo dokument Word: rozpoznání textu běží ve vašem zařízení. Tlačítko Poslech přečte nahlas a mikrofon diktuje v mandarínštině.
-
-🔒 Soukromí
-Bez účtu. Text, obrázky a PDF se zpracovávají ve vašem zařízení. Malé modely pro překlad, rozpoznání a hlas Xiao Ya se stahují jen jednou. Rozšíření počítá jen anonymní události použití a váš text nečte.
-
-❓ Co je pinyin?
-💡 Zápis výslovnosti hanzi latinkou se značkami tónů.
+📷 Fotky, dokumenty a řeč
+Fotky, naskenované stránky, PDF a soubory Wordu se čtou přímo v počítači. Jedním tlačítkem si větu poslechnete, a co řeknete mandarínsky do mikrofonu, objeví se jako text.
 
 Oficiální web: pinyinconvert.com
 
-❓ Funguje na každém webu?
-💡 Na každé stránce s čínským textem. Interní stránky prohlížeče anotovat nelze.
+🔒 Soukromí
+Registrace není potřeba. Pinyin i text z fotek vzniká přímo v počítači. Když místní model pro překlad nebo předčítání ještě není připravený, odejde text na pinyinconvert.com; tam se zapisuje i hlasový diktát. Zpracuje se v paměti a neuloží se; sbírají se jen anonymní statistiky.
+
+❓ Co je pinyin?
+💡 Zápis čínské výslovnosti latinkou se značkami tónů.
+❓ Funguje na každé stránce?
+💡 Na každé stránce s čínštinou, kromě interních stránek prohlížeče.

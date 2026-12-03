@@ -21,7 +21,7 @@ const brand = JSON.parse(readFileSync(path.join(root, 'brands/pinyin-converter/b
 const version = JSON.parse(readFileSync(path.join(source, 'manifest.json'), 'utf8')).version;
 const out = path.join(root, 'zips', `stores-${version}`);
 // a store whose last published version is already the source version gets a higher one (Chrome Web Store has 2.1.0)
-const STORE_VERSION = { chrome: '2.2.0' };
+const STORE_VERSION = {};   // the source (2.3.0) is above every published version; Chrome Web Store had 2.2.0
 const fail = m => { console.error('✗ ' + m); process.exit(1); };
 
 function patch(dir, file, edits) {
@@ -187,12 +187,13 @@ const variants = {
     patch(dir, 'background.js', [["  // Browsers without a side panel (Firefox): the toolbar popup, or the same document in a compact window.\n  try {", "  // Opera: the dock in the page (needs no click)\n  try { if (Number.isInteger(tabId)) { try { const r = await chrome.tabs.sendMessage(tabId, { type: 'CTP_DOCK_OPEN' }); if (r && r.ok) return true; } catch (_) { await chrome.scripting.executeScript({ target: { tabId }, files: ['dock.js'] }); const r = await chrome.tabs.sendMessage(tabId, { type: 'CTP_DOCK_OPEN' }); if (r && r.ok) return true; } } } catch (_) { /* the page cannot hold the dock */ }\n  // Browsers without a side panel: the toolbar popup, or the same document in a compact window.\n  try {"]]);
     writeFileSync(path.join(dir, 'background.js'), readFileSync(path.join(dir, 'background.js'), 'utf8') + dockClick);
     // Opera keeps extensions off search-result pages until the person allows it: say so, with the exact switch
-    patch(dir, 'popup-v2.js', [["'Cannot access this page. Refresh it and retry.'", "'Cannot access this page. Opera blocks extensions on search pages: open opera://extensions, find Pinyin Converter and turn on \\u201cAllow access to search page results\\u201d. On any other page, refresh it and retry.'"]]);
+    // a page Opera keeps extensions off (its search result pages): the exact switch, not "Reload"
+    patch(dir, 'popup-v2.js', [["    showPageNote(reason||'unknown',S('This page is not connected yet.'),", "    if(/(^|\\.)(google|bing|yandex|duckduckgo|baidu|yahoo|ecosia|startpage|search\\.brave)\\./.test(domain)){showPageNote('opera_search','Opera blocks extensions on search pages: open opera://extensions, find Pinyin Converter and turn on \\u201cAllow access to search page results\\u201d.');focusSource();return;}\n    showPageNote(reason||'unknown',S('This page is not connected yet.'),"]]);
     // Opera has no sidePanel API, but its own sidebar_action: the same page as Chrome's side panel, opened from Opera's sidebar
     manifestEdit(dir, m => { m.sidebar_action = { default_title: '__MSG_actionTitle__', default_icon: m.icons, default_panel: 'popup-v2.html?panel=1' }; });
   },
   firefox: dir => {
-    patch(dir, 'background.js', [["importScripts('lib/amplitude.js');\nimportScripts('lib/ga4.js');\nimportScripts('i18n/catalog.js');\nimportScripts('lib/i18n.js');", "if (typeof importScripts === 'function') {\n  importScripts('lib/amplitude.js');\n  importScripts('lib/ga4.js');\n  importScripts('i18n/catalog.js');\n  importScripts('lib/i18n.js');\n}"]]);
+    patch(dir, 'background.js', [["importScripts('lib/amplitude.js');\nimportScripts('lib/error-metrics.js');\nimportScripts('lib/smart-fallback.js');\nimportScripts('lib/cloud.js');\nimportScripts('lib/ga4.js');\nimportScripts('i18n/catalog.js');\nimportScripts('lib/i18n.js');", "if (typeof importScripts === 'function') {\n  importScripts('lib/amplitude.js');\n  importScripts('lib/error-metrics.js');\n  importScripts('lib/smart-fallback.js');\n  importScripts('lib/cloud.js');\n  importScripts('lib/ga4.js');\n  importScripts('i18n/catalog.js');\n  importScripts('lib/i18n.js');\n}"]]);
     patch(dir, 'background.js', [["UNINSTALL_URL + '?amp_device_id=' + deviceId)", "UNINSTALL_URL + '?amp_device_id=' + deviceId + '&browser=firefox')"]]);
     // in a Firefox content script a top-level `var` is not a property of window, and lib/readings.js looks for window.PinyinPro
     { const f = path.join(dir, 'lib/pinyin-pro.js'); writeFileSync(f, readFileSync(f, 'utf8') + '\n;try { self.PinyinPro = PinyinPro; } catch (_) {}\n'); }
@@ -215,8 +216,8 @@ const variants = {
     manifestEdit(dir, m => {
       delete m.minimum_chrome_version;
       m.permissions = m.permissions.filter(p => p !== 'offscreen');
-      m.background = { scripts: ['lib/amplitude.js', 'lib/ga4.js', 'i18n/catalog.js', 'lib/i18n.js', 'background.js'] };
-      m.browser_specific_settings = { gecko: { id: 'pinyin-converter@pinyinconvert.com', strict_min_version: '140.0', data_collection_permissions: { required: ['none'], optional: ['technicalAndInteraction'] } } };
+      m.background = { scripts: ['lib/amplitude.js', 'lib/error-metrics.js', 'lib/smart-fallback.js', 'lib/cloud.js', 'lib/ga4.js', 'i18n/catalog.js', 'lib/i18n.js', 'background.js'] };
+      m.browser_specific_settings = { gecko: { id: 'pinyin-converter@pinyinconvert.com', strict_min_version: '140.0', data_collection_permissions: { required: ['websiteContent'], optional: ['technicalAndInteraction'] } } };
     });
     asBrowser(dir, 'Firefox'); reviews(dir);
     // anonymous usage events leave the browser only when the person allowed them in Firefox's own data consent

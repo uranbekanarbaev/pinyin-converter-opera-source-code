@@ -1,36 +1,34 @@
 Convertidor de pinyin - Pinyin Converter
-Fàcil — Convertidor de pinyin al panell lateral: els tons sobre cada caràcter i el hanzi trobat pel so.
+Pinyin a l'Opera: tons sobre el hanzi a la mateixa pàgina i el so a un clic al tauler.
 ---
-Pinyin Converter posa la lectura sobre cada caràcter. Obre el finestra emergent a Opera, enganxa una frase o selecciona unes paraules.
+🗣️ Pinyin a la mateixa pàgina
+A l'Opera l'extensió obre un tauler a la mateixa pàgina, sense clicar a la barra d'eines. Posa la lectura sobre els hanzi i deixa el text on era.
 
-🚀 Com començar
-1️⃣ Instal·la l'extensió i fixa-la a la barra d'eines
-2️⃣ Obre el finestra emergent, enganxa text xinès o visita una pàgina en xinès
-3️⃣ Activa l'anotació de la pàgina per veure la lectura sobre cada línia i copia el resultat
+📌 Quan va bé
+- Llegir notícies en xinès
+- Desxifrar rètols, cartes i converses
+- Comprovar els tons abans de parlar
 
-🎯 Què fa
-➤ Marques de to, números de to o lletres simples
-➤ Paraules soltes, frases senceres i paràgrafs llargs
-➤ Caràcters simplificats i tradicionals a la mateixa pantalla
-➤ Escriu un so i tria el hanzi de la llista; escriu una paraula en anglès i obtindràs els hanzi amb la lectura
+🔴 Com fer-ho
+① Instal·leu l'extensió i deixeu-la fixada al menú
+② Seleccioneu o enganxeu text xinès
+③ Llegiu la pronúncia o activeu l'anotació de la pàgina
 
-La lectura depèn del context: 银行 es llegeix yín háng i 行长 es llegeix háng zhǎng.
+✨ Funcions
+• Tons amb marques, amb números, amb lletres simples o amb bopomofo
+• Un color per a cada to
+• Frases i paràgrafs llargs
 
-📖 Quan ajuda
-• Llegir notícies i publicacions en xinès
-• Comprovar el to abans de parlar: mā, má, mǎ i mà són quatre paraules diferents
-• Llegir cartells i menús sense obrir un diccionari
+🖼️ Fitxers i veu
+Fotos, documents escanejats, PDF i fitxers Word passen pel reconeixement de text al mateix aparell. Premeu Escolta per sentir-ho en veu alta, o parleu al micròfon i s'escriu en mandarí.
 
-🎓 Per a qui estudia
-Comença amb un text curt. Llegeix en veu alta amb els tons visibles, apaga l'anotació i torna a llegir. Obre imatges, escanejos, PDF o documents Word al panell: el reconeixement del text funciona al teu dispositiu. El botó Escolta llegeix el text i el micròfon dicta en mandarí.
+⚠️ Pàgines de cerca
+L'Opera manté les extensions fora dels resultats de cerca fins que ho permeteu: obriu opera://extensions, cerqueu Pinyin Converter i activeu l'accés a aquestes pàgines.
 
-🔒 Privadesa
-Sense compte. Text, imatges i PDF es processen al teu dispositiu. Els models petits de traducció, reconeixement i veu Xiao Ya es baixen una sola vegada. L'extensió només compta esdeveniments d'ús anònims i no llegeix el teu text.
+Web oficial: pinyinconvert.com
+
+🔐 Les vostres dades
+Cap compte. El pinyin i el text de les fotos no surten del vostre aparell. Quan l'aparell no pot traduir o pronunciar, i sempre en el dictat, ajuda pinyinconvert.com: ho processa en memòria i no ho desa. Només s'hi apunten esdeveniments anònims.
 
 ❓ Què és el pinyin?
-💡 L'escriptura de la pronúncia dels hanzi amb lletres llatines i marques de to.
-
-Lloc web oficial: pinyinconvert.com
-
-❓ Funciona a tots els llocs?
-💡 A qualsevol pàgina amb text xinès. Les pàgines internes del navegador no es poden anotar.
+👉 La manera d'escriure com sona cada paraula xinesa amb l'alfabet llatí.

@@ -1,50 +1,38 @@
 Conversor de pinyin chino - Pinyin Converter
-Fácil — Conversor de pinyin chino en Firefox: la ventana pone los tonos sobre los hanzi, todo en tu dispositivo.
+Pinyin chino en Firefox: una barra lateral que se abre desde la barra de herramientas pone los tonos sobre cada hanzi.
 ---
-Pinyin Converter escribe la lectura sobre los hanzi en la ventana de la barra de herramientas y en la página que estás leyendo. La conversión ocurre dentro del navegador.
+🔊 Chino con lectura en la barra lateral
+La extensión muestra la pronunciación en pinyin sobre los caracteres chinos. Vive en la barra lateral de Firefox, que el botón de la barra de herramientas abre y cierra, y se queda al cambiar de pestaña.
 
-🚀 Cómo empezar
-1️⃣ Instalá la extensión y fijala en la barra de herramientas
-2️⃣ Abrí el ventana emergente, pegá texto en chino o visitá una página en chino
-3️⃣ Leé el resultado, o activá la anotación de la página para ver la lectura sobre cada línea
-4️⃣ Copiá el resultado en el formato que piden tus apuntes
+⚙️ Qué hace
+▸ Convierte palabras, frases o párrafos enteros
+▸ Da los tonos como marcas, números o bopomofo
+▸ Muestra caracteres simplificados y tradicionales juntos
+▸ Del sonido escrito al hanzi, también desde palabras en inglés
+▸ Anotación de página sobre cada línea de un artículo
 
-🎯 Qué hace
-➤ Marcas de tono, números de tono o letras simples, como prefieras
-➤ Palabras sueltas, frases enteras y párrafos largos
-➤ Caracteres simplificados y tradicionales en la misma pantalla
-➤ Escribí un sonido y elegí el hanzi de la lista, el camino inverso
-➤ Escribí una palabra en inglés y obtené los hanzi con su lectura
+💬 Para qué
+• Seguir la prensa y las redes en chino
+• Descifrar carteles y cartas de restaurante
+• Revisar el tono antes de hablar
+• Repasar una pinyin chart sin salir de la página
 
-La lectura depende del contexto: 银行 se lee yín háng y 行长 se lee háng zhǎng.
+📚 Si estás aprendiendo
+Un párrafo de un sitio de noticias basta para empezar. Primero lee en voz alta con los tonos a la vista y luego apaga la anotación y vuelve a leer. Lo que no recuerdes pasa a tu lista de estudio. El botón Escuchar lee la frase.
 
-📖 Cuándo ayuda
-• Leer noticias y publicaciones en chino
-• Comprobar el tono antes de hablar: mā, má, mǎ y mà son cuatro palabras distintas
-• Leer carteles y menús sin abrir un diccionario
-• Encontrar el hanzi cuando solo conocés el sonido, como en un pinyin chart dentro del panel
+✅ Puesta en marcha
+1️⃣ Instalá la extensión y fija el icono
+2️⃣ Abrí la barra lateral y pegá el texto
+3️⃣ Copiá el resultado en el formato que pidan tus apuntes
 
-🎓 Para quien estudia
-Empezá con un texto corto. Un párrafo de un sitio de noticias alcanza para la primera sesión. Leé en voz alta con los tonos visibles, después apagá la anotación y volvé a leer. Las palabras que no recordaste son las que van a la lista de estudio. Para escucharlo, usá también el botón Escuchar.
+Sitio web oficial: pinyinconvert.com
 
-📷 Imágenes, archivos y voz
-Abrí en el panel una imagen, un escaneo, un PDF o un documento Word. El reconocimiento de texto se ejecuta en tu dispositivo y la lectura aparece en cuanto se encuentra el texto. El botón Escuchar lee el texto y el botón del micrófono dicta en mandarín.
+🛡️ Privacidad
+No pide cuenta. El pinyin y la lectura de texto en imágenes pasan en el dispositivo. La traducción y la escucha reciben respuesta de nuestro servidor pinyinconvert.com si no hay un modelo local, y el dictado siempre se transcribe ahí, sin guardar nada. Los conteos anónimos de uso son opcionales y Firefox pregunta primero; tu texto nunca entra en ellos.
 
-⚙️ Ajustes
-- Marcas de tono (pīnyīn), sílabas separadas, números de tono o bopomofo
-- Un color distinto para cada tono
-- Cambio de tono de 一 y 不: yí gè y bú shì se leen como se dicen
-- Tamaño del texto en el panel y en las lecturas de las páginas
-
-🔒 Privacidad
-Sin cuenta. El texto, las imágenes y los PDF se procesan en tu dispositivo. La traducción, el reconocimiento de texto y la voz Xiao Ya usan modelos pequeños que se descargan una vez al primer uso y se guardan en el navegador. La extensión solo cuenta eventos de uso anónimos y no lee tu texto.
-
-❓ ¿Qué es el pinyin chino?
-💡 Es la escritura de la pronunciación de los hanzi con letras latinas y marcas de tono. Funciona en el panel y en las páginas web.
-❓ ¿Se puede usar al revés?
-💡 Sí. Escribí un sonido y elegí el hanzi de la lista.
-
-Sitio oficial: pinyinconvert.com
-
-❓ ¿Funciona en todos los sitios?
-💡 En cualquier página con texto chino. Las páginas internas del navegador no se pueden anotar.
+❔ ¿Qué es el pinyin?
+💡 La pronunciación del chino escrita con letras y marcas de tono.
+❔ ¿Funciona al revés?
+💡 Sí: escribe el sonido y toma el hanzi de la lista.
+❔ ¿Va en cualquier sitio?
+💡 En cualquier página con chino; las páginas internas del navegador no se pueden anotar.

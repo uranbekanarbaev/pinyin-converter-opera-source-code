@@ -1,6 +1,7 @@
 Konverter Hanzi Mandarin - Pinyin Converter
 Mudah — Hanzi to pinyin di panel samping: nada tampil di atas teks Mandarin, dan hanzi bisa dicari dari bunyinya.
 ---
+🔍 Cara baca di atas setiap karakter
 Pinyin Converter menaruh cara baca tepat di atas setiap hanzi. Buka panel samping di sebelah halaman, tempel kalimat, atau pilih beberapa kata.
 
 🚀 Cara mulai
@@ -37,7 +38,7 @@ Buka gambar, hasil pindai, PDF, atau dokumen Word di panel. Pengenalan teks berj
 - Ukuran teks panel dan cara baca di halaman
 
 🔒 Privasi
-Tanpa akun. Teks, gambar, dan PDF diproses di perangkat Anda. Terjemahan, pengenalan teks, dan suara Xiao Ya memakai model kecil yang diunduh sekali saat pertama dipakai dan disimpan di peramban. Ekstensi hanya menghitung peristiwa penggunaan anonim dan tidak membaca teks Anda.
+Tanpa akun. Konversi pinyin dan pengenalan teks pada gambar berjalan di perangkat Anda. Terjemahan dan suara Xiao Ya juga berjalan di perangkat setelah model kecilnya diunduh; jika belum, server kami pinyinconvert.com yang menjawab, dan dikte mikrofon selalu ditulis oleh server. Server tidak menyimpan apa pun, dan ekstensi hanya menghitung peristiwa penggunaan anonim, bukan teks Anda.
 
 ❓ Apa itu pinyin?
 💡 Cara menulis lafal hanzi dengan huruf Latin dan tanda nada. Bisa dipakai di panel dan di halaman web.

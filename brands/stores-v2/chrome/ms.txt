@@ -1,6 +1,7 @@
 Penukar Pinyin - Pinyin Converter
 Mudah — Pinyin converter di panel sisi: hanyu pinyin dengan tanda nada di atas teks Cina, dan cari hanzi daripada bunyi.
 ---
+🔍 Sebutan di atas setiap aksara
 Pinyin Converter meletakkan bacaan tepat di atas setiap hanzi. Buka panel sisi di sebelah halaman, tampal ayat, atau pilih beberapa perkataan.
 
 🚀 Cara bermula
@@ -37,7 +38,7 @@ Buka gambar, imbasan, PDF atau dokumen Word dalam panel. Pengecaman teks berjala
 - Saiz teks panel dan bacaan pada halaman
 
 🔒 Privasi
-Tiada akaun. Teks, gambar dan PDF diproses pada peranti anda. Terjemahan, pengecaman teks dan suara Xiao Ya menggunakan model kecil yang dimuat turun sekali semasa kali pertama digunakan dan disimpan dalam pelayar. Sambungan hanya mengira peristiwa penggunaan tanpa nama dan tidak membaca teks anda.
+Tiada akaun. Penukaran pinyin dan pengecaman teks dalam gambar berjalan pada peranti anda. Terjemahan dan suara guna peranti jika modelnya sudah ada, jika tidak pelayan kami pinyinconvert.com yang menjawab, manakala imlak mikrofon sentiasa ditulis oleh pelayan. Pelayan tidak menyimpan apa-apa dan sambungan hanya mengira peristiwa penggunaan tanpa nama, bukan teks anda.
 
 ❓ Apakah sebutan hanzi dengan huruf Latin itu?
 💡 Cara menulis sebutan hanzi dengan huruf Latin dan tanda nada. Boleh digunakan dalam panel dan pada halaman web.

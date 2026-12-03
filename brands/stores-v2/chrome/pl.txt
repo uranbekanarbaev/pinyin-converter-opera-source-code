@@ -1,6 +1,7 @@
 Konwerter Pinyin - Pinyin Converter
 Łatwo — Konwerter pinyin w panelu bocznym: tony nad znakami i hanzi znajdowane po dźwięku.
 ---
+🔍 Wymowa nad każdym znakiem
 Pinyin Converter stawia odczyt nad każdym znakiem. Otwórz panel boczny obok witryny, wklej zdanie albo zaznacz kilka słów.
 
 🚀 Jak zacząć
@@ -37,7 +38,7 @@ Otwórz w panelu obraz, skan, plik PDF albo dokument Word. Rozpoznawanie tekstu 
 - Rozmiar tekstu w panelu i w odczytach na stronach
 
 🔒 Prywatność
-Bez konta. Tekst, obrazy i pliki PDF są przetwarzane na Twoim urządzeniu. Tłumaczenie, rozpoznawanie tekstu i głos Xiao Ya używają małych modeli pobieranych raz przy pierwszym użyciu i zapisywanych w przeglądarce. Rozszerzenie liczy tylko anonimowe zdarzenia użycia i nie czyta Twojego tekstu.
+Bez konta. Zamiana na pinyin i rozpoznawanie tekstu na obrazach działają na Twoim urządzeniu. Tłumaczenie i głos korzystają z urządzenia, gdy ich modele są już pobrane, w przeciwnym razie odpowiada nasz serwer pinyinconvert.com, a dyktowanie przez mikrofon zawsze zapisuje serwer. Serwer niczego nie przechowuje, a rozszerzenie liczy tylko anonimowe zdarzenia użycia, nigdy Twój tekst.
 
 ❓ Czym jest pinyin?
 💡 To zapis wymowy hanzi literami łacińskimi ze znakami tonów. Działa w panelu i w internecie.

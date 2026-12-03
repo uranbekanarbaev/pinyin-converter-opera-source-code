@@ -1,36 +1,29 @@
 Pinyin-muunnin - Pinyin Converter
-Helposti — Pinyin-muunnin sivupaneelissa: äänteet merkkien päällä ja hanzit löytyvät äänen perusteella.
+Pinyin Edgessä: sivupaneeli laittaa äänteet jokaisen hanzin päälle ja englanninkielisen merkityksen alle.
 ---
-Pinyin Converter asettaa ääntämyksen jokaisen merkin päälle. Avaa sivupaneeli selaimessa Edge, liitä lause tai valitse muutama sana.
+🔍 Lukutapa jokaisen merkin päällä
+Pinyin Converter asettaa lukutavan jokaisen kiinalaisen merkin päälle. Edgen sivupaneeli pysyy auki sivun vieressä, joten teksti on näkyvissä ja äänteet sen yläpuolella.
 
-🚀 Näin pääset alkuun
-1️⃣ Asenna laajennus ja kiinnitä se työkalupalkkiin
-2️⃣ Avaa sivupaneeli, liitä kiinankielinen katkelma tai avaa kiinankielinen verkkosivu
-3️⃣ Ota sivun merkintä käyttöön, jolloin ääntämys näkyy jokaisen rivin päällä, ja kopioi tulos
+🚀 Kolmessa vaiheessa
+1️⃣ Lisää laajennus ja kiinnitä se valikosta
+2️⃣ Avaa sivupaneeli ja liitä tai valitse kiinankielinen teksti
+3️⃣ Lue äänteet tai kytke sivun merkintä päälle
 
-🎯 Mitä se osaa
-➤ Sävymerkit, sävynumerot tai tavalliset kirjaimet
-➤ Yksittäiset sanat, kokonaiset lauseet ja pitkät kappaleet
-➤ Yksinkertaistetut ja perinteiset esitystavat samalla näytöllä
-➤ Kirjoita ääni ja valitse hanzi luettelosta; kirjoita englanninkielinen sana ja saat hanzit lukutapoineen
+🎯 Ominaisuudet
+➤ Äänteen merkit, numerot tai tavalliset kirjaimet, kuten haluat
+➤ Yksittäiset sanat, lauseet ja pitkät kappaleet kerralla
+➤ Kirjoita ääni ja valitse etsimäsi hanzi
+➤ Kirjoita englanninkielinen sana ja saat hanzit lukutapoineen
 
-Lukutapa riippuu asiayhteydestä: 银行 luetaan yín háng ja 行长 luetaan háng zhǎng.
+📷 Kuvat, tiedostot ja ääni
+Kuvat, skannaukset, PDF-tiedostot ja Word-asiakirjat tunnistetaan laitteellasi. Painike lukee ääneen ja mikrofoni sanelee mandariinia.
 
-📖 Milloin siitä on apua
-• Kiinankielisten uutisten ja julkaisujen lukeminen
-• Sävyn tarkistaminen ennen puhumista: mā, má, mǎ ja mà ovat neljä eri sanaa
-• Kylttien ja ruokalistojen lukeminen ilman sanakirjaa
-
-🎓 Opiskelijalle
-Aloita lyhyellä pätkällä. Lue ääneen sävymerkkien kanssa, kytke se pois ja lue uudelleen. Avaa paneelissa kuva, skannaus, PDF tai Word-asiakirja: tekstintunnistus toimii laitteellasi. Kuuntele-painike lukee sen ääneen, ja mikrofoni sanelee mandariinia.
+Virallinen sivusto: pinyinconvert.com
 
 🔒 Yksityisyys
-Ei tiliä. Teksti, kuvat ja PDF-tiedostot käsitellään laitteellasi. Pienet käännös-, tunnistus- ja Xiao Ya -äänimallit ladataan vain kerran. Laajennus laskee vain nimettömiä käyttötapahtumia eikä lue tekstiäsi.
+Rekisteröitymistä ei tarvita. Pinyin ja valokuvien tekstintunnistus pysyvät Edgessä. Jos kääntäjä tai ääni ei ole valmiina koneella, lause lähetetään pinyinconvert.com-palvelimelle ja käännös tai ääni palaa takaisin; sanelutallenteet litteroidaan siellä aina. Palvelin käsittelee ne muistissa eikä säilytä niitä. Vain anonyymit klikkaukset lasketaan.
 
 ❓ Mikä pinyin on?
-💡 Hanzien ääntämys kirjoitettuna latinalaisin kirjaimin ja sävymerkein.
-
-Virallinen verkkosivusto: pinyinconvert.com
-
-❓ Toimiiko se kaikilla sivuilla?
-💡 Jokaisella verkkosivulla, jolla on kiinalaista tekstiä. Selaimen omia näkymiä ei voi merkitä.
+💡 Kiinan ääntäminen kirjoitettuna latinalaisin kirjaimin ja äänteen merkein.
+❓ Toimiiko se joka sivulla?
+💡 Jokaisella kiinaa sisältävällä sivulla, selaimen sisäisiä sivuja lukuun ottamatta.

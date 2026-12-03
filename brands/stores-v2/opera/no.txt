@@ -1,36 +1,34 @@
 Pinyin-konverterer - Pinyin Converter
-Enkelt — Pinyin-konverterer i sidepanelet: toner over tegnene, og hanzi finnes ut fra lyden.
+Pinyin i Opera: toner over hanzi rett på siden og lyden ett klikk unna i panelet.
 ---
-Pinyin Converter setter uttalen over hvert tegn. Åpne hurtigvinduet i Opera, lim inn en setning eller merk noen ord.
+🗣️ Uttale rett på siden
+I Opera åpner utvidelsen et panel på selve siden, uten klikk på verktøylinjen. Den legger uttalen over hanzi og lar teksten stå der den var.
 
-🚀 Slik kommer du i gang
-1️⃣ Installer utvidelsen og fest den på verktøylinjen
-2️⃣ Åpne hurtigvinduet, lim inn kinesisk tekst, eller besøk en kinesisk side
-3️⃣ Slå på sidemerking slik at uttalen står over hver linje, og kopier resultatet
+📌 Gode øyeblikk
+- Lese kinesiske nyheter
+- Tolke skilt, menyer og samtaler
+- Sjekke tonene før du sier noe
 
-🎯 Hva den kan
-➤ Tonetegn, tonenumre eller vanlige bokstaver
-➤ Enkeltord, hele setninger og lange avsnitt
-➤ Forenklede og tradisjonelle tegn på samme skjerm
-➤ Skriv en lyd og velg hanzi fra listen; skriv et engelsk ord og få hanzi med uttale
+🔴 Slik gjør du
+① Installer utvidelsen og fest den i menyen
+② Merk eller lim inn kinesisk tekst
+③ Les uttalen, eller slå på sidemerking
 
-Uttalen avhenger av sammenhengen: 银行 leses yín háng, og 行长 leses háng zhǎng.
+✨ Funksjoner
+• Tonetegn, tall, bokstaver eller bopomofo
+• En farge for hver tone
+• Setninger og lange avsnitt
 
-📖 Når den hjelper
-• Lese kinesiske nyheter og innlegg
-• Sjekke tonen før du sier noe: mā, má, mǎ og mà er fire ulike ord
-• Lese skilt og menyer uten ordbok
+🖼️ Filer og stemme
+Bilder, skanninger, PDF-er og Word-dokumenter gjenkjennes på enheten. Knappen Lytt leser høyt, og mikrofonen dikterer på mandarin.
 
-🎓 For deg som lærer
-Start med en kort tekst. Les høyt med tonetegn, slå av merkingen og les igjen. Åpne et bilde, en skanning, en PDF eller et Word-dokument i panelet: gjenkjenningen kjører på enheten din. Knappen Lytt leser teksten, og mikrofonen dikterer på mandarin.
+⚠️ Søkesider
+Opera holder utvidelser utenfor søkeresultater til du tillater det: åpne opera://extensions, finn Pinyin Converter og slå på tilgang til disse sidene.
 
-🔒 Personvern
-Ingen konto. Tekst, bilder og PDF-er behandles på enheten din. Små modeller for oversettelse, gjenkjenning og stemmen Xiao Ya lastes ned bare én gang. Utvidelsen teller bare anonyme bruksfunn og leser ikke teksten din.
+Offisiell nettside: pinyinconvert.com
+
+🔐 Dine data
+Ingen konto. Pinyin og bokstavgjenkjenning i bilder kjøres på datamaskinen din. Finnes ingen lokal modell ennå, leverer serveren pinyinconvert.com oversettelsen og stemmen, og den skriver også ned diktat, uten å ta vare på noe. Bare anonyme hendelser telles, ikke innholdet.
 
 ❓ Hva er pinyin?
-💡 Uttalen av hanzi skrevet med latinske bokstaver og tonetegn.
-
-Offisielt nettsted: pinyinconvert.com
-
-❓ Fungerer det på alle sider?
-💡 På alle sider med kinesisk tekst. Nettleserens interne sider kan ikke merkes.
+👉 Kinesisk uttale skrevet med latinske bokstaver.

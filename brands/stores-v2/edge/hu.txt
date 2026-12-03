@@ -1,36 +1,29 @@
 Pinyin konverter - Pinyin Converter
-Egyszerűen — Pinyin konverter az oldalpanelben: hangsúlyjelek a karakterek felett, hanzi keresése hang alapján.
+Pinyin az Edge-ben: az oldalpanel minden hanzi fölé hangsúlyt, alá angol jelentést tesz.
 ---
-A Pinyin Converter minden karakter fölé teszi a kiejtést. Nyissa meg az oldalsávot a(z) Edge böngészőben, illesszen be egy mondatot, vagy jelöljön ki néhány szót.
+🔍 Az olvasat minden karakter fölött
+A Pinyin Converter minden kínai karakter fölé teszi az olvasatot. Az Edge oldalpanelje nyitva marad az oldal mellett, így a szöveg szem előtt van, a hangsúlyok pedig fölötte.
 
-🚀 Hogyan kezdje
-1️⃣ Telepítse a bővítményt, és tűzze az eszköztárra
-2️⃣ Nyissa meg az oldalsávot, illesszen be kínai szöveget, vagy látogasson el egy kínai weboldalra
-3️⃣ Kapcsolja be a jelölést, hogy a kiejtés minden sor fölött megjelenjen, majd másolja ki az eredményt
+🚀 Három lépésben
+1️⃣ Adja hozzá a bővítményt, és rögzítse a menüből
+2️⃣ Nyissa meg az oldalpanelt, és illesszen be vagy jelöljön ki kínai szöveget
+3️⃣ Olvassa a hangsúlyokat, vagy kapcsolja be az oldali jelölést
 
-🎯 Mit tud
-➤ Ékezetjelek, tónusszámok vagy sima betűk
-➤ Egyes szavak, teljes mondatok és hosszú bekezdések
-➤ Egyszerűsített és hagyományos karakterek ugyanazon a képernyőn
-➤ Írjon be egy hangot, és válasszon hanzit a listából; írjon be angol szót, és megkapja a hanzit kiejtéssel
+🎯 Funkciók
+➤ Hangsúlyjelek, számok vagy sima betűk, ahogy kényelmes
+➤ Egyes szavak, mondatok és hosszú bekezdések egyszerre
+➤ Írjon be egy hangot, és válassza ki a keresett hanzit
+➤ Írjon be egy angol szót, és megkapja a hanzit olvasattal
 
-A kiejtés a környező szavaktól függ: a 银行 yín háng, a 行长 háng zhǎng.
-
-📖 Mikor segít
-• Kínai hírek és bejegyzések olvasása
-• A tónus ellenőrzése beszéd előtt: a mā, má, mǎ és mà négy különböző szó
-• Táblák és étlapok olvasása szótár nélkül
-
-🎓 Tanulóknak
-Kezdjen rövid szöveggel. Olvasson hangosan a látható jelekkel, kapcsolja ki a jelölést, és olvassa újra. A panelben megnyithat képet, szkennelt oldalt, PDF-et vagy Word-dokumentumot: a szövegfelismerés az eszközén fut. A Hallgatás gomb hangosan felolvassa, a mikrofon pedig mandarinul diktál.
-
-🔒 Adatvédelem
-Nincs fiók. A szöveget, a képeket és a PDF-eket az eszköz dolgozza fel. A fordítás, a felismerés és a Xiao Ya felolvasó kis modelljei csak egyszer töltődnek le. A bővítmény csak névtelen használati eseményeket számol, nem olvassa el, amit ír.
-
-❓ Mi a pinyin?
-💡 A hanzi kiejtésének leírása latin betűkkel és hangjelekkel.
+📷 Képek, fájlok és hang
+A képeket, szkenneléseket, PDF-eket és Word-dokumentumokat az eszközén ismeri fel. Egy gomb felolvas, a mikrofonba mondott mandarin beszédből pedig szöveg lesz.
 
 Hivatalos weboldal: pinyinconvert.com
 
+🔒 Adatvédelem
+Regisztráció nem kell. A pinyin és a fotók szövegfelismerése az Edge-ben marad. Ha a gépen nincs kész fordító vagy hang, a mondat a pinyinconvert.com-ra megy, és lefordítva vagy felolvasva jön vissza; a diktálás felvételét mindig ott írják le. A feldolgozás csak memóriában zajlik, semmi nem marad meg. Csak névtelen kattintásokat számolunk.
+
+❓ Mi a pinyin?
+💡 A kínai kiejtés latin betűkkel és hangsúlyjelekkel leírva.
 ❓ Minden oldalon működik?
-💡 Minden kínai szöveget tartalmazó oldalon. A böngésző belső oldalait nem lehet jelölni.
+💡 Minden kínai szöveget tartalmazó oldalon, a böngésző belső oldalait kivéve.

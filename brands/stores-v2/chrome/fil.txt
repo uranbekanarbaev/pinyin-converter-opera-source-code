@@ -1,6 +1,7 @@
 Converter ng Tsino sa Pinyin - Pinyin Converter
 Madali — Chinese pinyin sa side panel: may tone marks sa ibabaw ng bawat karakter, at hanzi na mahahanap mula sa tunog.
 ---
+🔍 Pagbigkas sa ibabaw ng bawat karakter
 Inilalagay ng Pinyin Converter ang basa sa ibabaw ng bawat karakter. Buksan ang side panel sa tabi ng pahina, mag-paste ng pangungusap, o pumili ng ilang salita.
 
 🚀 Paano magsimula
@@ -37,7 +38,7 @@ Buksan sa panel ang larawan, scan, PDF, o Word document. Sa device mo tumatakbo 
 - Laki ng text sa panel at sa basa sa mga pahina
 
 🔒 Privacy
-Walang account. Sa device mo pinoproseso ang text, larawan, at PDF. Ang translation, text recognition, at boses na Xiao Ya ay gumagamit ng maliliit na model na dina-download nang isang beses sa unang gamit at itinatago sa browser. Bilang lang ng anonymous na paggamit ang binibilang ng extension at hindi nito binabasa ang text mo.
+Walang account. Sa device mo ginagawa ang pinyin at ang pagbasa ng teksto sa larawan. Sa device rin tumatakbo ang translation at ang boses na Xiao Ya kapag na-download na ang maliliit nilang model; kung wala pa, ang server naming pinyinconvert.com ang sumasagot, at laging server ang nagsusulat ng dikta sa mikropono. Walang iniimbak ang server, at anonymous na bilang ng paggamit lang ang binibilang ng extension, hindi ang text mo.
 
 ❓ Ano ang pinyin meaning?
 💡 Pagsulat ng bigkas ng hanzi gamit ang Latin letters at tone marks. Gumagana ito sa panel at sa mga web page.

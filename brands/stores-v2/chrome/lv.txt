@@ -1,6 +1,7 @@
 Pinyin pārveidotājs - Pinyin Converter
 Viegli — Pinyin pārveidotājs sānu panelī: toņi virs rakstzīmēm, un hanzi atrodami pēc skaņas.
 ---
+🔍 Izruna virs katras rakstzīmes
 Pinyin Converter liek izrunu virs katras rakstzīmes. Atveriet sānu paneli pārlūkā Chrome, ielīmējiet teikumu vai atlasiet dažus vārdus.
 
 🚀 Kā sākt
@@ -25,7 +26,7 @@ Izruna ir atkarīga no konteksta: 银行 lasa yín háng, bet 行长 lasa háng 
 Sāciet ar īsu fragmentu. Lasiet skaļi ar redzamiem toņiem, izslēdziet anotēšanu un lasiet vēlreiz. Panelī atveriet attēlu, skenējumu, PDF vai Word dokumentu: teksta atpazīšana darbojas jūsu ierīcē. Poga Klausīties nolasa skaļi, un mikrofons diktē mandarīnu valodā.
 
 🔒 Privātums
-Bez konta. Teksts, attēli un PDF tiek apstrādāti jūsu ierīcē. Mazie tulkošanas, atpazīšanas un Xiao Ya balss modeļi tiek lejupielādēti tikai vienreiz. Paplašinājums skaita tikai anonīmus lietošanas notikumus un nelasa jūsu rakstīto.
+Konts nav vajadzīgs. Pinyin pārveide un teksta atpazīšana attēlos notiek jūsu ierīcē. Tulkošana un balss strādā ierīcē, ja to modeļi jau ir lejupielādēti, citādi atbild mūsu serveris pinyinconvert.com, bet mikrofona diktēšanu vienmēr pieraksta serveris. Serveris neko neglabā, un paplašinājums skaita tikai anonīmus lietošanas notikumus bez jūsu teksta.
 
 ❓ Kas ir pinyin?
 💡 Hanzi izrunas pieraksts ar latīņu burtiem un toņu zīmēm.

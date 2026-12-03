@@ -1,36 +1,29 @@
 Convertidor de pinyin - Pinyin Converter
-Fàcil — Convertidor de pinyin al panell lateral: els tons sobre cada caràcter i el hanzi trobat pel so.
+Per a Microsoft Edge: al panell de la dreta, la pronúncia surt damunt de cada hanzi i el sentit en anglès, a sota.
 ---
-Pinyin Converter posa la lectura sobre cada caràcter. Obre el panell lateral a Edge, enganxa una frase o selecciona unes paraules.
+📖 Per a què serveix
+Teniu davant 学生 i no sabeu com es diu? L'extensió hi escriu xué shēng a sobre. A l'Edge, el panell queda obert a la dreta de la web i el text original no es mou.
 
-🚀 Com començar
-1️⃣ Instal·la l'extensió i fixa-la a la barra d'eines
-2️⃣ Obre el panell lateral, enganxa text xinès o visita una pàgina en xinès
-3️⃣ Activa l'anotació de la pàgina per veure la lectura sobre cada línia i copia el resultat
+🛠️ Per començar
+1️⃣ Instal·leu-la des de la botiga i deixeu la icona a la barra de l'Edge
+2️⃣ Obriu el panell i copieu-hi una línia en xinès, o marqueu-la a la web
+3️⃣ Mireu la pronúncia al panell o feu que aparegui damunt de les línies de la web
 
-🎯 Què fa
-➤ Marques de to, números de to o lletres simples
-➤ Paraules soltes, frases senceres i paràgrafs llargs
-➤ Caràcters simplificats i tradicionals a la mateixa pantalla
-➤ Escriu un so i tria el hanzi de la llista; escriu una paraula en anglès i obtindràs els hanzi amb la lectura
+🔤 En els dos sentits
+➤ Tons amb accents (mā), amb xifres (ma1) o sense cap signe
+➤ D'una sola paraula a un article sencer, d'un cop
+➤ Només en sabeu el so? Teclegeu-lo i escolliu el caràcter correcte
+➤ A partir d'un mot anglès, us dona els caràcters xinesos amb la pronúncia
 
-La lectura depèn del context: 银行 es llegeix yín háng i 行长 es llegeix háng zhǎng.
+🎙️ Fotos, documents i so
+El text d'una foto, d'una pàgina escanejada, d'un PDF o d'un Word es llegeix a l'ordinador mateix. Amb un botó escolteu la frase. Si parleu en mandarí al micròfon, surt escrit.
 
-📖 Quan ajuda
-• Llegir notícies i publicacions en xinès
-• Comprovar el to abans de parlar: mā, má, mǎ i mà són quatre paraules diferents
-• Llegir cartells i menús sense obrir un diccionari
+Web oficial: pinyinconvert.com
 
-🎓 Per a qui estudia
-Comença amb un text curt. Llegeix en veu alta amb els tons visibles, apaga l'anotació i torna a llegir. Obre imatges, escanejos, PDF o documents Word al panell: el reconeixement del text funciona al teu dispositiu. El botó Escolta llegeix el text i el micròfon dicta en mandarí.
+🛡️ Les vostres dades
+No cal registrar-se. El pinyin i el text de les fotos es treuen a l'ordinador mateix. Si el model local de traducció o de lectura encara no és a punt, el text va a pinyinconvert.com, i allà també s'escriu el que dicteu. Es processa en memòria i no s'emmagatzema; les estadístiques no porten cap nom.
 
-🔒 Privadesa
-Sense compte. Text, imatges i PDF es processen al teu dispositiu. Els models petits de traducció, reconeixement i veu Xiao Ya es baixen una sola vegada. L'extensió només compta esdeveniments d'ús anònims i no llegeix el teu text.
-
-❓ Què és el pinyin?
-💡 L'escriptura de la pronúncia dels hanzi amb lletres llatines i marques de to.
-
-Lloc web oficial: pinyinconvert.com
-
-❓ Funciona a tots els llocs?
-💡 A qualsevol pàgina amb text xinès. Les pàgines internes del navegador no es poden anotar.
+❓ Què vol dir pinyin?
+💡 És com s'escriu el so dels caràcters xinesos amb l'alfabet llatí, amb accents per als tons.
+❓ Va en qualsevol web?
+💡 Allà on hi hagi xinès. Les pàgines pròpies de l'Edge, com la configuració, queden fora.

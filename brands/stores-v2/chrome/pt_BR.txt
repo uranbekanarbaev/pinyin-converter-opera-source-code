@@ -1,6 +1,7 @@
 Conversor de Pinyin - Pinyin Converter
 Fácil — Conversor de pinyin no painel lateral: os tons ficam sobre cada caractere e o hanzi é achado pelo som.
 ---
+🔍 A leitura sobre cada caractere
 O Pinyin Converter coloca a leitura sobre cada caractere. Abra o painel lateral ao lado da página, cole uma frase ou selecione algumas palavras.
 
 🚀 Como começar
@@ -37,7 +38,7 @@ Abra no painel uma imagem, um escaneamento, um PDF ou um documento Word. O recon
 - Tamanho do texto no painel e nas leituras das páginas
 
 🔒 Privacidade
-Sem conta. Texto, imagens e PDF são processados no seu dispositivo. Tradução, reconhecimento de texto e a voz Xiao Ya usam modelos pequenos baixados uma vez no primeiro uso e guardados no navegador. A extensão só conta eventos de uso anônimos e não lê o seu texto.
+Sem conta. A conversão para pinyin e o reconhecimento de texto em imagens rodam no seu dispositivo. Tradução e voz usam o dispositivo quando os modelos já estão lá; se não, quem responde é o nosso servidor pinyinconvert.com, e o ditado pelo microfone é sempre transcrito pelo servidor. O servidor não guarda nada, e a extensão só conta eventos de uso anônimos, nunca o seu texto.
 
 ❓ O que é pinyin?
 💡 É a escrita da pronúncia dos hanzi com letras latinas e marcas de tom. Funciona no painel e nas páginas da web.

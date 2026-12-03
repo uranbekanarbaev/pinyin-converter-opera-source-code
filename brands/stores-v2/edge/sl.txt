@@ -1,36 +1,29 @@
 Pretvornik pinyin - Pinyin Converter
-Preprosto — Pretvornik pinyin v stranski plošči: toni nad znaki in hanzi, najdeni po zvoku.
+Pinyin v Edgeu: stranska vrstica daje tone nad vsak hanzi in angleški pomen pod njega.
 ---
-Pinyin Converter postavi branje nad vsak znak. Odprite stransko ploščo v brskalniku Edge, prilepite stavek ali izberite nekaj besed.
+🔍 Branje nad vsakim znakom
+Pinyin Converter postavi branje nad vsak kitajski znak. Stranska vrstica v Edgeu ostane odprta ob strani, tako da je besedilo pred očmi, toni pa nad njim.
 
-🚀 Kako začeti
-1️⃣ Namestite razširitev in jo pripnite v orodno vrstico
-2️⃣ Odprite ploščo, prilepite kitajsko besedilo ali obiščite kitajsko spletišče
-3️⃣ Vklopite označevanje na spletišču, da se branje prikaže nad vsako vrstico, in kopirajte rezultat
+🚀 V treh korakih
+1️⃣ Dodajte razširitev in jo pripnite v meniju
+2️⃣ Odprite stransko vrstico ter prilepite ali označite kitajsko besedilo
+3️⃣ Berite tone ali vklopite označevanje na strani
 
-🎯 Kaj zna
-➤ Oznake tonov, številke tonov ali navadne črke
-➤ Posamezne izraze, cele stavke in dolge odstavke
-➤ Poenostavljeni in tradicionalni znaki na istem zaslonu
-➤ Vtipkajte zvok in izberite hanzi s seznama; vtipkajte angleško besedo in dobite hanzi z branjem
+🎯 Funkcije
+➤ Oznake tonov, številke ali navadne črke, kot želite
+➤ Posamezne besede, stavki in dolgi odstavki naenkrat
+➤ Vpišite glas in izberite hanzi, ki ga iščete
+➤ Vpišite angleško besedo in dobite hanzi z branjem
 
-Branje je odvisno od konteksta: 银行 se bere yín háng, 行长 pa háng zhǎng.
+📷 Slike, datoteke in glas
+Slike, skeni, PDF-ji in dokumenti Word se prepoznajo v vaši napravi. Gumb bere na glas, mikrofon pa narekuje v mandarinščini.
 
-📖 Kdaj pomaga
-• Branje kitajskih novic in objav
-• Preverjanje tona pred govorjenjem: mā, má, mǎ in mà so štiri različni zlogi
-• Branje tabel in jedilnikov brez slovarja
-
-🎓 Za učence
-Začnite s kratkim odlomkom. Berite na glas z vidnimi toni, izklopite označevanje in berite znova. V plošči odprite sliko, skeniran dokument, PDF ali Word: prepoznavanje znakov deluje na vaši napravi. Gumb Poslušaj prebere besedilo, mikrofon pa narekuje v mandarinščini.
+Uradna stran: pinyinconvert.com
 
 🔒 Zasebnost
-Brez računa. Vnos, slike in datoteke PDF se obdelajo na vaši napravi. Majhni modeli za prevod, prepoznavanje in glas Xiao Ya se prenesejo samo enkrat. Razširitev šteje le anonimne dogodke uporabe in ne bere vaše vsebine.
+Računa ne potrebujete. Pretvorba v pinyin in branje slik potekata kar v brskalniku. Če prevajalnik ali glas v napravi še ni pripravljen, stavek obdela naš strežnik, enako posnetek pri nareku, in nič od tega ne ostane shranjeno. Beležijo se le anonimna števila klikov brez vsebine.
 
 ❓ Kaj je pinyin?
-💡 Zapis izgovorjave hanzijev z latinskimi črkami in oznakami tonov.
-
-Uradna spletna stran: pinyinconvert.com
-
-❓ Ali deluje na vseh straneh?
-💡 Povsod, kjer je kitajsko besedilo. Notranjih strani brskalnika ni mogoče označiti.
+💡 Zapis kitajske izgovorjave z latinico in oznakami tonov.
+❓ Ali deluje povsod?
+💡 Na vseh straneh s kitajščino, razen na notranjih straneh brskalnika.

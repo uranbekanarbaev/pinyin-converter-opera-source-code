@@ -1,50 +1,38 @@
 Konwerter Pinyin - Pinyin Converter
-Łatwo — Konwerter pinyin w Firefox: okno popup stawia tony nad hanzi, wszystko na Twoim urządzeniu.
+Pinyin w Firefoksie: pasek boczny stawia tony nad hanzi i odczytuje też tekst z obrazów.
 ---
-Pinyin Converter zapisuje odczyt nad hanzi w oknie na pasku narzędzi i w czytanym materiale. Konwersja odbywa się w przeglądarce.
+🔊 Chiński z odczytem w pasku bocznym
+To rozszerzenie pokazuje wymowę nad chińskimi znakami. Mieszka w pasku bocznym Firefoksa, który otwiera i zamyka przycisk paska narzędzi, i zostaje przy zmianie karty.
 
-🚀 Jak zacząć
-1️⃣ Zainstaluj rozszerzenie i przypnij je do paska narzędzi
-2️⃣ Otwórz okno popup, wklej chiński tekst albo wejdź na stronę po chińsku
-3️⃣ Przeczytaj wynik albo włącz adnotacje witryny, by nad każdym wierszem pojawił się odczyt
-4️⃣ Skopiuj wynik w formacie, którego potrzebują Twoje notatki
+⚙️ Co potrafi
+▸ Zamienia słowa, zdania lub całe akapity
+▸ Podaje tony jako znaki, cyfry lub bopomofo
+▸ Pokazuje znaki uproszczone i tradycyjne obok siebie
+▸ Od wpisanego dźwięku do hanzi, także z angielskich słów
+▸ Adnotacja strony nad każdą linią artykułu
 
-🎯 Co potrafi
-➤ Znaki tonów, numery tonów albo zwykłe litery, do wyboru
-➤ Pojedyncze słowa, całe zdania i długie akapity
-➤ Znaki uproszczone i tradycyjne na tym samym ekranie
-➤ Wpisz dźwięk i wybierz hanzi z listy, czyli droga w odwrotnym kierunku
-➤ Wpisz angielskie słowo i dostań hanzi z odczytem
+💬 Do czego
+• Czytanie chińskich wiadomości i wpisów
+• Rozszyfrowywanie szyldów i menu
+• Sprawdzenie tonu przed mówieniem, czyli han yu pin yin bez tablicy
+• Alternatywa dla programów typu klawiatura pinyin przy wklejaniu tekstu
 
-Odczyt zależy od kontekstu: 银行 czyta się yín háng, a 行长 czyta się háng zhǎng.
+📚 Dla uczących się
+Akapit z serwisu informacyjnego wystarczy na początek. Najpierw czytaj na głos przy widocznych tonach, potem wyłącz adnotację i przeczytaj jeszcze raz. Co zapomnisz, trafia na Twoją listę. Przycisk Słuchaj czyta zdanie.
 
-📖 Kiedy się przydaje
-• Czytanie chińskich wiadomości i postów
-• Sprawdzenie tonu przed wypowiedzeniem: mā, má, mǎ i mà to cztery różne słowa
-• Czytanie szyldów i menu bez otwierania słownika
-• Szukanie hanzi, gdy znasz tylko dźwięk, jak na klawiaturze pinyin w panelu
-
-🎓 Dla uczących się
-Zacznij od krótkiego tekstu. Akapit z serwisu informacyjnego wystarczy na pierwszą sesję. Czytaj na głos, gdy widać znaki tonów, potem wyłącz adnotacje i przeczytaj jeszcze raz. Słowa, których nie pamiętasz, trafiają na listę do nauki. Żeby je usłyszeć, użyj też przycisku Słuchaj. Czytasz hanyu pinyin w notatkach? Wystarczy klawiatura pinyin w panelu, bez dodatkowych narzędzi.
-
-📷 Obrazy, pliki i głos
-Otwórz w panelu obraz, skan, plik PDF albo dokument Word. Rozpoznawanie tekstu działa na Twoim urządzeniu, a odczyt pojawia się, gdy tekst zostanie znaleziony. Przycisk Słuchaj czyta tekst, a przycisk mikrofonu dyktuje po mandaryńsku.
-
-⚙️ Ustawienia
-- Znaki tonów (pīnyīn), rozdzielone sylaby, numery tonów albo bopomofo
-- Osobny kolor dla każdego tonu
-- Zmiana tonu przy 一 i 不: yí gè i bú shì czyta się tak, jak się mówi
-- Rozmiar tekstu w panelu i w odczytach na stronach
-
-🔒 Prywatność
-Bez konta. Tekst, obrazy i pliki PDF są przetwarzane na Twoim urządzeniu. Tłumaczenie, rozpoznawanie tekstu i głos Xiao Ya używają małych modeli pobieranych raz przy pierwszym użyciu i zapisywanych w przeglądarce. Rozszerzenie liczy tylko anonimowe zdarzenia użycia i nie czyta Twojego tekstu.
-
-❓ Czym jest pinyin?
-💡 To zapis wymowy hanzi literami łacińskimi ze znakami tonów. Działa w panelu i w internecie.
-❓ Czy działa też odwrotnie?
-💡 Tak. Wpisz dźwięk i wybierz hanzi z listy.
+✅ Instalacja
+1️⃣ Zainstaluj dodatek i przypnij ikonę
+2️⃣ Otwórz pasek boczny i wklej tekst
+3️⃣ Skopiuj wynik w formacie, którego potrzebują Twoje notatki
 
 Oficjalna strona: pinyinconvert.com
 
-❓ Czy działa na każdej stronie?
-💡 Na każdej stronie z chińskim tekstem. Wewnętrznych stron przeglądarki nie da się opisać adnotacjami.
+🛡️ Prywatność
+Nie wymaga konta. Pinyin i odczyt tekstu ze zdjęć odbywają się na urządzeniu. Do tłumaczenia i czytania na głos bez lokalnego modelu oraz do dyktowania służy serwer pinyinconvert.com, który przetwarza dane w pamięci i ich nie zapisuje. Anonimowe statystyki użycia są opcjonalne i dodatek najpierw pyta o zgodę; Twój tekst nigdy do nich nie trafia.
+
+❔ Co to jest pinyin?
+💡 Chińska wymowa zapisana literami z tonami.
+❔ Czy to działa w drugą stronę?
+💡 Tak: wpisz dźwięk i weź hanzi z listy.
+❔ Na jakich stronach?
+💡 Na każdej z chińskim tekstem, poza stronami wewnętrznymi. Hanyu pinyin wszędzie tak samo.

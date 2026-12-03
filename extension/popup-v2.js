@@ -12,7 +12,7 @@
   const translationCache=new Map();
   const source=$('source'), status=$('status');
   const popupBootAt=Number(self.__ctpPopupBootAt)||performance.now();
-  function metric(name,properties={}) { try { const meta={version:'2.1.0',surface:'popup',ui:PANEL?'side_panel':'popup'}; track(name,{...properties,...meta}); if(self.CTPFeatures)CTPFeatures.record(name,properties,(n,p)=>track(n,{...p,...meta})); } catch {} }
+  function metric(name,properties={}) { try { const meta={version:chrome.runtime.getManifest?.().version||'',surface:'popup',ui:PANEL?'side_panel':'popup'}; track(name,{...properties,...meta}); if(self.CTPFeatures)CTPFeatures.record(name,properties,(n,p)=>track(n,{...p,...meta})); } catch {} }
   const t=(key,vars)=>self.CTPI18n?CTPI18n.t(key,vars):String(key).replace(/\{(\w+)\}/g,(m,name)=>vars&&name in vars?vars[name]:m);
   // The message is kept in English (data-k) and shown in the language of the person; the code below tests the English text.
   function setStatus(text,error=false) {status.dataset.k=text||'';status.textContent=text?t(text):'';status.style.color=error?'#b74141':'#157a51';}
@@ -172,7 +172,7 @@
     if(caret2!==null)setCaretOffset(source,caret2);
     const methods=[...new Set(results.map(result=>result.method||'unknown'))];
     const successCount=results.filter(result=>result.text).length;
-    metric('translation_result',{length:text.length,sentence_count:missing.length,success_count:successCount,methods,duration_ms:Math.round(performance.now()-started)});
+    metric('translation_result',{length:text.length,sentence_count:missing.length,success_count:successCount,methods,method:methods.length===1?methods[0]:'mixed',duration_ms:Math.round(performance.now()-started)});
     if(!successCount)metric('translation_failed',{error_type:methods.includes('error')?'error':'unavailable'});
   }
   function queueRender(){clearTimeout(renderTimer);renderTimer=setTimeout(scheduleRender,180);}
@@ -384,16 +384,92 @@
       metric('annotation_came_back',{domain});
     }
   }
-  async function recoverScript() {
-    if(!tab?.id || !/^https?:/.test(tab.url||''))return false;
-    const ping=await send({type:'PING'},3500); if(ping?.alive)return true;
+  // ---- why the page has no pinyin, and what the person can do instead (popup_page_unavailable: reason + page_kind, never the URL) ----
+  const DEMO_URL='https://pinyinconvert.com/welcome/#usage';
+  const PDF_VIEWER='chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/';
+  const isStore=u=>u.hostname==='chromewebstore.google.com'||(u.hostname==='chrome.google.com'&&u.pathname.startsWith('/webstore'))||(u.hostname==='microsoftedge.microsoft.com'&&u.pathname.startsWith('/addons'))||u.hostname==='addons.mozilla.org';
+  function pageKind(url){
+    if(!url)return 'other';
+    if(url.startsWith(PDF_VIEWER))return 'pdf';
+    let u;try{u=new URL(url);}catch{return 'other';}
+    if(/^https?:$/.test(u.protocol))return isStore(u)?'store':/\.pdf$/i.test(u.pathname)?'pdf':'web';
+    if(u.protocol==='file:')return /\.pdf$/i.test(u.pathname)?'pdf':'file';
+    if(/^(chrome|edge|brave|opera|vivaldi|about|chrome-search):$/.test(u.protocol))return /newtab|new-tab-page|local-ntp|startpage|speeddial|^about:(home|blank)$/i.test(url)?'newtab':'browser_internal';
+    if(/-extension:$|^extension:$/.test(u.protocol))return 'extension';
+    return 'other';
+  }
+  // what chrome.scripting said when it could not start on the page
+  function scriptFailure(error){
+    const m=String(error?.message||error||'');
+    if(/extensions gallery|webstore|microsoftedge\.microsoft\.com\/addons/i.test(m))return 'store_page';
+    if(/ExtensionsSettings policy/i.test(m))return 'policy_blocked';
+    if(/Frame with ID \d+ was removed|No tab with id/i.test(m))return 'navigating';
+    if(/showing error page/i.test(m))return 'error_page';
+    return 'unknown';
+  }
+  const S=text=>text;   // marks a text that is translated when it is shown (tests/i18n.test.js finds it)
+  const isFirefox=/Firefox\//.test(navigator.userAgent);
+  const pageNote=$('page-note');
+  function hidePageNote(){if(!pageNote)return;pageNote.classList.add('hidden');pageNote.replaceChildren();delete pageNote.dataset.reason;}
+  function showPageNote(reason,text,buttons=[]){
+    if(!pageNote){setStatus(text);return;}
+    const words=document.createElement('p');words.dataset.k=text;words.textContent=t(text);
+    const row=document.createElement('div');row.className='page-note-actions';
+    for(const b of buttons){const button=document.createElement('button');button.type='button';button.className=b.big?'page-note-big':'page-note-link';button.dataset.k=b.label;button.textContent=t(b.label);button.onclick=b.run;row.append(button);}
+    pageNote.replaceChildren(words,...(buttons.length?[row]:[]));pageNote.dataset.reason=reason;pageNote.classList.remove('hidden');
+  }
+  const openDemo=from=>()=>{metric('popup_demo_opened',{from});chrome.tabs.create({url:DEMO_URL});if(!PANEL)window.close();};
+  // after the reload content.js asks the background for this action and annotates the page by itself (background.js: CONTENT_READY)
+  async function reloadPage(){
+    const id=tab?.id;if(!id)return;
+    metric('popup_reload_clicked',{domain});
+    try{await chrome.runtime.sendMessage({type:'RELOAD_ACTION',tabId:id,action:'annotate'});}catch{}
+    try{await chrome.tabs.reload(id);}catch{}
+    if(!PANEL)window.close();else showPageNote('reloading',S('Opening…'));
+  }
+  function explain(kind,reason){
+    if(kind==='newtab'||kind==='browser_internal'||kind==='extension'||kind==='other'){
+      showPageNote('restricted',S('Type or paste Chinese above to see its pinyin.'),[{label:S('Try it on a page with Chinese text'),run:openDemo('restricted')}]);
+      focusSource();return;
+    }
+    if(kind==='pdf'){showPageNote('pdf',S('Pinyin does not work inside PDF files yet. Copy the text into the field above.'));focusSource();return;}
+    if(kind==='file'){
+      if(isFirefox)showPageNote('file',S('Pinyin cannot be added to files on your computer in this browser. Copy the text into the field above.'));
+      else showPageNote('file',S('To add pinyin to files on your computer, allow access to file URLs in the extension settings.'),[{label:S('Open extension settings'),run:()=>{metric('popup_file_settings_opened');chrome.tabs.create({url:'chrome://extensions/?id='+chrome.runtime.id});}}]);
+      focusSource();return;
+    }
+    if(reason==='store_page'){showPageNote(reason,S('Extensions cannot work on store pages. Open any site with Chinese text, or paste text in the field above.'),[{label:S('Open a sample page'),run:openDemo('store')}]);focusSource();return;}
+    if(reason==='policy_blocked'){showPageNote(reason,S('Your organization does not allow extensions on this site. Paste the text in the field above.'));focusSource();return;}
+    if(reason==='error_page'){showPageNote(reason,S('The page did not load. Open it again.'));return;}
+    showPageNote(reason||'unknown',S('This page is not connected yet.'),[{label:S('Reload the page'),big:true,run:reloadPage}]);
+  }
+  // → { ok: true } or { ok: false, reason }; a tab that is still navigating gets one more try
+  async function recoverScript(retried=false) {
+    if(!tab?.id)return {ok:false,reason:'restricted_page'};
+    const kind=pageKind(tab.url);
+    if(kind==='store')return {ok:false,reason:'store_page'};
+    if(kind==='file'){let allowed=false;try{allowed=!!(await chrome.extension?.isAllowedFileSchemeAccess?.());}catch{}if(!allowed)return {ok:false,reason:'restricted_page'};}
+    else if(kind!=='web')return {ok:false,reason:'restricted_page'};
+    const ping=await send({type:'PING'},3500); if(ping?.alive)return {ok:true};
     try {
       // A same-version extension reload can leave the old isolated-world marker in the tab.
       // Clear it before reinjecting, otherwise content.js may mistake the stale copy for a live one.
       await chrome.scripting.executeScript({target:{tabId:tab.id},func:()=>{try{window.__ctpContentTeardown?.();}catch{}delete window.__ctpContentLoaded;delete window.__ctpContentVersion;}});
-      await chrome.scripting.executeScript({target:{tabId:tab.id},files:['lib/pinyin-pro.js','lib/zhuyin.js','lib/readings.js','lib/readings-hsk.js','lib/lexicon.js','lib/line-overlay.js','ocr-overlay.js','content.js','selection-icon.js']});
-      metric('content_script_recovered',{domain});return !!(await send({type:'PING'},4000))?.alive;
-    }catch(e){metric('content_script_recovery_failed',{reason:e.message?.slice(0,80)});return false;}
+      await chrome.scripting.executeScript({target:{tabId:tab.id},files:['lib/pinyin-pro.js','lib/zhuyin.js','lib/readings.js','lib/readings-hsk.js','lib/lexicon.js','lib/line-overlay.js','ocr-overlay.js','content.js','selection-icon.js','mini-tool.js']});
+      const alive=!!(await send({type:'PING'},4000))?.alive;
+      if(alive)metric('content_script_recovered',{domain,retried});
+      else metric('content_script_recovery_failed',{reason:'no_answer',kind:'unknown',retried});
+      return alive?{ok:true}:{ok:false,reason:'unknown'};
+    }catch(e){
+      const reason=scriptFailure(e);
+      metric('content_script_recovery_failed',{reason:e.message?.slice(0,80),kind:reason,retried});
+      if(reason==='navigating'&&!retried){
+        await new Promise(r=>setTimeout(r,600));
+        try{const fresh=await chrome.tabs.get(tab.id);if(fresh)tab=fresh;}catch{}
+        return recoverScript(true);
+      }
+      return {ok:false,reason:reason==='navigating'?'unknown':reason};
+    }
   }
   async function loadTab(preferredTabId=null) {
     const all=await chrome.storage.sync.get(['pinyinFormat','autoAnnotate','autoVideo','selectionIcon','translationDefault','popupTextSizes','pagePinyinSize','videoPinyinSize','sandhi','toneColors','listenSpeed']);
@@ -411,15 +487,13 @@
       try{tab=await chrome.tabs.get(preferredTabId);}catch{}
     }
     if(!tab){const tabs=await chrome.tabs.query({active:true,currentWindow:true});tab=tabs[0]||null;}
-    if(!tab || !/^https?:/.test(tab.url||'')) {
-      setStatus('This browser page cannot be annotated. Paste Chinese text above.',true);
-      metric('popup_page_unavailable',{reason:'restricted_page'});
-      return false;
-    }
-    domain=new URL(tab.url).hostname;
-    if(await recoverScript()){await syncAnnotateLabel();return true;}
-    setStatus('The page connection did not start. Refresh the page and reopen the extension.',true);
-    metric('popup_page_unavailable',{reason:'content_script_unavailable',domain});
+    hidePageNote();
+    const kind=pageKind(tab?.url);
+    domain='';try{if(/^https?:/.test(tab?.url||''))domain=new URL(tab.url).hostname;}catch{}
+    const result=await recoverScript();
+    if(result.ok){await syncAnnotateLabel();return true;}
+    explain(kind,result.reason);
+    metric('popup_page_unavailable',{reason:result.reason,page_kind:kind,...(kind==='web'?{domain}:{})});
     return false;
   }
   // ---- Listen and dictation: local speech (speech/boot.js, same kit as the HSK Tutor site) ----
@@ -464,7 +538,8 @@
   try{chrome.storage.local.get('modelProgress').then(r=>showProgress(r.modelProgress));chrome.storage.onChanged.addListener((changes,area)=>{if(area==='local'&&changes.modelProgress)showProgress(changes.modelProgress.newValue);});}catch{}
   if(speech())watchModels();
   let speaking=false, dictation=null, browserVoice=null;
-  function stopBrowserVoice(){if(browserVoice){browserVoice.stopped=true;if(typeof speechSynthesis?.cancel==='function')speechSynthesis.cancel();}}
+  let serverVoice=null;
+  function stopBrowserVoice(){if(serverVoice){serverVoice.stop();serverVoice=null;}if(browserVoice){browserVoice.stopped=true;if(typeof speechSynthesis?.cancel==='function')speechSynthesis.cancel();}}
   // ---- the voice: Xiao Ya (packaged, offline) for Chinese, or any voice the device has (lib/voices.js); English is always read by a voice of the device ----
   let listenVoice='browser', stopRequested=false;
   async function populateVoices() {
@@ -493,19 +568,40 @@
     if(downloaded)populateVoices().catch(()=>{});
   });
   populateVoices().catch(()=>{});
-  async function playBrowserVoice(text,lang='zh'){
+  // the server's voice; if the server cannot answer either (offline, daily limit), the voice of this device still reads it
+  async function playServerVoice(text,deviceTried=false){
+    const playing=serverVoice=self.CTPCloud.speak(text,{rate:listenSpeed});
+    try{await playing.done;}
+    catch(error){
+      if(stopRequested)return;
+      metric('server_voice_failed',{reason:String(error&&(error.status||error.code||error.message)||'error'),device_tried:deviceTried});
+      if(deviceTried||!('speechSynthesis' in window))throw error;
+      await playBrowserVoice(text,'zh',true);
+    }
+    finally{if(serverVoice===playing)serverVoice=null;}
+  }
+  async function playBrowserVoice(text,lang='zh',noServer=false){
     if(!('speechSynthesis' in window))throw new Error('Browser voice is not available on this device.');
     const portions=CTPText.splitForSpeech(text);const session={stopped:false};browserVoice=session;
     let voice=null;
     try{if(self.CTPVoices)voice=await CTPVoices.pick(lang,lang==='zh'&&listenVoice!=='xiaoya'&&listenVoice!=='browser'?listenVoice:null);}catch{}
+    const fallback=lang==='zh'&&self.CTPCloud&&!noServer;
+    let index=0;
     try{
-      for(let index=0;index<portions.length&&!session.stopped;index++){
+      for(;index<portions.length&&!session.stopped;index++){
         await new Promise((resolve,reject)=>{
           const utterance=new SpeechSynthesisUtterance(portions[index]);utterance.lang=voice?voice.lang:(lang==='zh'?'zh-CN':'en-US');if(voice)utterance.voice=voice;utterance.rate=listenSpeed;
-          utterance.onend=resolve;utterance.onerror=event=>reject(new Error(event.error||'Browser voice failed'));
+          // a voice that never starts raises no error: after a few seconds it counts as broken
+          const watchdog=fallback?setTimeout(()=>{reject(new Error('Browser voice did not start'));speechSynthesis.cancel();},4000):0;
+          utterance.onstart=()=>clearTimeout(watchdog);
+          utterance.onend=()=>{clearTimeout(watchdog);resolve();};utterance.onerror=event=>{clearTimeout(watchdog);reject(new Error(event.error||'Browser voice failed'));};
           speechSynthesis.speak(utterance);
         });
       }
+    }catch(error){
+      if(!fallback||session.stopped)throw error;
+      metric('browser_voice_failed',{reason:error.message});
+      await playServerVoice(portions.slice(index).join(''),true);
     }finally{if(browserVoice===session)browserVoice=null;}
   }
   function setListening(on) {
@@ -529,10 +625,18 @@
       try{noChineseVoice=listenVoice==='browser'&&!!kit&&(!self.CTPVoices||(await CTPVoices.chinese()).length===0);}catch{}
       for(const part of parts){
         if(stopRequested){completed=false;break;}
-        if(part.lang==='zh'&&(listenVoice==='xiaoya'||noChineseVoice)&&kit){
-          const done=await kit.speak(part.text,{speed:listenSpeed,lang:'zh-CN'});
+        let xiaoyaKept=true;
+        if(self.CTPCloud&&(listenVoice==='xiaoya'||noChineseVoice)&&self.CTPModels){try{xiaoyaKept=await self.CTPModels.has('voice-xiaoya');}catch{}}
+        if(part.lang==='zh'&&!xiaoyaKept){
+          // the voice is not on the device yet: the server reads now, the download goes on for next time
+          self.CTPCloud.keeper.keep('voice-xiaoya',()=>self.CTPModels.ensure('voice-xiaoya'));
+          await playServerVoice(part.text);provider='server';
+        }else if(part.lang==='zh'&&(listenVoice==='xiaoya'||noChineseVoice)&&kit){
+          let done=false;
+          try{done=await kit.speak(part.text,{speed:listenSpeed,lang:'zh-CN'});}catch(error){if(!self.CTPCloud)throw error;}
           provider=kit.ttsEngine==='local'?'xiao_ya':'browser';
           if(!done&&stopRequested){completed=false;break;}
+          if(!done&&self.CTPCloud){await playServerVoice(part.text);provider='server';}
         }else{
           await playBrowserVoice(part.text,part.lang);provider='browser';
         }
@@ -561,6 +665,7 @@
       if(event.error==='no-speech'||event.error==='aborted')return;
       wanted=false;
       if(event.error==='not-allowed'||event.error==='service-not-allowed'){chrome.tabs.create({url:chrome.runtime.getURL('mic-permission.html')});setStatus('Allow the microphone in the new tab, then press Dictate again.');}
+      else if(event.error!=='audio-capture'&&self.CTPCloud){metric('dictation_failed',{reason:String(event.error),fallback:'server'});recognition.onend=null;startServerDictation();return;}
       else setStatus(MIC_MESSAGES[event.error==='audio-capture'?'unavailable':'network'],true);
       metric('dictation_failed',{reason:String(event.error)});
     };
@@ -568,12 +673,22 @@
     setDictating(true);setStatus('Listening…');metric('dictation_started',{engine:'browser'});
     try{recognition.start();}catch(e){dictation=null;setDictating(false);setStatus(MIC_MESSAGES.network,true);}
   }
+  // the recognition of the browser is missing or broken: record here, the server writes it down when the button is pressed again
+  async function startServerDictation(){
+    setDictating(true);setStatus('Listening…');metric('dictation_started',{engine:'server'});
+    let ended=false;
+    const handle=await self.CTPCloud.record({lang:'zh',onText:addDictated,
+      onError:kind=>{setStatus(MIC_MESSAGES[kind]||'Dictation stopped.',true);metric('dictation_failed',{reason:'server_'+kind});},
+      onEnd:()=>{ended=true;dictation=null;setDictating(false);if(status.dataset.k==='Listening…')setStatus('');}});
+    if(handle&&!ended)dictation=handle;else setDictating(false);
+  }
   async function toggleDictation(){
     if(dictation){const handle=dictation;dictation=null;try{await handle.stop();}catch{}setDictating(false);setStatus('');return;}
     // A popup closes when Chrome's permission bubble takes the focus, so the very first permission is asked in a tab of the extension.
     if((await micAllowed())!==true){chrome.tabs.create({url:chrome.runtime.getURL('mic-permission.html')});setStatus('Allow the microphone in the new tab, then press Dictate again.');metric('dictation_permission_page_opened');return;}
     const Recognition=self.SpeechRecognition||self.webkitSpeechRecognition;
     if(Recognition){startBrowserDictation(Recognition);return;}
+    if(self.CTPCloud){await startServerDictation();return;}
     const kit=speech();
     if(!kit){setStatus('Dictation is not available in this browser.',true);return;}
     setDictating(true);setStatus('Listening…');metric('dictation_started',{engine:'local'});
@@ -752,7 +867,7 @@
       if(token!==composerRenderToken||key!==composedText().trim())return;
       translationCache.set(key,result.text||null);
       english.textContent=result.text||t('English translation unavailable');
-      metric('translation_result',{length:key.length,sentence_count:1,success_count:result.text?1:0,methods:[result.method||'unknown'],duration_ms:Math.round(performance.now()-started),input_mode:'pinyin_to_chinese'});
+      metric('translation_result',{length:key.length,sentence_count:1,success_count:result.text?1:0,methods:[result.method||'unknown'],method:result.method||'unknown',duration_ms:Math.round(performance.now()-started),input_mode:'pinyin_to_chinese'});
       if(!result.text)metric('translation_failed',{error_type:result.method==='error'?'error':'unavailable',input_mode:'pinyin_to_chinese'});
     },180);
   }
@@ -869,6 +984,16 @@
   // Whole sentences go through the translation engine packaged with the extension (translate/), then the translator of the browser (Chrome 138+); words and common phrases come from the glossary.
   let englishToChinese=null,englishToChineseFailed=false;
   async function translateToChinese(text) {
+    const cloud=self.CTPCloud;
+    if(!cloud||String(text).length>2000)return deviceTranslateToChinese(text);
+    const localOk=!!(self.CTPLocalMT&&self.CTPLocalMT.available());
+    let kept=false;try{kept=localOk&&await self.CTPLocalMT.ready('en','zh');}catch{}
+    try{return (await cloud.run({feature:'translate',ready:()=>kept||('Translator' in self&&!englishToChineseFailed),
+      warm:localOk&&!kept&&!('Translator' in self)&&self.CTPModels?['translate-enzh',()=>self.CTPModels.ensure('translate-enzh')]:null,
+      local:async()=>{const out=await deviceTranslateToChinese(text);if(!out)throw new Error('unavailable');return out;},
+      remote:stop=>cloud.api.translate(String(text),'en',stop)})).value;}catch{return null;}
+  }
+  async function deviceTranslateToChinese(text) {
     // the model that is already on the device, then the translator of the browser; only without both the model is downloaded (once)
     const localOk=!!(self.CTPLocalMT&&self.CTPLocalMT.available());
     const localKept=localOk&&await self.CTPLocalMT.ready('en','zh');
@@ -959,7 +1084,64 @@
   // ✕ hides the hint until what is being done is finished (the text is gone, or another box is open); then it may show again
   let suggestDismissed=null;
   $('suggest-close').onclick=()=>{suggestDismissed={mode:modeNow()};suggest.classList.add('hidden');metric('mode_suggestion_dismissed',{from:modeNow()});};
-  function drawSuggestion(){
+  // Latin letters typed into the text get every reading that fits at once, as chips under it: the characters for them as
+  // pinyin AND their Chinese as English (owner, 2026-12-02). The buttons that move the text to a helper box stay as the fallback.
+  const LATIN_TAIL=/[A-Za-z\u00fc\u00dc\u0101\u00e1\u01ce\u00e0\u0113\u00e9\u011b\u00e8\u012b\u00ed\u01d0\u00ec\u014d\u00f3\u01d2\u00f2\u016b\u00fa\u01d4\u00f9\u01d6\u01d8\u01da\u01dc'\u20190-9 ]+$/;
+  const englishGuesses=new Map();let candJob=0;
+  // nǐ hǎo → ni3 hao3 (one mark per space-separated piece gets its number; several syllables in one piece just lose the marks)
+  const MARKS={'ā':'a1','á':'a2','ǎ':'a3','à':'a4','ē':'e1','é':'e2','ě':'e3','è':'e4','ī':'i1','í':'i2','ǐ':'i3','ì':'i4','ō':'o1','ó':'o2','ǒ':'o3','ò':'o4','ū':'u1','ú':'u2','ǔ':'u3','ù':'u4','ǖ':'v1','ǘ':'v2','ǚ':'v3','ǜ':'v4'};
+  const numberedPinyin=text=>text.split(/(\s+)/).map(piece=>{const marks=[...piece].filter(c=>MARKS[c]);if(!marks.length)return piece;const plain=[...piece].map(c=>MARKS[c]?MARKS[c][0]:c).join('');return marks.length===1?plain+MARKS[marks[0]][1]:plain;}).join('');
+  async function englishGuess(phrase){
+    if(englishGuesses.has(phrase))return englishGuesses.get(phrase);
+    let out='';
+    if(phrase.split(/\s+/).length<=2){try{await loadEnglishData();const words=CTPEnglish.isBuilt()?CTPEnglish.lookup(phrase,{phrases:self.CTP_PHRASES,level:w=>(self.CTP_HSK&&self.CTP_HSK[w])||0,limit:1}):[];out=words[0]||'';}catch{}}
+    if(!/[\u3400-\u9fff]/.test(out)){try{out=await translateToChinese(phrase)||'';}catch{out='';}}
+    out=/[\u3400-\u9fff]/.test(out)?out.trim():'';
+    if(out)englishGuesses.set(phrase,out);return out;               // a miss is not kept: the next try may reach the server
+  }
+  function putCandidate(raw,start,end,choice,how){
+    const head=raw.slice(0,start).replace(/(?<=[\u3400-\u9fff])\s+$/u,''),tail=raw.slice(end).replace(/^\s+(?=[\u3400-\u9fff])/u,'');
+    source.textContent=head+choice+tail;modeBase=extractPlainText(source);source.focus();setCaretOffset(source,head.length+choice.length);scheduleRender();
+    suggest.classList.add('hidden');metric('inline_candidate_picked',{source:how,length:choice.length});
+  }
+  async function drawInlineCandidates(){
+    // the letters right before the caret (in the middle of the text too), so a word can be typed anywhere, with or without spaces around it
+    const raw=extractPlainText(source),caret=getCaretOffset(source),at=caret===null?raw.length:caret;
+    const before=raw.slice(0,at),m=LATIN_TAIL.exec(before),token=m?m[0].replace(/^\s+/,'').replace(/\s+$/,''):'';
+    if(!token||!/[A-Za-z]{2}/.test(numberedPinyin(token).replace(/\d/g,''))||/^\d/.test(token)||/^[A-Za-z]/.test(raw.slice(at)))return false;
+    const job=++candJob,start=before.replace(/\s+$/,'').length-token.length,end=at;let phrase=/\d/.test(token)||/[\u0101\u00e1\u01ce\u00e0\u0113\u00e9\u011b\u00e8\u012b\u00ed\u01d0\u00ec\u014d\u00f3\u01d2\u00f2\u016b\u00fa\u01d4\u00f9\u01d6\u01d8\u01da\u01dc]/.test(token)?'':token.trim();   // tone numbers or marks mean pinyin
+    let pinyin=[];
+    if(!(self.PinyinIME&&PinyinIME.isLoaded&&PinyinIME.isLoaded())){const w=document.createElement('span');w.className='cand-wait';w.textContent='…';let box=$('suggest-cands');if(!box){box=document.createElement('span');box.id='suggest-cands';box.className='suggest-cands';suggest.insertBefore(box,$('suggest-1'));}box.replaceChildren(w);suggest.classList.remove('hidden');placeSuggestion();}   // the word list is still loading: the hint is there at once
+    try{await loadIme();const parts=PinyinIME.convert(numberedPinyin(token.trim()).replace(/(?<=[a-z\d])\s+(?=[a-z])/gi,/\d/.test(numberedPinyin(token))?' ':''),{}).parts.filter(p=>p.kind==='word'||/\S/.test(p.text));if(parts.length&&parts.every(p=>p.kind==='word')){const head=parts.slice(0,-1).map(p=>p.text).join(''),last=parts[parts.length-1];pinyin=[...new Set([head+last.text,...(last.alts||[]).map(a=>head+a)])].slice(0,8);}}catch{}
+    if(job!==candJob)return true;
+    if(pinyin.length&&phrase.replace(/\s/g,'').length<3)phrase='';   // two letters (da, ma) are pinyin, not English words
+    const draw=english=>{
+      if(job!==candJob)return;
+      let box=$('suggest-cands');if(!box){box=document.createElement('span');box.id='suggest-cands';box.className='suggest-cands';suggest.insertBefore(box,$('suggest-1'));}
+      const chips=pinyin.map((choice,k)=>{const b=document.createElement('button');b.className='chip cand';b.type='button';b.textContent=(k+1)+' '+choice;b.onmousedown=e=>e.preventDefault();b.onclick=()=>putCandidate(raw,start,end,choice,'pinyin');return b;});
+      if(english&&!pinyin.includes(english)){const b=document.createElement('button');b.className='chip cand cand-en';b.type='button';b.title=phrase;b.textContent='EN '+english;b.onmousedown=e=>e.preventDefault();b.onclick=()=>putCandidate(raw,start,end,english,'english');chips.push(b);}
+      else if(english===undefined&&phrase){const w=document.createElement('span');w.className='cand-wait';w.textContent=t('Translating…');chips.push(w);}
+      box.replaceChildren(...chips);
+      if(chips.length){suggest.classList.remove('hidden');placeSuggestion();}
+    };
+    if(!phrase){draw(null);return pinyin.length>0;}
+    if(englishGuesses.has(phrase)){draw(englishGuesses.get(phrase));return true;}
+    draw(undefined);
+    englishGuess(phrase).then(zh=>draw(zh||null));
+    if(!suggestShown.has('inline')){suggestShown.add('inline');metric('inline_candidates_shown',{pinyin:pinyin.length>0});}
+    return true;
+  }
+  // In the text view letters always get candidates at once (no "switch to…" buttons there); the helper boxes keep their buttons.
+  async function drawSuggestion(){
+    candJob++;$('suggest-cands')&&$('suggest-cands').replaceChildren();
+    if(modeNow()!=='chinese')return drawModeHint();
+    if(!boxText().trim())suggestDismissed=null;                     // the text is gone: a ✕ from before no longer applies
+    $('suggest-label').textContent='';[$('suggest-1'),$('suggest-2')].forEach(b=>b.classList.add('hidden'));
+    let shown=false;
+    if(!(suggestDismissed&&suggestDismissed.mode==='chinese')){try{shown=await drawInlineCandidates();}catch{}}
+    if(!shown)suggest.classList.add('hidden');
+  }
+  function drawModeHint(){
     const found=suggestionFor();
     if(!found){suggestDismissed=null;suggest.classList.add('hidden');return;}
     if(suggestDismissed&&suggestDismissed.mode===modeNow()){suggest.classList.add('hidden');return;}
@@ -990,7 +1172,14 @@
     $('english-input').value=text;loadEnglishData().then(drawEnglish);$('english-input').focus();
   }
   for(const id of ['suggest-1','suggest-2'])$(id).onclick=()=>followSuggestion($(id).dataset.to);
+  // ⇲ collapse: a small bar on the page instead of this big panel (mini-tool.js); the bar's ⤢ brings the panel back
+  $('mini-open')&&($('mini-open').onclick=async()=>{
+    try{await chrome.storage.local.set({miniTool:true,miniToolFolded:false});}catch{}
+    metric('mini_tool_opened',{from:PANEL?'side_panel':'popup'});
+    setTimeout(()=>{try{window.close();}catch{}},120);
+  });
   document.addEventListener('input',queueSuggestion);
+  source.addEventListener('keyup',e=>{if(/^Arrow|^Home$|^End$/.test(e.key))queueSuggestion();});source.addEventListener('click',queueSuggestion);
   // the hint and the arrow's name follow the mode
   function drawBack(){const inMode=modeNow()!=='chinese';$('clear').setAttribute('aria-label',t(inMode?'Back to the text':'Clear text'));$('clear').title=t(inMode?'Back to the text':'Clear text');}
   drawBack();
@@ -1012,13 +1201,15 @@
   // "Annotate page" is one switch: on = pinyin on this page now and on every page you open (text of the page and pictures with text in
   // them), off = the pages are put back as they were.
   $('annotate').onclick=async()=>{
-    if(!(await recoverScript())){setStatus('Cannot access this page. Refresh it and retry.',true);metric('annotation_failed',{reason:'injection',domain,source:'manual'});return;}
+    const page=await recoverScript();
+    if(!page.ok){explain(pageKind(tab?.url),page.reason);metric('annotation_failed',{reason:page.reason,domain,source:'manual'});return;}
     autoAnnotate=!autoAnnotate;setSwitch($('annotate'),autoAnnotate);
     await chrome.storage.sync.set({autoAnnotate});
     if(!autoAnnotate){await removeAnnotations();metric('annotation_toggled',{state:'off',domain,source:'manual'});return;}
     const result=await send({type:'ANNOTATE_PAGE',format});
+    if(result?.ok&&result.count&&!extractPlainText(source).trim()){if(tab){clearedTabs.delete(tab.id);try{const a=chrome.storage.session||chrome.storage.local;const k=((await a.get('clearedTabs')).clearedTabs||[]).filter(x=>x!==tab.id);await a.set({clearedTabs:k});}catch{}}fillFromPage('annotate');}
     if(result?.ok){if(!result.count)setStatus('No Chinese text on this page yet. Use OCR for pictures.');else if(/^No Chinese text on this page/.test(status.dataset.k||''))setStatus('');metric(result.count?'annotation_received':'annotation_empty',{count:result.count||0,domain,format,source:'manual'});}
-    else{setStatus('Annotation did not respond. Refresh this page.',true);metric('annotation_failed',{reason:'no_response',domain,source:'manual'});}
+    else{explain('web','unknown');metric('annotation_failed',{reason:'no_response',domain,source:'manual'});}
   };
   // OCR: pinyin on a picture, a paused video, a scan. The popup closes and a frame appears on the page (ocr-overlay.js): move it, pull
   // its corners over the text, press "Read the text"; the pinyin is written over the picture without covering the characters.
@@ -1050,9 +1241,12 @@
     const mode=inPinyinInputMode()?'pinyin':inEnglishMode()?'english':'text';
     return {mode,text:mode==='pinyin'?modeBase:extractPlainText(source),pinyin:$('pinyin-input').value,english:$('english-input').value};
   }
+  let pageFill=null;const pageFillText=()=>pageFill?pageFill.text.trim():'';
   function saveState() {
     try{
-      const state=currentState(),blank=!state.text&&!state.pinyin&&!state.english;
+      const state=currentState();
+      if(pageFillText()&&state.mode!=='pinyin'&&state.mode!=='english'&&String(state.text||'').trim()===pageFillText())state.text='';   // text taken from a page is not kept: next time the page that is open gives its own
+      const blank=!state.text&&!state.pinyin&&!state.english;
       const key=JSON.stringify(state);if(key===savedState)return;savedState=key;
       if(blank)chrome.storage.local.remove(STATE_KEY);else chrome.storage.local.set({[STATE_KEY]:{...state,at:Date.now()}});
     }catch{}
@@ -1084,9 +1278,40 @@
     if(image){await chrome.storage.local.remove(['pendingImageUrl','pendingImageData']);readPendingImage(image);}
     try{await chrome.action.setBadgeText({text:''});}catch{}
   }
+  // ---- an empty field takes the Chinese of the page that is open (owner, 2026-12-03), so one can listen, copy, translate at once ----
+  // Only an empty field, only up to ~800 characters (the English line translates each sentence), never again on a tab where the
+  // person cleared it, and text the person typed is never replaced: only text that came from a page and was not edited.
+  const clearedTabs=new Set();   // { tabId, text } of what was filled in
+  async function fillFromPage(reason){
+    try{
+      if(!tab||!Number.isInteger(tab.id)||!/^https?:/.test(tab.url||'')||modeNow()!=='chinese'||clearedTabs.has(tab.id))return false;
+      try{const kept=(await (chrome.storage.session||chrome.storage.local).get('clearedTabs')).clearedTabs||[];if(kept.includes(tab.id)){clearedTabs.add(tab.id);return false;}}catch{}
+      const now=extractPlainText(source).trim();
+      if(now&&!(pageFill&&now===pageFill.text.trim()))return false;   // the person's own text stays
+      if(pageFill&&pageFill.tabId===tab.id&&now)return false;
+      const reply=await send({type:'GET_PAGE_CHINESE',limit:800});
+      const text=reply&&String(reply.text||'').trim();
+      if(!text){if(now&&pageFill){source.replaceChildren();pageFill=null;scheduleRender();}return false;}
+      if(extractPlainText(source).trim()!==now)return false;              // typed meanwhile
+      source.textContent=text;modeBase=text;pageFill={tabId:tab.id,text};translationCache.clear();scheduleRender();
+      metric('page_text_filled',{reason,length:text.length,domain});
+      return true;
+    }catch{return false;}
+  }
+  // a clear ✕ in the corner of the text, whenever there is text (the same as ←: empties the field, no refill on this tab)
+  const sourceClear=document.createElement('button');
+  sourceClear.type='button';sourceClear.id='source-clear';sourceClear.className='source-clear hidden';sourceClear.textContent='×';
+  sourceClear.title=t('Clear text');sourceClear.setAttribute('aria-label',t('Clear text'));
+  sourceClear.onmousedown=e=>e.preventDefault();
+  sourceClear.onclick=()=>{metric('source_clear_clicked',{from_page:!!pageFill});$('clear').click();};
+  document.querySelector('.source-wrap')?.appendChild(sourceClear);
+  const drawSourceClear=()=>sourceClear.classList.toggle('hidden',modeNow()!=='chinese'||!extractPlainText(source).trim());
+  new MutationObserver(drawSourceClear).observe(source,{childList:true,subtree:true,characterData:true});
+  document.addEventListener('click',()=>setTimeout(drawSourceClear,0));
+  $('clear').addEventListener('click',()=>{if(tab&&Number.isInteger(tab.id)&&modeNow()==='chinese'){clearedTabs.add(tab.id);try{(chrome.storage.session||chrome.storage.local).set({clearedTabs:[...clearedTabs].slice(-200)});}catch{}}pageFill=null;},true);
   if(PANEL){
     let followTimer=null;
-    const follow=()=>{clearTimeout(followTimer);followTimer=setTimeout(async()=>{try{if(await loadTab()&&/^(This browser page|The page connection)/.test(status.dataset.k||''))setStatus('');}catch{}},250);};
+    const follow=()=>{clearTimeout(followTimer);followTimer=setTimeout(async()=>{try{await loadTab();await fillFromPage('tab_changed');}catch{}},250);};
     chrome.tabs.onActivated&&chrome.tabs.onActivated.addListener(follow);
     chrome.tabs.onUpdated&&chrome.tabs.onUpdated.addListener((id,change,changed)=>{if(changed&&changed.active&&(change.status==='complete'||change.url))follow();});
     chrome.windows&&chrome.windows.onFocusChanged&&chrome.windows.onFocusChanged.addListener(follow);
@@ -1104,6 +1329,7 @@
     // The "text is waiting" flag on the toolbar icon (see background.js) has done its job.
     try{await chrome.action.setBadgeText({text:''});}catch{}
     scheduleRender();
+    if(!extractPlainText(source).trim())fillFromPage('opened');
     self.__ctpPopupReady?.();
     setTimeout(loadWordList,150);
     metric('popup_ready',{domain,startup_ms:Math.round(performance.now()-popupBootAt),page_connected:pageConnected});
@@ -1121,6 +1347,7 @@
     populateVoices().catch(()=>{});
     drawSuggestion();drawBack();
     status.textContent=status.dataset.k?t(status.dataset.k):'';
+    pageNote?.querySelectorAll('[data-k]').forEach(node=>{node.textContent=t(node.dataset.k);});
     try{if(speech())drawModelNote(speech().getState());}catch{}
     try{if(inPinyinInputMode())renderComposerDetails();else if(inEnglishMode())drawEnglish();}catch{}
   }

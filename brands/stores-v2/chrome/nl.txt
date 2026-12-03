@@ -1,6 +1,7 @@
 Chinees naar Pinyin - Pinyin Converter
 Eenvoudig — Chinees naar pinyin in het zijpaneel: tonen boven elk teken en hanzi vinden aan de hand van het geluid.
 ---
+🔍 De uitspraak boven elk teken
 Pinyin Converter zet de lezing boven elk teken. Open het zijpaneel naast de pagina, plak een zin of selecteer een paar woorden.
 
 🚀 Zo begint u
@@ -37,7 +38,7 @@ Open in het paneel een afbeelding, een scan, een pdf of een Word-document. De te
 - Tekstgrootte in het paneel en bij de lezingen op pagina’s
 
 🔒 Privacy
-Geen account. Tekst, afbeeldingen en pdf’s worden op uw apparaat verwerkt. Vertaling, tekstherkenning en de stem Xiao Ya gebruiken kleine modellen die één keer bij het eerste gebruik worden gedownload en in de browser bewaard. De extensie telt alleen anonieme gebruiksgebeurtenissen en leest uw tekst niet.
+Geen account. Pinyin-omzetting en tekstherkenning in afbeeldingen gebeuren op uw apparaat. Vertaling en de stem werken op het apparaat als hun modellen er al zijn, anders antwoordt onze server pinyinconvert.com; dicteren via de microfoon wordt altijd door de server uitgeschreven. De server bewaart niets en de extensie telt alleen anonieme gebruiksgebeurtenissen, nooit uw tekst.
 
 ❓ Wat is pinyin?
 💡 Het schrijven van de uitspraak van hanzi in Latijnse letters met toontekens. Het werkt in het paneel en op webpagina’s.

@@ -1,50 +1,38 @@
 Penukar Pinyin - Pinyin Converter
-Mudah — Pinyin converter di Firefox: tetingkap popup letak nada di atas hanzi, semuanya diproses pada peranti anda.
+Pinyin di Firefox: bar sisi letak nada di atas hanzi dan membaca teks dalam gambar juga.
 ---
-Pinyin Converter menulis bacaan di atas hanzi melalui tetingkap popup pada bar alat dan pada halaman yang sedang anda baca. Penukaran berlaku dalam pelayar.
+🔊 Bahasa Cina dengan bacaan di bar sisi
+Sambungan ini menunjukkan sebutan di atas aksara Cina. Ia tinggal di bar sisi Firefox yang dibuka dan ditutup oleh butang bar alat, dan kekal apabila anda menukar tab.
 
-🚀 Cara bermula
-1️⃣ Pasang sambungan dan semat pada bar alat
-2️⃣ Buka tetingkap popup, tampal teks Cina, atau lawati halaman berbahasa Cina
-3️⃣ Baca hasilnya, atau hidupkan anotasi halaman supaya setiap baris ada bacaan di atasnya
-4️⃣ Salin hasil dalam format yang diperlukan nota anda
+⚙️ Keupayaan
+▸ Menukar perkataan, ayat atau perenggan penuh, seperti pinyin translator
+▸ Memberi nada sebagai tanda, nombor atau bopomofo
+▸ Menunjukkan aksara ringkas dan tradisional bersebelahan
+▸ Daripada bunyi yang ditaip ke hanzi: pinyin to chinese hanya satu klik
 
-🎯 Ciri
-➤ Tanda nada, nombor nada, atau huruf biasa, mengikut pilihan anda
-➤ Perkataan tunggal, ayat penuh dan perenggan panjang
-➤ Aksara ringkas dan tradisional dalam satu skrin
-➤ Taip bunyi, kemudian pilih hanzi daripada senarai: pinyin to chinese dengan satu klik
-➤ Taip perkataan Inggeris, dan hanzi muncul bersama bacaannya, seperti english to chinese pinyin dalam satu langkah
+💬 Untuk apa
+• Membaca berita dan hantaran dalam bahasa Cina
+• Memahami papan tanda dan menu
+• Menyemak nada sebelum bercakap
+• Mengganti pinyin keyboard dengan panel di sebelah teks
 
-Bacaan bergantung pada konteks: 银行 dibaca yín háng, manakala 行长 dibaca háng zhǎng.
+📚 Untuk pelajar
+Satu perenggan daripada laman berita sudah cukup untuk bermula. Baca kuat dahulu sambil nada kelihatan, kemudian matikan anotasi dan baca semula. Yang terlupa masuk senarai anda. Cuba hanyu pinyin dan chinese pinyin to chinese pada ayat yang sama. Butang Dengar membacakan ayat itu.
 
-📖 Bila ia berguna
-• Membaca berita dan hantaran media sosial dalam bahasa Cina
-• Menyemak nada sebelum bercakap: mā, má, mǎ dan mà ialah empat perkataan berbeza
-• Membaca papan tanda dan menu tanpa membuka kamus
-• Mencari hanzi apabila anda hanya tahu bunyinya, seperti papan kekunci pinyin keyboard dalam panel
-
-🎓 Untuk pelajar
-Mulakan dengan teks pendek. Satu perenggan daripada laman berita sudah cukup untuk sesi pertama. Baca kuat-kuat sambil tanda nada kelihatan, kemudian matikan anotasi dan baca semula. Perkataan yang tidak diingati ialah perkataan yang patut masuk senarai belajar. Dengar juga melalui butang Dengar untuk melatih pinyin tones.
-
-📷 Gambar, fail dan suara
-Buka gambar, imbasan, PDF atau dokumen Word dalam panel. Pengecaman teks berjalan pada peranti anda, dan bacaan muncul sebaik teks ditemui. Butang Dengar membacakan teks, butang mikrofon mendikte dalam bahasa Mandarin. Sebagai pinyin translator, panel juga menunjukkan makna Inggeris di bawah setiap perkataan.
-
-⚙️ Tetapan
-- Tanda nada (pīnyīn), suku kata berasingan, nombor nada, atau bopomofo
-- Warna berbeza untuk setiap nada
-- Perubahan nada 一 dan 不: yí gè dan bú shì dibaca seperti sebutan
-- Saiz teks panel dan bacaan pada halaman
-
-🔒 Privasi
-Tiada akaun. Teks, gambar dan PDF diproses pada peranti anda. Terjemahan, pengecaman teks dan suara Xiao Ya menggunakan model kecil yang dimuat turun sekali semasa kali pertama digunakan dan disimpan dalam pelayar. Sambungan hanya mengira peristiwa penggunaan tanpa nama dan tidak membaca teks anda.
-
-❓ Apa itu pinyin?
-💡 Cara menulis sebutan hanzi dengan huruf Latin dan tanda nada. Boleh digunakan dalam panel dan pada halaman web.
-❓ Bolehkah digunakan sebaliknya?
-💡 Boleh. Taip bunyi, kemudian pilih hanzi daripada senarai, iaitu chinese pinyin to chinese.
+✅ Pemasangan
+1️⃣ Pasang sambungan dan semat ikonnya
+2️⃣ Buka bar sisi dan tampal teks
+3️⃣ Salin hasil dalam format yang diperlukan nota anda
 
 Laman web rasmi: pinyinconvert.com
 
-❓ Adakah ia berfungsi di semua laman?
-💡 Di setiap halaman yang mengandungi teks Cina. Halaman dalaman pelayar tidak boleh dianotasi.
+🛡️ Privasi
+Tidak meminta akaun. Pinyin dan bacaan teks daripada foto dibuat pada peranti. Untuk terjemahan dan bacaan suara tanpa model tempatan, serta imlak, pelayan pinyinconvert.com digunakan; ia memproses dalam memori dan tidak menyimpan. Statistik penggunaan tanpa nama adalah pilihan dan kebenaran diminta dahulu; teks anda tidak termasuk.
+
+❔ Apakah chinese pinyin?
+💡 Sebutan bahasa Cina yang ditulis dengan huruf Latin.
+
+❔ Apakah pinyin tones?
+💡 Empat nada bahasa Mandarin yang ditanda di atas huruf.
+❔ Boleh menaip bahasa Inggeris?
+💡 Boleh: english to chinese pinyin dalam satu langkah, hanzi muncul bersama bacaannya.

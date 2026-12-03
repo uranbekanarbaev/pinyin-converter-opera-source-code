@@ -1,36 +1,35 @@
 Pinyin keitiklis - Pinyin Converter
-Paprasta — Pinyin keitiklis šoniniame skydelyje: tonai virš ženklų, o hanzi randami pagal garsą.
+Pinyin Converter naršyklei Opera: kinų žodžių tarimas atsiranda ant to paties puslapio, o išgirsti jį galima vienu paspaudimu.
 ---
-Pinyin Converter deda tarimą virš kiekvieno ženklo. Atidarykite iškylantįjį langą naršyklėje Opera, įklijuokite sakinį arba pažymėkite kelis žodžius.
+🌐 Kaip tai atrodo Opera naršyklėje
+Ieškoti mygtuko įrankių juostoje nereikia. Mažas langelis iššoka ant straipsnio, kurį dabar skaitote. Originalus tekstas lieka, kur buvo, tik virš raidžių atsiranda pinyin.
 
-🚀 Kaip pradėti
-1️⃣ Įdiekite plėtinį ir prisekite jį prie įrankių juostos
-2️⃣ Atidarykite iškylantįjį langą, įklijuokite kinų kalbos tekstą arba apsilankykite kiniškame puslapyje
-3️⃣ Įjunkite puslapio žymėjimą, kad tarimas būtų virš kiekvienos eilutės, ir nukopijuokite rezultatą
+▶️ Pradžia
+① Pridėkite plėtinį iš Opera priedų katalogo ir prisekite meniu
+② Pele pažymėkite kinišką eilutę arba įklijuokite ją į langelį
+③ Jei norite, įjunkite tarimą visam puslapiui
 
-🎯 Ką gali
-➤ Tono ženklai, tono numeriai arba paprastos raidės
-➤ Pavieniai žodžiai, ištisi sakiniai ir ilgos pastraipos
-➤ Supaprastinti ir tradiciniai ženklai tame pačiame ekrane
-➤ Įveskite garsą ir pasirinkite hanzi iš sąrašo; įveskite anglišką žodį ir gausite hanzi su tarimu
+🍜 Kur praverčia
+- Restorane meniu pamatėte 饺子 ir norite žinoti, kad tai jiǎozi
+- Reikia suprasti WeChat žinutę arba gatvės iškabos nuotrauką
+- Lėtai skaitote straipsnį iš Weibo
+- Prieš sakydami kiniečiui draugui frazę, norite pasitikrinti toną
 
-Tarimas priklauso nuo konteksto: 银行 ištariama yín háng, o 行长 ištariama háng zhǎng.
+🛠️ Nustatymai
+• Tonas gali būti rodomas ženklu, skaitmeniu, be tono arba bopomofo
+• Keturi tonai, keturios skirtingos spalvos
+• Vienas sakinys ar visa straipsnio pastraipa apdorojami iš karto
 
-📖 Kada padeda
-• Skaityti kinų naujienas ir įrašus
-• Patikrinti toną prieš kalbant: mā, má, mǎ ir mà yra keturi skirtingi žodžiai
-• Skaityti iškabas ir meniu be žodyno
+🎧 Nuotraukos, dokumentai, kalba
+Tekstą iš nuotraukos, skenuoto lapo, PDF ar Word failo ištraukia pats jūsų kompiuteris. Paspaudus Klausyti, sakinys nuskamba garsiai. Paspaudus mikrofoną ir pasakius ką nors kiniškai, žodžiai virsta tekstu.
 
-🎓 Mokantiems
-Pradėkite nuo trumpo teksto. Skaitykite balsu su matomais tonais, išjunkite žymėjimą ir skaitykite iš naujo. Skydelyje atidarykite paveikslėlį, skenuotą puslapį, PDF ar Word dokumentą: teksto atpažinimas veikia jūsų įrenginyje. Mygtukas Klausyti perskaito balsu, o mikrofonas diktuoja mandarinų kalba.
-
-🔒 Privatumas
-Be paskyros. Tekstas, paveikslėliai ir PDF apdorojami jūsų įrenginyje. Maži vertimo, atpažinimo ir Xiao Ya balso modeliai atsisiunčiami tik vieną kartą. Plėtinys skaičiuoja tik anoniminius naudojimo įvykius ir neskaito to, ką rašote.
-
-❓ Kas yra pinyin?
-💡 Hanzi tarimo užrašymas lotyniškomis raidėmis ir tono ženklais.
+🔎 Jei neveikia Google paieškos rezultatuose
+Opera iš anksto blokuoja plėtinius paieškos puslapiuose. Adreso juostoje įveskite opera://extensions ir Pinyin Converter kortelėje įjunkite leidimą paieškos puslapiams.
 
 Oficiali svetainė: pinyinconvert.com
 
-❓ Ar veikia visose svetainėse?
-💡 Kiekviename puslapyje su kinišku tekstu. Vidinių naršyklės puslapių žymėti negalima.
+🔐 Apie duomenis
+Prisijungti nereikia. Pinyin ir raidžių atpažinimas paveikslėliuose skaičiuojami jūsų kompiuteryje. Kai vietinio modelio nėra, vertimą ir balsą pateikia pinyinconvert.com serveris, jis taip pat užrašo diktavimą, bet nieko neįrašo į diską. Fiksuojamas tik bevardis naudojimo skaičius, ne turinys.
+
+❓ Kas tas pinyin?
+👉 Būdas kinų garsus užrašyti lotyniška abėcėle.

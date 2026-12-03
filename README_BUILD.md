@@ -1,10 +1,10 @@
-# Pinyin Converter 2.1.0: source of the browser packages (Firefox and Opera)
+# Pinyin Converter 2.3.0: source of the browser packages (Firefox and Opera)
 
 The submitted package is made from this folder with one command. Requirements: Node.js 24 (tested with 24.8.0) and the `zip` command line tool. No npm packages are needed.
 
     STORES=opera node scripts/build-stores.mjs        (or STORES=firefox for the Firefox package)
 
-The result is `zips/stores-2.1.0/PinyinConverter_opera_2.1.0.zip` (and the same files unpacked in `PinyinConverter_opera_2.1.0/`). What the script does, in order:
+The result is `zips/stores-2.3.0/PinyinConverter_opera_2.3.0.zip` (and the same files unpacked in `PinyinConverter_opera_2.3.0/`). What the script does, in order:
 
 1. copies `extension/` (the extension's own source, plain JavaScript/HTML/CSS, no bundler, no transpiler, no minifier);
 2. writes `_locales/<language>/messages.json` for every language from `brands/stores-v2/<store>/<language>.txt` (name, short description, store description);

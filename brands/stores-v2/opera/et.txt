@@ -1,36 +1,34 @@
 Pinyini teisendaja - Pinyin Converter
-Lihtne — Pinyini teisendaja külgpaneelis: toonid märkide kohal ja hanzi leidmine heli järgi.
+Operale: hanzi hääldus koos tooniga kirjutatakse veebilehel märgi peale, kuulamisnupp on paneelis.
 ---
-Pinyin Converter paneb hääldus iga märgi kohale. Ava hüpikaken brauseris Opera, kleebi lause või vali mõni sõna.
+🗣️ Hääldus kohe lehe peal
+Opera puhul ilmub paneel otse veebilehele, tööriistaribalt pole vaja midagi vajutada. Iga hanzi kohale kirjutatakse, kuidas seda öelda, ja tekst ise jääb paigale.
 
-🚀 Kuidas alustada
-1️⃣ Paigalda laiendus ja kinnita see tööriistaribale
-2️⃣ Ava hüpikaken, kleebi hiinakeelne lõik või külasta hiinakeelset lehte
-3️⃣ Lülita sisse lehe märkimine, et hääldus oleks iga rea kohal, ja kopeeri tulemus
+🔴 Alustamine
+① Paigaldage laiendus ning kinnitage see menüüsse
+② Märkige või kleepige mõni hiinakeelne lõik
+③ Vaadake hääldust või laske kogu leht märgistada
 
-🎯 Mida see teeb
-➤ Tooni märgid, tooni numbrid või tavalised tähed
-➤ Üksikud sõnad, terved laused ja pikad lõigud
-➤ Lihtsustatud ja traditsioonilised märgid samal ekraanil
-➤ Sisesta heli ja vali hanzi loendist; sisesta ingliskeelne sõna ja saad hanzi koos hääldusega
+📌 Kus sellest kasu on
+- Hiina uudisteportaalide sirvimine
+- Tänavasildi, söögikaardi või sõnumi mõistmine
+- Tooni üle kontrollimine enne, kui midagi ütlete
 
-Hääldus sõltub kontekstist: 银行 loetakse yín háng ja 行长 loetakse háng zhǎng.
+✨ Mida see oskab
+• Toon diakriitikuna, numbrina, ilma märgita või bopomofos
+• Neli tooni neljas eri värvis
+• Ka pikemad laused ja terved lõigud
 
-📖 Millal see aitab
-• Hiina uudiste ja postituste lugemine
-• Tooni kontrollimine enne rääkimist: mā, má, mǎ ja mà on neli erinevat sõna
-• Siltide ja menüüde lugemine ilma sõnastikuta
+🖼️ Fotod, dokumendid, hääl
+Fotodelt, skaneeritud lehtedelt, PDF-idest ja .docx-failidest leitakse tekst arvutis endas. Kuula-nupp loeb selle valjult ette, mikrofoniga saab mandariini keeles dikteerida.
 
-🎓 Õppijale
-Alusta lühikese tekstiga. Loe valjusti nähtavate toonidega, lülita märkimine välja ja loe uuesti. Ava paneelis pilt, skaneering, PDF või Wordi dokument: tekstituvastus töötab sinu seadmes. Nupp Kuula loeb teksti ette ja mikrofon dikteerib mandariini keeles.
+⚠️ Otsingutulemused
+Opera ei lase laiendusi otsingulehtedele enne, kui ise lubate. Minge aadressile opera://extensions, otsige üles Pinyin Converter ja andke luba neil lehtedel töötada.
 
-🔒 Privaatsus
-Kontot pole vaja. Tekst, pildid ja PDF-id töödeldakse sinu seadmes. Väikesed tõlke-, tuvastus- ja Xiao Ya häälemudelid laaditakse alla vaid üks kord. Laiendus loeb ainult anonüümseid kasutussündmusi ega loe sinu sisu.
+Ametlik koduleht: pinyinconvert.com
 
-❓ Mis on pinyin?
-💡 Hanzi häälduse kirjutamine ladina tähtede ja tooni märkidega.
+🔐 Andmed
+Registreerumist ei ole. Pinyin ja fotode tekst ei lahku teie arvutist. Kui seade ei saa ise tõlkida või hääldada, ja dikteerimisel alati, aitab pinyinconvert.com: tekst töödeldakse mälus ega salvestata. Arvestatakse vaid anonüümseid klikke.
 
-Ametlik veebisait: pinyinconvert.com
-
-❓ Kas see töötab igal saidil?
-💡 Igal hiinakeelset teksti sisaldaval lehel. Brauseri sisemisi lehti ei saa märkida.
+❓ Mis asi on pinyin?
+👉 Viis kirjutada hiina keele hääldust ladina tähestikus.

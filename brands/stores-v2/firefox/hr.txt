@@ -1,36 +1,34 @@
 Pinyin pretvarač - Pinyin Converter
-Jednostavno — Pinyin pretvarač u bočnoj ploči: tonovi iznad znakova i hanzi pronađeni po zvuku.
+Pinyin u Firefoxu: bočna traka daje tonove iznad hanzija, a pinyin nastaje na vašem uređaju.
 ---
-Pinyin Converter stavlja izgovor iznad svakog znaka. Otvorite skočni prozor u pregledniku Firefox, zalijepite rečenicu ili označite nekoliko riječi.
+🔊 Kineski s čitanjem u bočnoj traci
+Proširenje prikazuje izgovor u pinyinu iznad kineskih znakova. Živi u bočnoj traci Firefoxa, koju gumb na alatnoj traci otvara i zatvara, a ostaje i pri promjeni kartice.
 
-🚀 Kako početi
-1️⃣ Instalirajte proširenje i prikvačite ga na alatnu traku
-2️⃣ Otvorite skočni prozor, zalijepite kineski tekst ili posjetite kinesku stranicu
-3️⃣ Uključite bilješke na stranici da se izgovor prikaže iznad svakog retka i kopirajte rezultat
+⚙️ Što radi
+▸ Pretvara riječi, rečenice ili cijele odlomke
+▸ Tonove daje kao oznake, brojeve ili bopomofo
+▸ Prikazuje pojednostavljene i tradicionalne znakove jedne uz druge
+▸ Od upisanog glasa do hanzija, i iz engleskih riječi
 
-🎯 Što radi
-➤ Oznake tonova, brojevi tonova ili obična slova
-➤ Pojedine riječi, cijele rečenice i dugi odlomci
-➤ Pojednostavljeni i tradicionalni znakovi na istom zaslonu
-➤ Utipkajte zvuk i odaberite hanzi s popisa; utipkajte englesku riječ i dobit ćete hanzi s izgovorom
+💬 Za što
+• Čitanje kineskih vijesti i objava
+• Odgonetavanje natpisa i jelovnika
+• Provjera tona prije govora
 
-Izgovor ovisi o kontekstu: 银行 se čita yín háng, a 行长 se čita háng zhǎng.
+📚 Za one koji uče
+Za početak je dovoljan odlomak s portala s vijestima. Prvo čitajte naglas s vidljivim tonovima, zatim isključite bilježenje i čitajte opet. Što zaboravite, ide na vaš popis. Gumb Slušaj čita rečenicu.
 
-📖 Kada pomaže
-• Kineske vijesti i objave
-• Provjera tona prije govora: mā, má, mǎ i mà četiri su različite riječi
-• Natpisi i jelovnici bez rječnika
-
-🎓 Za one koji uče
-Počnite kratkim tekstom. Čitajte naglas s vidljivim tonovima, isključite bilješke i ponovite. U ploči otvorite sliku, skenirani dokument, PDF ili Word: prepoznavanje teksta radi na vašem uređaju. Gumb Slušaj čita naglas, a mikrofon diktira na mandarinskom.
-
-🔒 Privatnost
-Bez računa. Tekst, slike i PDF obrađuju se na vašem uređaju. Mali modeli za prijevod, prepoznavanje i glas Xiao Ya preuzimaju se samo jednom. Proširenje broji samo anonimne događaje korištenja i ne čita vaš tekst.
-
-❓ Što je pinyin?
-💡 Izgovor hanzija zapisan latiničnim slovima i oznakama tonova.
+✅ Instalacija
+1️⃣ Instalirajte proširenje i prikvačite ikonu
+2️⃣ Otvorite bočnu traku i zalijepite tekst
+3️⃣ Kopirajte rezultat u obliku koji vaše bilješke traže
 
 Službena stranica: pinyinconvert.com
 
-❓ Radi li na svim stranicama?
-💡 Na svakoj stranici s kineskim tekstom. Interne stranice preglednika ne mogu se označiti.
+🛡️ Privatnost
+Ne traži račun. Pinyin i tekst sa slika nastaju na uređaju. Bez lokalnog modela prijevod i slušanje idu preko poslužitelja pinyinconvert.com, a diktat se uvijek ondje zapisuje; ništa se ne pohranjuje. Anonimna statistika nije obavezna, prvo vas se pita, i nikad ne sadrži vaš tekst.
+
+❔ Što je pinyin?
+💡 Kineski izgovor zapisan slovima s tonovima.
+❔ A obrnuto?
+💡 Da: upišite glas i uzmite hanzi s popisa.

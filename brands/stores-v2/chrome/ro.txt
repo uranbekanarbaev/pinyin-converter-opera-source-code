@@ -1,6 +1,7 @@
 Convertor pinyin - Pinyin Converter
 Simplu — Convertor pinyin în panoul lateral: tonurile deasupra caracterelor și hanzi găsit după sunet.
 ---
+🔍 Citirea deasupra fiecărui caracter
 Pinyin Converter pune pronunția deasupra fiecărui caracter. Deschideți panoul lateral în Chrome, lipiți o propoziție sau selectați câteva cuvinte.
 
 🚀 Cum începeți
@@ -25,7 +26,7 @@ Pronunția depinde de context: 银行 se citește yín háng, iar 行长 se cite
 Începeți cu un text scurt. Citiți cu voce tare cu tonurile vizibile, opriți adnotarea și încercați din nou. Deschideți în panou o imagine, o scanare, un PDF sau un document Word: recunoașterea textului rulează pe dispozitivul dvs. Butonul Ascultă citește textul, iar microfonul dictează în mandarină.
 
 🔒 Confidențialitate
-Fără cont. Textul, imaginile și PDF-urile sunt procesate pe dispozitivul dvs. Modelele mici pentru traducere, recunoaștere și vocea Xiao Ya se descarcă o singură dată. Extensia numără doar evenimente anonime de utilizare și nu vă citește textul.
+Fără cont. Conversia în pinyin și recunoașterea textului din imagini rulează pe dispozitivul dvs. Traducerea și vocea folosesc dispozitivul când modelele lor sunt deja acolo; altfel răspunde serverul nostru pinyinconvert.com, iar dictarea la microfon este transcrisă mereu de server. Serverul nu păstrează nimic, iar extensia numără doar evenimente anonime de utilizare, niciodată textul dvs.
 
 ❓ Ce este pinyin?
 💡 Scrierea pronunției hanzi cu litere latine și semne de ton.

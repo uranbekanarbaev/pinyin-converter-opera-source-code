@@ -1,50 +1,31 @@
 Penukar Pinyin - Pinyin Converter
-Mudah — Pinyin converter di Edge: hanyu pinyin dengan tanda nada di atas hanzi, makna Inggeris di bawahnya.
+Mudah — Pinyin to chinese di Edge: panel sisi letak nada di atas hanzi dan makna Inggeris di bawahnya.
 ---
-Pinyin Converter menambah bacaan pada teks Cina yang anda baca di Edge. Halaman, sari kata video, teks tampalan dan fail dilayan sama.
+🔍 Bacaan di atas setiap aksara
+Sambungan ini meletakkan bacaan di atas setiap aksara Cina. Panel sisi Edge terbuka di sebelah halaman, jadi teks kekal kelihatan dan nada berada di atasnya.
 
-🚀 Cara bermula
-1️⃣ Pasang sambungan dan semat pada bar alat
-2️⃣ Buka panel sisi, tampal teks Cina, atau lawati halaman berbahasa Cina
-3️⃣ Baca hasilnya, atau hidupkan anotasi halaman supaya setiap baris ada bacaan di atasnya
-4️⃣ Salin hasil dalam format yang diperlukan nota anda
+🚀 Tiga langkah
+1️⃣ Tambah sambungan dan semat daripada menu
+2️⃣ Buka panel sisi, kemudian tampal atau pilih teks Cina
+3️⃣ Baca nada atau hidupkan anotasi pada halaman
 
 🎯 Ciri
-➤ Tanda nada, nombor nada, atau huruf biasa, mengikut pilihan anda
-➤ Perkataan tunggal, ayat penuh dan perenggan panjang
-➤ Aksara ringkas dan tradisional dalam satu skrin
-➤ Taip bunyi, kemudian pilih hanzi daripada senarai: pinyin to chinese dengan satu klik
-➤ Taip perkataan Inggeris, dan hanzi muncul bersama bacaannya, seperti english to chinese pinyin dalam satu langkah
+➤ Tanda nada, nombor atau huruf biasa, ikut kehendak anda
+➤ Perkataan tunggal, ayat dan perenggan panjang sekali gus
+➤ Hanyu pinyin dengan tanda nada di atas setiap hanzi
+➤ Taip perkataan Inggeris untuk dapat hanzi, seperti english to chinese pinyin dalam satu langkah
 
-Bacaan bergantung pada konteks: 银行 dibaca yín háng, manakala 行长 dibaca háng zhǎng.
-
-📖 Bila ia berguna
-• Membaca berita dan hantaran media sosial dalam bahasa Cina
-• Menyemak nada sebelum bercakap: mā, má, mǎ dan mà ialah empat perkataan berbeza
-• Membaca papan tanda dan menu tanpa membuka kamus
-• Mencari hanzi apabila anda hanya tahu bunyinya, seperti papan kekunci pinyin keyboard dalam panel
-
-🎓 Untuk pelajar
-Mulakan dengan teks pendek. Satu perenggan daripada laman berita sudah cukup untuk sesi pertama. Baca kuat-kuat sambil tanda nada kelihatan, kemudian matikan anotasi dan baca semula. Perkataan yang tidak diingati ialah perkataan yang patut masuk senarai belajar. Dengar juga melalui butang Dengar untuk melatih pinyin tones.
-
-📷 Gambar, fail dan suara
-Buka gambar, imbasan, PDF atau dokumen Word dalam panel. Pengecaman teks berjalan pada peranti anda, dan bacaan muncul sebaik ia ditemui. Butang Dengar membacakannya, butang mikrofon mendikte dalam bahasa Mandarin. Sebagai pinyin translator, panel juga menunjukkan makna Inggeris di bawah setiap perkataan.
-
-⚙️ Tetapan
-- Tanda nada (pīnyīn), suku kata berasingan, nombor nada, atau bopomofo
-- Warna berbeza untuk setiap nada
-- Perubahan nada 一 dan 不: yí gè dan bú shì dibaca seperti sebutan
-- Saiz teks panel dan bacaan pada halaman
-
-🔒 Privasi
-Tiada akaun. Teks, gambar dan PDF diproses pada peranti anda. Terjemahan, pengecaman teks dan suara Xiao Ya menggunakan model kecil yang dimuat turun sekali semasa kali pertama digunakan dan disimpan dalam pelayar. Sambungan hanya mengira peristiwa penggunaan tanpa nama dan tidak membaca apa yang anda taip.
-
-❓ Apakah sebutan hanzi dengan huruf Latin itu?
-💡 Cara menulis sebutan hanzi dengan huruf Latin dan tanda nada. Boleh digunakan dalam panel dan pada halaman web.
-❓ Bolehkah digunakan sebaliknya?
-💡 Boleh. Taip bunyi, kemudian pilih hanzi daripada senarai, iaitu chinese pinyin to chinese.
+📷 Foto, imbasan dan suara
+Gambar, imbasan, PDF dan dokumen Word dikenali pada peranti anda. Satu butang membacakan teks, dan anda boleh bercakap dalam Mandarin melalui mikrofon. Sebagai pinyin translator, panel menunjukkan makna Inggeris di bawah perkataan.
 
 Laman web rasmi: pinyinconvert.com
 
-❓ Adakah ia berfungsi di semua laman?
-💡 Di setiap halaman yang mengandungi teks Cina. Halaman dalaman pelayar tidak boleh dianotasi.
+🔒 Privasi
+Tanpa akaun. Pinyin dan pengecaman gambar kekal dalam komputer. Jika peranti tidak dapat menterjemah atau membacakan ayat, pelayan pinyinconvert.com memprosesnya, dan rakaman imlak ditukar kepada teks lalu terus dilupakan. Hanya statistik tanpa nama tentang butang yang ditekan dikira.
+
+❓ Apakah chinese pinyin?
+💡 Sebutan bahasa Cina yang ditulis dengan huruf Latin dan tanda nada.
+❓ Boleh digunakan sebaliknya?
+💡 Boleh: taip bunyi dan pilih hanzi, iaitu chinese pinyin to chinese.
+❓ Perlukah papan kekunci khas?
+💡 Tidak, tiada pinyin keyboard untuk dipasang; tampal sahaja teks dan lihat pinyin tones di atasnya.

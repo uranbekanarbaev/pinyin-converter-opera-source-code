@@ -1,6 +1,7 @@
 Kigeuzi cha Pinyin - Pinyin Converter
 Rahisi — Kigeuzi cha pinyin katika paneli ya pembeni: toni juu ya herufi na hanzi hupatikana kwa sauti.
 ---
+🔍 Matamshi juu ya kila herufi
 Pinyin Converter huweka matamshi juu ya kila herufi ya Kichina. Fungua paneli ya pembeni katika Chrome, bandika sentensi au chagua maneno machache.
 
 🚀 Jinsi ya kuanza
@@ -25,7 +26,7 @@ Matamshi hutegemea muktadha: 银行 husomwa yín háng, na 行长 husomwa háng 
 Anza na maandishi mafupi. Soma kwa sauti huku toni zikionekana, zima maelezo na usome tena. Fungua kwenye paneli picha, skani, PDF au hati ya Word: utambuzi wa maandishi hufanya kazi kwenye kifaa chako. Kitufe cha Sikiliza husoma maandishi, na kipaza sauti huandika ulichosema kwa Kimandarini.
 
 🔒 Faragha
-Hakuna akaunti. Maandishi, picha na PDF huchakatwa kwenye kifaa chako. Mifumo midogo ya tafsiri, utambuzi na sauti ya Xiao Ya hupakuliwa mara moja tu. Kiendelezi huhesabu matukio ya matumizi yasiyo na jina pekee na hakisomi maandishi yako.
+Hakuna akaunti. Pinyin na utambuzi wa maandishi kwenye picha hufanywa ndani ya kompyuta yako yenyewe; tafsiri na sauti ya Xiao Ya pia, mifumo yao midogo ikishapakuliwa, la sivyo seva yetu hujibu. Kuandika kwa sauti kupitia maikrofoni huandikwa na seva kila mara, ambayo huchakata kwenye kumbukumbu tu na haihifadhi chochote. Kiendelezi huhesabu matukio ya matumizi yasiyo na jina pekee, kamwe si maandishi yako.
 
 ❓ Pinyin ni nini?
 💡 Uandishi wa matamshi ya hanzi kwa herufi za Kilatini na alama za toni.

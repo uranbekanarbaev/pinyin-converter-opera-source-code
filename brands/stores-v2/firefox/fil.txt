@@ -1,50 +1,37 @@
 Converter ng Tsino sa Pinyin - Pinyin Converter
-Madali — Chinese pinyin sa Firefox: nilalagyan ng popup ng tone marks ang hanzi, at lahat ay pinoproseso sa device mo.
+Para sa Firefox: bigkas na may tone sa itaas ng hanzi, sa sidebar, at sa computer mo mismo ginagawa ang pinyin.
 ---
-Isinusulat ng Pinyin Converter ang basa sa ibabaw ng hanzi sa popup ng toolbar at sa pahinang binabasa mo. Sa loob ng browser nangyayari ang conversion.
+🦊 Sidebar para sa Chinese
+Lumalabas ang chinese pinyin, ibig sabihin ang bigkas, sa itaas ng bawat hanzi. Nasa sidebar ito ng Firefox. Isang toolbar button ang nagpapakita at nagtatago nito, at hindi ito nawawala kapag lumipat ka ng tab.
 
-🚀 Paano magsimula
-1️⃣ I-install ang extension at i-pin sa toolbar
-2️⃣ Buksan ang popup, mag-paste ng Chinese text, o pumunta sa pahinang Chinese
-3️⃣ Basahin ang resulta, o i-on ang page annotation para may basa sa ibabaw ng bawat linya
-4️⃣ Kopyahin ang resulta sa format na kailangan ng notes mo
+✅ Unang gamit
+1️⃣ Idagdag sa Firefox at ilagay ang icon sa toolbar
+2️⃣ Ilabas ang sidebar at doon i-paste ang Chinese
+3️⃣ Kopyahin ang lumabas ayon sa kailangan ng notes mo
 
-🎯 Ano ang kaya nito
-➤ Tone marks, tone numbers, o payak na letra, ikaw ang pipili
-➤ Isang salita, buong pangungusap, at mahahabang talata
-➤ Simplified at Traditional sa iisang screen
-➤ Mag-type ng tunog at pumili ng hanzi sa listahan: mula pinyin to chinese sa isang click
-➤ Mag-type ng salitang English, at lalabas ang hanzi kasama ang basa, parang english to pinyin na sa isang hakbang
+🧾 Mga kaya nito
+▸ Gumagana sa isang salita, isang pangungusap, o mahabang teksto
+▸ Isinusulat ang tone bilang tuldik, numero, o bopomofo
+▸ Magkatabi ang Simplified at Traditional na sulat
+▸ Pinyin to chinese mula sa na-type na pantig, at english to pinyin sa parehong panel
 
-Nakadepende sa konteksto ang basa: 银行 ay yín háng, at 行长 ay háng zhǎng.
+🗺️ Mga karaniwang gamit
+• Pagsubaybay sa balita at social media na nasa Chinese
+• Pagbasa ng karatula sa kalye o menu ng kainan
+• Pagtiyak sa tone bago ito sabihin nang malakas
+• Pagtingin sa pinyin meaning at pinyin to english ng isang salita habang nasa pahina
 
-📖 Kailan ito nakakatulong
-• Pagbasa ng balita at social posts sa Chinese
-• Pag-check ng tone bago magsalita: magkakaibang salita ang mā, má, mǎ, at mà
-• Pagbasa ng karatula at menu nang hindi nagbubukas ng dictionary
-• Paghahanap ng hanzi kapag tunog lang ang alam mo, at pinyin to english sa iisang screen
-
-🎓 Para sa mga nag-aaral
-Magsimula sa maikling teksto. Sapat na ang isang talata mula sa news site para sa unang session. Basahin nang malakas habang nakikita ang tone marks, tapos patayin ang annotation at basahin ulit. Ang mga salitang hindi mo naalala ang dapat idagdag sa study list. Kung nagtatanong ka kung what is pinyin, ito ang sagot sa praktika: tunog na may marka ng tone. Pakinggan din ito sa Listen button para sa pinyin pronunciation. Gumagana rin ito bilang english to chinese pinyin para sa mga pariralang pang-biyahe.
-
-📷 Larawan, file, at boses
-Buksan sa panel ang larawan, scan, PDF, o Word document. Sa device mo tumatakbo ang text recognition, at lalabas ang basa kapag nahanap na ang teksto. Binabasa ng Listen button ang teksto, at ang microphone button ay nagdidikta sa Mandarin.
-
-⚙️ Settings
-- Tone marks (pīnyīn), hiwalay na pantig, tone numbers, o bopomofo
-- Magkakaibang kulay sa bawat tone
-- Pagbabago ng tone ng 一 at 不: yí gè at bú shì ay binabasa gaya ng bigkas
-- Laki ng text sa panel at sa basa sa mga pahina
-
-🔒 Privacy
-Walang account. Sa device mo pinoproseso ang text, larawan, at PDF. Ang translation, text recognition, at boses na Xiao Ya ay gumagamit ng maliliit na model na dina-download nang isang beses sa unang gamit at itinatago sa browser. Bilang lang ng anonymous na paggamit ang binibilang ng extension at hindi nito binabasa ang text mo.
-
-❓ Ano ang pinyin meaning?
-💡 Pagsulat ng bigkas ng hanzi gamit ang Latin letters at tone marks. Gumagana ito sa panel at sa mga web page.
-❓ Puwede bang baliktarin?
-💡 Oo. Mag-type ng tunog, tapos pumili ng hanzi sa listahan.
+📚 Gawi sa pag-aaral
+Isang talata ng diyaryo ay sobra na. Basahin ito nang malakas habang nakikita ang tone, alisin ang annotation, at ulitin. Isulat ang mga hindi mo nakuha. Para marinig ang pinyin pronunciation, pindutin ang Listen.
 
 Opisyal na website: pinyinconvert.com
 
-❓ Gumagana ba ito sa lahat ng site?
-💡 Sa bawat pahinang may Chinese text. Hindi maaaring lagyan ng annotation ang mga internal page ng browser.
+🛡️ Privacy
+Walang sign-up. Sa device nabubuo ang pinyin at ang teksto mula sa litrato. Kapag walang model sa device, sa server na pinyinconvert.com dumadaan ang salin at pakikinig, at doon laging isinusulat ang dikta; walang tinatago. Opsyonal ang anonymous na istatistika, tinatanong ka muna, at hindi kasama ang isinusulat mo.
+
+❔ What is pinyin?
+💡 Paraan ng pagsulat ng tunog ng Chinese gamit ang alpabetong Latin at marka ng tone.
+❔ Gumagana ba pabaligtad?
+💡 Oo: i-type ang pantig at piliin ang hanzi sa mga opsyon.
+❔ Puwede ba itong english to chinese pinyin?
+💡 Oo, para sa maiikling parirala sa biyahe.

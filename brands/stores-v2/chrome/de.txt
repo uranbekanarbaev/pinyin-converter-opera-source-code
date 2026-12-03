@@ -1,6 +1,7 @@
 Chinesisch in Pinyin - Pinyin Converter
 Einfach — Chinesisch in Pinyin im Seitenpanel: Töne über jedem Zeichen, und das Hanzi wird anhand des Klangs gefunden.
 ---
+🔍 Lesung über jedem Zeichen
 Pinyin Converter setzt die Lesung über jedes Zeichen. Öffnen Sie das Seitenpanel neben der Seite, fügen Sie einen Satz ein oder markieren Sie ein paar Wörter.
 
 🚀 So starten Sie
@@ -37,7 +38,7 @@ Beginnen Sie mit einem kurzen Text. Ein Absatz von einer Nachrichtenseite reicht
 - Textgröße im Panel und bei den Lesungen auf Seiten
 
 🔒 Datenschutz
-Kein Konto. Text, Bilder und PDFs werden auf Ihrem Gerät verarbeitet. Übersetzung, Texterkennung und die Stimme Xiao Ya nutzen kleine Modelle, die einmal bei der ersten Nutzung geladen und im Browser gespeichert werden. Die Erweiterung zählt nur anonyme Nutzungsereignisse und liest Ihren Text nicht.
+Kein Konto. Die Umwandlung in Pinyin und die Texterkennung in Bildern laufen auf Ihrem Gerät. Übersetzung und die Stimme Xiao Ya arbeiten ebenfalls lokal, sobald ihre Modelle geladen sind; sonst antwortet unser Server pinyinconvert.com, der auch das Diktat über das Mikrofon niederschreibt. Der Server speichert nichts, und die Erweiterung zählt nur anonyme Nutzungsereignisse, nie Ihren Text.
 
 ❓ Was ist Pinyin?
 💡 Die Schreibung der Aussprache von Hanzi in lateinischen Buchstaben mit Tonzeichen. Es funktioniert im Panel und auf Webseiten.

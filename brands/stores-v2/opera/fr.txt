@@ -1,50 +1,38 @@
 Convertisseur de chinois en pinyin - Pinyin Converter
-Facile — Convertisseur pinyin dans Opera : tons sur les hanzi de la page et recherche au son dans la fenêtre.
+Chinois pinyin pour Opera : les tons sur les hanzi dans la page même, le son à un clic dans le panneau.
 ---
-Pinyin Converter s’ouvre depuis la barre d’Opera et ajoute la lecture au chinois des forums et des actualités. Vous pouvez aussi coller du texte dans la fenêtre.
+🗣️ Du pinyin dans la page même
+Dans Opera, ce convertisseur pinyin ouvre un panneau sur la page elle-même, sans clic dans la barre d’outils. Il pose la lecture au-dessus des hanzi et laisse le texte là où il est.
 
-🚀 Pour commencer
-1️⃣ Installez l’extension et épinglez-la dans la barre d’outils
-2️⃣ Ouvrez le fenêtre popup, collez du texte chinois ou visitez une page en chinois
-3️⃣ Lisez le résultat, ou activez l’annotation de la page pour voir la lecture au-dessus de chaque ligne
-4️⃣ Copiez le résultat dans le format qu’exigent vos notes
+📌 Bons moments
+- Lire l’actualité chinoise
+- Déchiffrer panneaux, cartes et messages
+- Se passer d’un tableau de pinyin chinois
+- Vérifier les tons avant de parler, en guise de traducteur pinyin et de pinyin pronunciation
 
-🎯 Ce que ça fait
-➤ Marques de ton, numéros de ton ou simples lettres, au choix
-➤ Mots isolés, phrases entières et longs paragraphes
-➤ Caractères simplifiés et traditionnels sur le même écran
-➤ Tapez un son et choisissez le hanzi dans la liste, le chemin inverse
-➤ Tapez un mot anglais et obtenez les hanzi avec leur lecture
+🔴 Comment faire
+① Installez l’extension et laissez-la épinglée dans le menu
+② Sélectionnez ou collez du texte chinois
+③ Lisez la prononciation ou activez l’annotation de page
 
-La lecture dépend du contexte : 银行 se lit yín háng et 行长 se lit háng zhǎng.
+✨ Fonctions
+• Tons en accents, en chiffres, en lettres simples ou en bopomofo
+• Une couleur par ton
+• Phrases et longs paragraphes
+• Taper un son et choisir le hanzi, même depuis un mot anglais
 
-📖 Quand ça aide
-• Lire des actualités et des publications en chinois
-• Vérifier le ton avant de parler : mā, má, mǎ et mà sont quatre mots différents
-• Lire enseignes et menus sans ouvrir un dictionnaire
-• Retrouver le hanzi quand on ne connaît que le son, comme un traducteur pinyin sous la main
+🖼️ Fichiers et voix
+Photos, pages numérisées, PDF et fichiers Word passent par la reconnaissance de texte, directement sur l’appareil. Appuyez sur Écouter pour une lecture à voix haute, ou parlez au micro : il écrit en mandarin.
 
-🎓 Pour qui apprend
-Commencez par un texte court. Un paragraphe d’un site d’actualités suffit pour la première séance. Lisez à voix haute avec les tons visibles, puis coupez l’annotation et relisez. Les mots dont vous ne vous souveniez pas sont ceux à mettre dans la liste d’étude. Pour les entendre, il y a aussi le bouton Écouter. Pour la pinyin pronunciation, le bouton Écouter lit le texte à voix haute.
-
-📷 Images, fichiers et voix
-Ouvrez dans le panneau une image, un scan, un PDF ou un document Word. La reconnaissance de texte s’exécute sur votre appareil et la lecture apparaît dès que le texte est trouvé. Le bouton Écouter lit le texte et le bouton du micro dicte en mandarin.
-
-⚙️ Réglages
-- Marques de ton (pīnyīn), syllabes séparées, numéros de ton ou bopomofo
-- Une couleur différente pour chaque ton
-- Changement de ton de 一 et 不 : yí gè et bú shì se lisent comme on les dit
-- Taille du texte dans le panneau et dans les lectures des pages
-
-🔒 Confidentialité
-Pas de compte. Le texte, les images et les PDF sont traités sur votre appareil. La traduction, la reconnaissance de texte et la voix Xiao Ya utilisent de petits modèles téléchargés une fois à la première utilisation et conservés dans le navigateur. L’extension ne compte que des événements d’usage anonymes et ne lit pas votre texte.
-
-❓ Qu’est-ce que le pinyin chinois ?
-💡 C’est l’écriture de la prononciation des hanzi en lettres latines avec des marques de ton. Cela fonctionne dans le panneau et sur les pages web.
-❓ Peut-on l’utiliser à l’envers ?
-💡 Oui. Tapez un son et choisissez le hanzi dans la liste, comme dans un chinois pinyin inversé.
+⚠️ Pages de recherche
+Opera garde les extensions hors des résultats de recherche tant que vous ne l’autorisez pas : ouvrez opera://extensions, trouvez Pinyin Converter et activez l’accès à ces pages.
 
 Site officiel : pinyinconvert.com
 
-❓ Est-ce que ça marche sur tous les sites ?
-💡 Sur toute page contenant du texte chinois. Les pages internes du navigateur ne peuvent pas être annotées.
+🔐 Vos données
+Pas d’inscription. Conversion et lecture des photos se font en local. Quand la traduction ou la voix locale manque, c’est pinyinconvert.com qui s’en charge, comme pour transcrire la dictée ; aucune copie n’est archivée. Les statistiques sont anonymes et sans votre texte.
+
+❓ Qu’est-ce que le pinyin ?
+👉 C’est la manière d’écrire comment se dit chaque mot chinois, avec l’alphabet latin.
+❓ Faut-il télécharger quelque chose ?
+👉 Une seule fois, de petits modèles de traduction, de reconnaissance de texte et de voix.
